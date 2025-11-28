@@ -1,0 +1,22 @@
+{
+  "name": "com.itk.foundation.recording",
+  "displayName": "[ITK] Recording",
+  "version": "19.0.0",
+  "unity": "2020.3",
+  "description": "Interaction Toolkit Recording",
+  "author": {},
+  "keywords": [
+    "ITK",
+    "Interaction",
+    "Toolkit",
+    "Foundation",
+    "Recording",
+    "Research",
+    "UR"
+  ],
+  "type": "library",
+  "hideInEditor": false,
+  "dependencies": {
+    "com.itk.foundation.inspector": "19.0.0"
+  }
+}

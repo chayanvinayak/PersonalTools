@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0e9f9e666182c144a7342f284c3a483, type: 3}
+  m_Name: GenericButton
+  m_EditorClassIdentifier: 
+  ContactDepth:
+    _rawValue: 0.01
+    _units: 1
+  TouchDownDepth:
+    _rawValue: 0.007
+    _units: 1
+  TouchUpDepth:
+    _rawValue: 0.003
+    _units: 1
+  TouchLimiterDepth:
+    _rawValue: 0.007
+    _units: 1

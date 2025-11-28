@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63750076bed47034e9dc8045789bb8e5, type: 3}
+  m_Name: PackageExport
+  m_EditorClassIdentifier: 
+  PackagePrefix: com.protokit.export
+  ExportFolder: Temp/PackageExport
+  PublishDryRun: 0
+  PackageIcon: {fileID: 2800000, guid: cca3ab464c0487b4db7f583ef0e169fa, type: 3}

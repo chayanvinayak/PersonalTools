@@ -1,0 +1,10 @@
+COMMENT_COLOR=255,0,255
+DOCSTRING\ CHARACTER="
+DONT_GENERATE_TYPETAGS_PREFIXES=sz\u0000n\u0000f\u0000
+FORMAT_BEFORE_SAVING=true
+INTERPRETER_PATH_NEW=Name\:MayaPy\:EndName\:Version2.6Executable\:C\:\\Program Files\\Autodesk\\Maya2012\\bin\\mayapy.exe|D\:\\Downloads\\eclipse-SDK-3.7.2-win32-x86_64\\eclipse\\plugins\\org.python.pydev_2.4.0.2012020116\\PySrc|C\:\\Program Files\\Autodesk\\Maya2012\\bin\\python26.zip|C\:\\Program Files\\Autodesk\\Maya2012\\Python\\DLLs|C\:\\Program Files\\Autodesk\\Maya2012\\Python\\lib|C\:\\Program Files\\Autodesk\\Maya2012\\Python\\lib\\plat-win|C\:\\Program Files\\Autodesk\\Maya2012\\Python\\lib\\lib-tk|C\:\\Program Files\\Autodesk\\Maya2012\\bin|C\:\\Program Files\\Autodesk\\Maya2012\\Python|C\:\\Program Files\\Autodesk\\Maya2012\\Python\\lib\\site-packages|Z\:\\Art_Tools\\python\\Libs\\2.6\\PyQt64bit\\Lib\\site-packages@$|Image|OpenGL|__builtin__|__main__|_ast|_bisect|_bytesio|_codecs|_codecs_cn|_codecs_hk|_codecs_iso2022|_codecs_jp|_codecs_kr|_codecs_tw|_collections|_csv|_fileio|_functools|_heapq|_hotshot|_json|_locale|_lsprof|_md5|_multibytecodec|_random|_sha|_sha256|_sha512|_sre|_struct|_subprocess|_symtable|_warnings|_weakref|_winreg|array|audioop|binascii|cPickle|cStringIO|cmath|datetime|email|errno|exceptions|future_builtins|gc|hashlib|imageop|imp|itertools|marshal|math|mmap|msvcrt|nt|numpy|operator|os|os.path|parser|pytest|scipy|signal|socket|strop|sys|thread|time|wx|wxPython|xxsubtype|zipimport|zlib@PYDEV_PREDEF_COMPS_PATHS@|C\:\\Program Files\\Autodesk\\Maya2012\\devkit\\other\\pymel\\extras\\completion\\pypredef&&&&&
+PYDEV_NEW_PROJECT_CREATE_PREFERENCES=2
+PY_TODO_TAGS=TODO FROM_GRADER FIXME CONSIDER XXX
+com.aptana.db.ide-idUUID=72ac895d-a442-4d48-8146-04497a38592d
+eclipse.preferences.version=1
+org.python.pydev.OUTLINE_ALPHA_SORT=true

@@ -1,0 +1,40 @@
+// (c) Meta Platforms, Inc. and affiliates. Confidential and proprietary.
+
+using System;
+using System.Runtime.InteropServices;
+
+namespace OSIG.Tools.DataStructures.Inline {
+
+  /// <summary>
+  /// Inline storage for 4 elements
+  /// </summary>
+  [StructLayout(LayoutKind.Sequential)]
+  public struct x4<T> : IInlineStorage<T> {
+    private T _t0;
+    private T _t1;
+    private T _t2;
+    private T _t3;
+
+    public int Capacity => 4;
+    public T this[int index] {
+      get {
+        switch (index) {
+          case 0: return _t0;
+          case 1: return _t1;
+          case 2: return _t2;
+          case 3: return _t3;
+          default: throw new IndexOutOfRangeException($"Invalid index {index} for storage with capacity {Capacity}");
+        }
+      }
+      set {
+        switch (index) {
+          case 0: _t0 = value; break;
+          case 1: _t1 = value; break;
+          case 2: _t2 = value; break;
+          case 3: _t3 = value; break;
+          default: throw new IndexOutOfRangeException($"Invalid index {index} for storage with capacity {Capacity}");
+        }
+      }
+    }
+  }
+}

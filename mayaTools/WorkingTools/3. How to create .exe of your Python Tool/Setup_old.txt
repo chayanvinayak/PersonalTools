@@ -1,0 +1,52 @@
+1. Install py2exe into Python 2.6 64 bit version
+2. copy PyQt4 folder from PyQt installed directory and paste it inside "site-packages" folder of python 2.6 64 bit version.
+   *                                    C:\Python26_64bit\Lib\site-packages\PyQt4
+
+3. create a setup.py file and paste following 4 lines in it :
+	from distutils.core import setup
+	import py2exe
+
+	setup(console=['SCRIPTNAME.py'])
+
+4. save it in the folder where your SCRIPTNAME.py exists.
+
+5. go to command prompt and in the command prompt go to the folder where your SCRIPTNAME.py exists.
+	* then you will see something like this : D:\ scriptFolder>
+
+6. type python setup.py py2exe
+
+7. If you see a msvcp90.dll missing file error then copy msvcp90.dll file inside Python2.6_64bit's DLL folder.
+
+8. do not forget to " import xml.etree.ElementTree  " in your SCRIPTNAME.py file
+
+
+---- optional ---- if you think that the libraries
+
+9. if you have to use any path to import libraries like :
+
+	new_path = "Z:/Art_Tools/python/Libs/2.6/PyQt64bit/Lib/site-packages"
+	sys.path.append(new_path)
+	from PyQt4 import QtGui, QtCore, uic
+
+ then copy the "site-package" folder inside the folder where your .py script file exists and replace above cope with following : 
+
+
+	frozen = getattr(sys, 'frozen', '')
+	directory = ""
+	if not frozen:
+    		directory = os.path.dirname(__file__).replace("\\", "/") 
+	elif frozen in ('dll', 'console_exe', 'windows_exe'):
+    		directory = os.path.dirname(sys.executable).replace("\\", "/") 
+
+	elif frozen in ('macosx_app',):
+    		directory = os.environ['RESOURCEPATH'].replace("\\", "/") 
+    
+	ui_filename = directory + "/cpinventory.ui"
+
+
+	new_path = directory + "/site-packages"
+	from PyQt4 import QtGui, QtCore, uic
+
+
+also copy "site-package" folder inside "dist" folder created by py2exe ( python setup.exe py2exe )
+	

@@ -1,0 +1,2651 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &747031646040080265
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4415813736177554842}
+  - component: {fileID: 1654371105689811297}
+  m_Layer: 0
+  m_Name: DerivedShapes
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4415813736177554842
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 747031646040080265}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 3136680137140398519}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1654371105689811297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 747031646040080265}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa40ceb6428c0854ebd1d2d0afa96146, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: DerivedShapes
+  Group: Shapes
+  Sensitivity: 1
+  FeatureConfig:
+  - FeatureName: PointThin
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/CornerThin
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/PointThin
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: PointThick
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/CornerThick
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/PointThick
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Open
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/CornerFull
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Paper
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Spread
+      Operation: 2
+      Combiner: 1
+      ComparisonValue: 0.3
+      TransitionWidth: 0.39999998
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Grip
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Bomb
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Rock
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: OppositionIndex
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/OppositionIndexOk
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/OppositionIndexGrip
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+--- !u!1 &2102983775198484844
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8995285195339717560}
+  - component: {fileID: 3917051235494915669}
+  - component: {fileID: 729374061777414393}
+  m_Layer: 0
+  m_Name: Palm
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8995285195339717560
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102983775198484844}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 7573403725583989832}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3917051235494915669
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102983775198484844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 737eeace132dc6a44b57388fafcba0e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: TransformPalmBody
+  Group: Transform
+  FeatureTransform: {fileID: 0}
+  FeatureChirality: 0
+  FeatureForwardAxis: {x: 0, y: 1, z: 0}
+  ReferenceTransform: {fileID: 0}
+  ReferenceOffset:
+    position: {x: 0.03, y: 0.4, z: -0.1}
+    rotation: {x: 0.49999997, y: -0.49999997, z: -0.49999997, w: -0.49999997}
+  PositionScale: 3
+  RotationScale: 1
+  VelocityScale: 0.75
+  VelocityFiltering: 0.25
+  DebugFeature: 4
+--- !u!114 &729374061777414393
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102983775198484844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 737eeace132dc6a44b57388fafcba0e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: TransformPalmView
+  Group: Transform
+  FeatureTransform: {fileID: 0}
+  FeatureChirality: 0
+  FeatureForwardAxis: {x: 0, y: 1, z: 0}
+  ReferenceTransform: {fileID: 0}
+  ReferenceOffset:
+    position: {x: 0.1, y: -0.03, z: 0.35}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+  PositionScale: 5
+  RotationScale: 1
+  VelocityScale: 0.75
+  VelocityFiltering: 0.25
+  DebugFeature: 4
+--- !u!1 &6127142909057785676
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6267367217894947337}
+  - component: {fileID: 2933447316407649554}
+  m_Layer: 0
+  m_Name: BasicInteractions
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6267367217894947337
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6127142909057785676}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 3494045669780406129}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2933447316407649554
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6127142909057785676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa40ceb6428c0854ebd1d2d0afa96146, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: BasicInteractions
+  Group: Interaction
+  Sensitivity: 1
+  FeatureConfig:
+  - FeatureName: PokePointing
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./DerivedShapes/PointThin
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5155763
+      TransitionWidth: 0.7180685
+      MaxValue: 1.3271028
+      MinValue: -0.124610595
+    - FeatureSelector:
+        FeaturePath: ./DerivedShapes/PointThick
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5233645
+      TransitionWidth: 0.8582555
+      MaxValue: 1.2180685
+      MinValue: -0.124610595
+--- !u!1 &6678086221652202403
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4528922715356045392}
+  - component: {fileID: 7801950533250454753}
+  m_Layer: 0
+  m_Name: Pose
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4528922715356045392
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6678086221652202403}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 7573403726449601187}
+  m_Father: {fileID: 7573403725583989832}
+  m_RootOrder: 3
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7801950533250454753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6678086221652202403}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59dfec52c5204947b6a4c1ecb865460, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  GestureDetection: {fileID: 0}
+  Provider: {fileID: 0}
+  Name: Poses
+  FeatureSelectors:
+  - FeaturePath: ./BasicPoses
+  Threshold: 0.5
+  Hysteresis: 0.1
+  UseMinFeature: 0
+  Event:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &7573403725583989833
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7573403725583989832}
+  - component: {fileID: 7573403725583989831}
+  m_Layer: 0
+  m_Name: HandFeatureProvider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7573403725583989832
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403725583989833}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 7573403726730088720}
+  - {fileID: 8995285195339717560}
+  - {fileID: 3136680137140398519}
+  - {fileID: 4528922715356045392}
+  - {fileID: 7573403726601539786}
+  - {fileID: 3494045669780406129}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7573403725583989831
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403725583989833}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4c85ef55c41dca84e87f219859ab6752, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  GestureDetection: {fileID: 0}
+  ProviderName: LeftHand
+  Chirality: 0
+  Skeleton: {fileID: 0}
+--- !u!1 &7573403726449601188
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7573403726449601187}
+  - component: {fileID: 4593904662259499104}
+  m_Layer: 0
+  m_Name: BasicPoses
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7573403726449601187
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726449601188}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 4528922715356045392}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4593904662259499104
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726449601188}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa40ceb6428c0854ebd1d2d0afa96146, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: BasicPoses
+  Group: Poses
+  Sensitivity: 1
+  FeatureConfig:
+  - FeatureName: CornerThinBottomForward
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/CornerThin
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.30000007
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexView/RotationUpward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformThumbView/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionInward
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionDownward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.2
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: CornerThickBottomForward
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/CornerThick
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.30000007
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexView/RotationUpward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformThumbView/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionInward
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionDownward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.2
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: CornerFullBottomForward
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/CornerFull
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexView/RotationUpward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformThumbView/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionInward
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionDownward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.2
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: CornerThinTopForward
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/CornerThin
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.30000007
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexView/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformThumbView/RotationDownward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionInward
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionDownward
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.2
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: CornerThickTopForward
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/CornerThick
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.30000007
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexView/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformThumbView/RotationDownward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionInward
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionDownward
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.2
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: CornerFullTopForward
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/CornerFull
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexView/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformThumbView/RotationDownward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionInward
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmView/PositionDownward
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.2
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Stop
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./DerivedShapes/Open
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationForward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexBody/RotationUpward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Shake
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./DerivedShapes/Open
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexBody/RotationForward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Vertical
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./DerivedShapes/Open
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexBody/RotationUpward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Beg
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./DerivedShapes/Open
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationUpward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexBody/RotationForward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Horizontal
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./DerivedShapes/Open
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationDownward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexBody/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Pat
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./DerivedShapes/Open
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.30000007
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationDownward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexBody/RotationForward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: ThumbsUp
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Bomb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformThumbBody/RotationUpward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: ThumbsDown
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Bomb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformThumbBody/RotationDownward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: PeaceForward
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Scissor
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationForward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexBody/RotationUpward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: PeaceBackward
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Scissor
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationBackward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: PeaceDance
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Scissor
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationForward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexView/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Cut
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicShapes/Scissor
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformPalmBody/RotationInward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./TransformIndexBody/RotationForward
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+--- !u!1 &7573403726548709692
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7573403726548709691}
+  - component: {fileID: 5585831493159175055}
+  m_Layer: 0
+  m_Name: BasicShapes
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7573403726548709691
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726548709692}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 3136680137140398519}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5585831493159175055
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726548709692}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa40ceb6428c0854ebd1d2d0afa96146, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: BasicShapes
+  Group: Shapes
+  Sensitivity: 1
+  FeatureConfig:
+  - FeatureName: CornerThin
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/ThumbIndex
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: PointThin
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: CornerThick
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/ThumbIndex
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/IndexMiddle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: PointThick
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/ThumbIndex
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.85
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/IndexMiddle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Scissor
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/IndexMiddle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: CornerFull
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/ThumbIndex
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/IndexMiddle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/MiddleRing
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/RingPinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Love
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Opposition/Middle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.20000005
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Horns
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Opposition/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.29999995
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Opposition/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Vulcan
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/ThumbIndex
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/IndexMiddle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/MiddleRing
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/RingPinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Spread
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/ThumbIndex
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/IndexMiddle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/MiddleRing
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/RingPinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Paper
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/ThumbIndex
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/IndexMiddle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/MiddleRing
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/RingPinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: OppositionIndexOk
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Opposition/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Curl/Index
+      Operation: 2
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: OppositionIndexGrip
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Opposition/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Opposition/Middle
+      Operation: 2
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: OppositionDouble
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Opposition/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Opposition/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.8
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: OppositionMiddle
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Opposition/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.8
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Bomb
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Curl/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Curl/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Curl/Ring
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Curl/Pinky
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.7
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/ThumbIndex
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Rock
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Thumb
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.3
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Flick
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.4
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Claw
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Extension/Thumb
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Index
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Middle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Ring
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Extension/Pinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/IndexMiddle
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Abduction/ThumbIndex
+      Operation: 0
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.3
+      MaxValue: 1
+      MinValue: 0
+--- !u!1 &7573403726601539787
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7573403726601539786}
+  m_Layer: 0
+  m_Name: Gesture
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7573403726601539786
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726601539787}
+  m_LocalRotation: {x: -0, y: -0.0000000032596286, z: 0.000000014901159, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 7573403725583989832}
+  m_RootOrder: 4
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &7573403726730088721
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7573403726730088720}
+  - component: {fileID: 4580430419650664389}
+  - component: {fileID: 5372980810264835617}
+  - component: {fileID: 4550985427180398933}
+  - component: {fileID: 6789411913461620164}
+  - component: {fileID: 6485270246572502331}
+  - component: {fileID: 1408075557681893020}
+  - component: {fileID: 6580839335485157879}
+  - component: {fileID: 6673890764282646063}
+  - component: {fileID: 4117665543507036290}
+  m_Layer: 0
+  m_Name: Finger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7573403726730088720
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 7573403725583989832}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4580430419650664389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ccb6c49463f5944896719764713629d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: Curl
+  Group: Finger
+  Sensitivity: 1
+  FeatureConfig:
+  - Digit: 0
+    MinDistance: 0.065
+    MaxDistance: 0.085
+  - Digit: 1
+    MinDistance: 0.035
+    MaxDistance: 0.0825
+  - Digit: 2
+    MinDistance: 0.045
+    MaxDistance: 0.09
+  - Digit: 3
+    MinDistance: 0.035
+    MaxDistance: 0.085
+  - Digit: 4
+    MinDistance: 0.03
+    MaxDistance: 0.07
+--- !u!114 &5372980810264835617
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f0f266c4d10c1043b88306c37e86e36, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: Flexion
+  Group: Finger
+  Sensitivity: 1
+  FeatureConfig:
+  - Digit: 0
+    MinAngle: -15
+    MaxAngle: -60
+  - Digit: 1
+    MinAngle: 10
+    MaxAngle: 60
+  - Digit: 2
+    MinAngle: 10
+    MaxAngle: 65
+  - Digit: 3
+    MinAngle: 10
+    MaxAngle: 65
+  - Digit: 4
+    MinAngle: 10
+    MaxAngle: 65
+--- !u!114 &4550985427180398933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25ac3412058df804cb4d0e5b5add5725, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: Abduction
+  Group: Finger
+  Sensitivity: 1
+  FeatureConfig:
+  - Digit: 0
+    MinAngle: 28
+    MaxAngle: 70
+  - Digit: 1
+    MinAngle: 15
+    MaxAngle: 30
+  - Digit: 2
+    MinAngle: 12
+    MaxAngle: 20
+  - Digit: 3
+    MinAngle: 19
+    MaxAngle: 25
+--- !u!114 &6789411913461620164
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dfa9670cdd24a2a43a4d1a40341cdcb4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: Opposition
+  Group: Finger
+  Sensitivity: 1
+  FeatureConfig:
+  - Digit: 1
+    MinDistance: 0.0125
+    MaxDistance: 0.12
+  - Digit: 2
+    MinDistance: 0.0125
+    MaxDistance: 0.15
+  - Digit: 3
+    MinDistance: 0.02
+    MaxDistance: 0.15
+  - Digit: 4
+    MinDistance: 0.015
+    MaxDistance: 0.17
+--- !u!114 &6485270246572502331
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 737eeace132dc6a44b57388fafcba0e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: TransformIndexBody
+  Group: Transform
+  FeatureTransform: {fileID: 0}
+  FeatureChirality: 0
+  FeatureForwardAxis: {x: -1, y: 0, z: 0}
+  ReferenceTransform: {fileID: 0}
+  ReferenceOffset:
+    position: {x: 0.03, y: 0.5, z: -0.1}
+    rotation: {x: 0.49999997, y: -0.49999997, z: -0.49999997, w: -0.49999997}
+  PositionScale: 3
+  RotationScale: 1
+  VelocityScale: 0.75
+  VelocityFiltering: 0.25
+  DebugFeature: 4
+--- !u!114 &1408075557681893020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 737eeace132dc6a44b57388fafcba0e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: TransformThumbBody
+  Group: Transform
+  FeatureTransform: {fileID: 0}
+  FeatureChirality: 0
+  FeatureForwardAxis: {x: -1, y: 0, z: 0}
+  ReferenceTransform: {fileID: 0}
+  ReferenceOffset:
+    position: {x: 0.03, y: 0.5, z: -0.1}
+    rotation: {x: 0.49999997, y: -0.49999997, z: -0.49999997, w: -0.49999997}
+  PositionScale: 3
+  RotationScale: 1
+  VelocityScale: 0.75
+  VelocityFiltering: 0.25
+  DebugFeature: 4
+--- !u!114 &6580839335485157879
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 737eeace132dc6a44b57388fafcba0e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: TransformIndexView
+  Group: Transform
+  FeatureTransform: {fileID: 0}
+  FeatureChirality: 0
+  FeatureForwardAxis: {x: -1, y: 0, z: 0}
+  ReferenceTransform: {fileID: 0}
+  ReferenceOffset:
+    position: {x: 0.1, y: -0.03, z: 0.35}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+  PositionScale: 5
+  RotationScale: 1
+  VelocityScale: 0.75
+  VelocityFiltering: 0.25
+  DebugFeature: 4
+--- !u!114 &6673890764282646063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 737eeace132dc6a44b57388fafcba0e5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: TransformThumbView
+  Group: Transform
+  FeatureTransform: {fileID: 0}
+  FeatureChirality: 0
+  FeatureForwardAxis: {x: -1, y: 0, z: 0}
+  ReferenceTransform: {fileID: 0}
+  ReferenceOffset:
+    position: {x: 0.1, y: -0.03, z: 0.35}
+    rotation: {x: 0, y: 0, z: 0, w: 1}
+  PositionScale: 5
+  RotationScale: 1
+  VelocityScale: 0.75
+  VelocityFiltering: 0.25
+  DebugFeature: 4
+--- !u!114 &4117665543507036290
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7573403726730088721}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa40ceb6428c0854ebd1d2d0afa96146, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: Extension
+  Group: Finger
+  Sensitivity: 1
+  FeatureConfig:
+  - FeatureName: Thumb
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Curl/Thumb
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.70000005
+      TransitionWidth: 1
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Thumb
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.6
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Index
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Curl/Index
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Index
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Middle
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Curl/Middle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Middle
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.75
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Ring
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Curl/Ring
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Ring
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.75
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+  - FeatureName: Pinky
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./Curl/Pinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+    - FeatureSelector:
+        FeaturePath: ./Flexion/Pinky
+      Operation: 1
+      Combiner: 0
+      ComparisonValue: 0.5
+      TransitionWidth: 0.5
+      MaxValue: 1
+      MinValue: 0
+--- !u!1 &7612906030109799547
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3136680137140398519}
+  - component: {fileID: 6643367322701583579}
+  m_Layer: 0
+  m_Name: Shape
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3136680137140398519
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7612906030109799547}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 7573403726548709691}
+  - {fileID: 4415813736177554842}
+  m_Father: {fileID: 7573403725583989832}
+  m_RootOrder: 2
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6643367322701583579
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7612906030109799547}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59dfec52c5204947b6a4c1ecb865460, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  GestureDetection: {fileID: 0}
+  Provider: {fileID: 0}
+  Name: Shapes
+  FeatureSelectors:
+  - FeaturePath: ./BasicShapes
+  Threshold: 0.5
+  Hysteresis: 0.1
+  UseMinFeature: 0
+  Event:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &8803846975500332040
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6598375209398462559}
+  - component: {fileID: 1467871253807892933}
+  m_Layer: 0
+  m_Name: DerivedInteractions
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6598375209398462559
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8803846975500332040}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 3494045669780406129}
+  m_RootOrder: 1
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1467871253807892933
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8803846975500332040}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa40ceb6428c0854ebd1d2d0afa96146, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Provider: {fileID: 0}
+  DebugVisualizer: {fileID: 0}
+  EnableDebugVisualization: 0
+  RecognizerName: DerivedInteractions
+  Group: Interaction
+  Sensitivity: 1
+  FeatureConfig:
+  - FeatureName: IntentToPoke
+    Scale: 1
+    Comparisons:
+    - FeatureSelector:
+        FeaturePath: ./BasicInteractions/PokePointing
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5389408
+      TransitionWidth: 0.76479745
+      MaxValue: 1.3426791
+      MinValue: -0.20249222
+    - FeatureSelector:
+        FeaturePath: ./BasicPoses/Pat
+      Operation: 0
+      Combiner: 1
+      ComparisonValue: 0.5
+      TransitionWidth: 1
+      MaxValue: 1.3457947
+      MinValue: -0.24610573
+--- !u!1 &9061181461986107261
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3494045669780406129}
+  m_Layer: 0
+  m_Name: Interaction
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3494045669780406129
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9061181461986107261}
+  m_LocalRotation: {x: -0, y: -0.0000000032596286, z: 0.000000014901159, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children:
+  - {fileID: 6267367217894947337}
+  - {fileID: 6598375209398462559}
+  m_Father: {fileID: 7573403725583989832}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

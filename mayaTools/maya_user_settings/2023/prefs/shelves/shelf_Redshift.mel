@@ -1,0 +1,734 @@
+global proc shelf_Redshift () {
+    global string $gBuffStr;
+    global string $gBuffStr0;
+    global string $gBuffStr1;
+
+
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Redshift Render View" 
+        -docTag "Redshift/RenderView" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Redshift Render View" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_rv.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_rv.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftRvShow;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Render" 
+        -docTag "Redshift/Render" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Render" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_render.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_render.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftRvRender \"render\" \"\";" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "IPR" 
+        -docTag "Redshift/IPR" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "IPR" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_ipr.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_ipr.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftRvRender \"ipr\" \"\";" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Redshift Render Settings" 
+        -docTag "Redshift/RenderSettings" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Redshift Render Settings" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_settings.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_settings.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftRenderSettings;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Create Area Light" 
+        -docTag "Redshift/CreatePhysicalLight" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Create Physical Light" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightArea.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightArea.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateLight \"RedshiftPhysicalLight\";\nrename \"rsAreaLight#\";" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+        -mi "Area Light" ( "redshiftChangeShelfButton(\"CreatePhysicalLight\", \"Create Area Light\", \"redshiftCreateLight \\\"RedshiftPhysicalLight\\\"; rename \\\"rsAreaLight#\\\";\", \"rs_lightArea.svg\")" )
+        -mi "Point Light" ( "redshiftChangeShelfButton(\"CreatePhysicalLight\", \"Create Point Light\", \"redshiftCreateLight \\\"RedshiftPhysicalLight\\\"; rename \\\"rsPointLight#\\\"; string $rsLight = stringArrayToString(`ls -sl`,\\\"\\\"); string $rsLightShape[] = `listRelatives -s $rsLight`; setAttr ($rsLightShape[0]+\\\".lightType\\\") 1;\", \"rs_lightPoint.svg\")" )
+        -mi "Spot Light" ( "redshiftChangeShelfButton(\"CreatePhysicalLight\", \"Create Spot Light\", \"redshiftCreateLight \\\"RedshiftPhysicalLight\\\"; rename \\\"rsSpotLight#\\\"; string $rsLight = stringArrayToString(`ls -sl`,\\\"\\\"); string $rsLightShape[] = `listRelatives -s $rsLight`; setAttr ($rsLightShape[0]+\\\".lightType\\\") 2;\", \"rs_lightSpot.svg\")" )
+        -mi "Directional Light" ( "redshiftChangeShelfButton(\"CreatePhysicalLight\", \"Create Directional Light\", \"redshiftCreateLight \\\"RedshiftPhysicalLight\\\"; rename \\\"rsDirectionalLight#\\\"; string $rsLight = stringArrayToString(`ls -sl`,\\\"\\\"); string $rsLightShape[] = `listRelatives -s $rsLight`; setAttr ($rsLightShape[0]+\\\".lightType\\\") 3;\", \"rs_lightDirectional.svg\")" )
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Create Portal Light" 
+        -docTag "Redshift/CreatePortalLight" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Create Portal Light" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightPortal.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightPortal.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateLight \"RedshiftPortalLight\";" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Create IES Light" 
+        -docTag "Redshift/CreateIESLight" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Create IES Light" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightIES.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightIES.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateLight \"RedshiftIESLight\";" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Create Dome Light" 
+        -docTag "Redshift/CreateDomeLight" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Create Dome Light" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightDome.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightDome.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateDomeLight;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Create Sun & Sky" 
+        -docTag "Redshift/CreateSunSky" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Create Sun & Sky" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightSunSky.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_lightSunSky.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateSunSky;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Create Redshift Volume Shape w/ Material" 
+        -docTag "Redshift/Volume" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Create Redshift Volume" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_volumeMat.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_volumeMat.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateVolumeShapeWithMaterial();" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+        -mi "Redshift Volume Shape w/ Material" ( "redshiftChangeShelfButton(\"Volume\", \"Create Redshift Volume Shape w/ Material\", \"redshiftCreateVolumeShapeWithMaterial();\", \"rs_volumeMat.png\")" )
+        -mi "Redshift Volume Shape" ( "redshiftChangeShelfButton(\"Volume\", \"Create Redshift Volume Shape\", \"createNode \\\"RedshiftVolumeShape\\\";\", \"rs_volume.svg\")" )
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Add Melanin Controls" 
+        -docTag "Redshift/Hair" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Add Melanin Controls" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_hair.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_hair.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftAddMelaninControls;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Create Curve Set" 
+        -docTag "Redshift/CurveSet" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Create Curve Set" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_curveSet.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_curveSet.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateCurveSetAndAddSelected;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Assign RSMaterial to selection" 
+        -docTag "Redshift/Material" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Assign Material RSMaterial" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_material.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_material.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateAndAssignRSMaterial();" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+        -mi "Assign Material RSMaterial" ( "redshiftChangeShelfButton(\"Material\", \"Assign RSMaterial to selection\", \"redshiftCreateAndAssignRSMaterial();\", \"rs_material.png\")" )
+        -mi "Assign Material RSMaterialBlender" ( "redshiftChangeShelfButton(\"Material\", \"Assign RSMaterialBlender to selection\", \"redshiftCreateAndAssignRSMaterialBlender();\", \"rs_matBlender.png\")" )
+        -mi "Assign Material RSHair" ( "redshiftChangeShelfButton(\"Material\", \"Assign RSHair to selection\", \"redshiftCreateAndAssignRSHair();\", \"rs_matHair.png\")" )
+        -mi "Assign Material RSVolume" ( "redshiftChangeShelfButton(\"Material\", \"Assign RSVolume to selection\", \"redshiftCreateAndAssignRSVolume();\", \"rs_matVolume.png\")" )
+        -mi "Assign Material RSCarPaint" ( "redshiftChangeShelfButton(\"Material\", \"Assign RSCarPaint to selection\", \"redshiftCreateAndAssignRSCarPaint();\", \"rs_matCarPaint.png\")" )
+        -mi "Assign Material RSIncandescent" ( "redshiftChangeShelfButton(\"Material\", \"Assign RSIncandescent to selection\", \"redshiftCreateAndAssignRSIncandescent();\", \"rs_matIncandescent.png\")" )
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Create Redshift Proxy" 
+        -docTag "Redshift/CreateProxy" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Create Redshift Proxy" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_proxyCreate.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_proxyCreate.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateProxy;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Export Redshift Proxy" 
+        -docTag "Redshift/ExportProxy" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Export Redshift Proxy" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_proxyExport.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_proxyExport.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftExportSelectedAsProxy;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Convert to Redshift Proxy" 
+        -docTag "Redshift/ConvertProxy" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Convert to Redshift Proxy" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_proxyConvert.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_proxyConvert.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftConvertToProxy;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Create Bake Set" 
+        -docTag "Redshift/BakeSet" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Create Bake Set" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_bakeSet.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_bakeSet.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftCreateBakeSet;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Bake" 
+        -docTag "Redshift/Bake" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Bake" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_bake.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_bake.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftBake;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Show Feedback Display" 
+        -docTag "Redshift/FeedbackDisplay" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Show Feedback Display" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_renderLog.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_renderLog.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "rsRender -showFeedbackDisplay;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Open Log File" 
+        -docTag "Redshift/LogFile" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Open Log File" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_log.png" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_log.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "launch -web (`rsDefines -q REDSHIFT_LOG_HTMLLOGPATH` + \"\\\\log.html\");" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+    shelfButton
+        -enableCommandRepeat 1
+        -flexibleWidthType 3
+        -flexibleWidthValue 32
+        -enable 1
+        -width 35
+        -height 34
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Help" 
+        -docTag "Redshift/Help" 
+        -enableBackground 0
+        -backgroundColor 0 0 0 
+        -highlightColor 0.321569 0.521569 0.65098 
+        -align "center" 
+        -label "Help" 
+        -labelOffset 0
+        -rotation 0
+        -flipX 0
+        -flipY 0
+        -useAlpha 1
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_toggleFeedback.svg" 
+        -image1 "C:/ProgramData/Redshift/Plugins/Maya/Common/icons/rs_toggleFeedback.svg" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "redshiftHelpOnSelection;" 
+        -sourceType "mel" 
+        -commandRepeatable 1
+        -flat 1
+    ;
+
+} 

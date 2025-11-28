@@ -1,0 +1,11 @@
+
+global proc AERampDeformerTemplate( string $name )
+{
+    editorTemplate -beginScrollLayout; 
+        editorTemplate -beginLayout "Ramp Deformer Attributes" -collapse 0;
+            editorTemplate -addControl "bulgeCurve";
+        editorTemplate -endLayout; 
+    editorTemplate -addExtraControls;
+    editorTemplate -endScrollLayout;
+    AEaddRampControl ( "bulgeCurve" );
+}

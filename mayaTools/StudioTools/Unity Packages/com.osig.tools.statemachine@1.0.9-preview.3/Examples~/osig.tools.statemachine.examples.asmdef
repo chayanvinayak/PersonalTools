@@ -1,0 +1,20 @@
+{
+    "name": "osig.tools.statemachine.examples",
+    "references": [
+        "GUID:87a5250444bc64f468c2061c404a9c17",
+        "GUID:a7f8a3dead421a94f92e35d31ced8c27",
+        "GUID:1ace04766ab9b614194f1e493c37a656",
+        "GUID:6bb7e45c5ecd08449bd3490a30a4988a",
+        "GUID:92ec0f3771212444d85c6ef2deb1b78f",
+        "GUID:cc8b241b62a6c8c4285f75d0bacfd62a"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": []
+}

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7012067140355338659
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7012067140355338661}
+  - component: {fileID: 7012067140355338660}
+  m_Layer: 0
+  m_Name: FilteredGameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7012067140355338661
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7012067140355338659}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.66791636, y: -1.0148586, z: 5.6964035}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7012067140355338660
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7012067140355338659}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df11709149eae734592eaaa8e9ffbca3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  PositionParameters:
+    FilterType: 0
+    singleExponentialParameters: {fileID: 11400000, guid: 2c0d313ffe8c9614ca0f0bfcde1afb1d,
+      type: 2}
+    simpleDoubleExponentialParameters: {fileID: 11400000, guid: 0a91d4f52046b794e93f04619f852833,
+      type: 2}
+    doubleExponentialParameters: {fileID: 11400000, guid: 6b53fe7de881d394688f4e7345c386ee,
+      type: 2}
+    oneEuroParameters: {fileID: 11400000, guid: c003f702de4075e43ac5229a61790baf,
+      type: 2}
+    oneRupeeParameters: {fileID: 11400000, guid: 4eef5404da779054ab80cc9daac09f9d,
+      type: 2}
+  RotationParameters:
+    FilterType: 0
+    singleExponentialParameters: {fileID: 11400000, guid: da85c123529af7a40aedaefa95e707de,
+      type: 2}
+    simpleDoubleExponentialParameters: {fileID: 11400000, guid: 1a7f1a41875195142ae8a9bc566b3f11,
+      type: 2}
+    doubleExponentialParameters: {fileID: 11400000, guid: b4912ac82a40fb141a58d15b49c7843c,
+      type: 2}
+    oneEuroParameters: {fileID: 11400000, guid: 618ca62fd3d36e74291ec102032f4fa6,
+      type: 2}
+    oneRupeeParameters: {fileID: 11400000, guid: bf9a0e639f4ac5f47834ce010299d861,
+      type: 2}

@@ -1,0 +1,24 @@
+{
+    "name": "ITK.Core",
+    "rootNamespace": "ITK",
+    "references": [
+        "ITK.Filtering",
+        "ITK.Recording",
+        "ITK.Inspector",
+        "ITK.Depend",
+        "ITK.TweenKit",
+        "ITK.Util",
+        "ITK.Player",
+        "ITK.DebugVisualizer",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

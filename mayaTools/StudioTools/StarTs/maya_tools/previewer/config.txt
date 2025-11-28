@@ -1,0 +1,2 @@
+[Config]
+serverIp = 10.217.135.101

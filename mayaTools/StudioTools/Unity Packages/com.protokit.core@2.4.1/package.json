@@ -1,0 +1,17 @@
+{
+  "name": "com.protokit.core",
+  "displayName": "[Protokit] Core",
+  "version": "2.4.1",
+  "unity": "2019.3",
+  "description": "Core package for the prototyping toolkit.  This package contains a number of different helpers and utilities for basic Prototyping work.",
+  "dependencies": {
+    "com.protokit.keystore": "1.0.4",
+    "com.thirdparty.csharp.dlls.buffers": "1.0.0",
+    "com.protokit.browser": "1.1.4"
+  },
+  "author": {
+    "name": "Alex Marcolina",
+    "email": "amarcolina@fb.com",
+    "url": "https://fb.workplace.com/profile.php?id=100027345590466"
+  }
+}

@@ -1,0 +1,11 @@
+import maya.cmds as cmds
+cmds.loadPlugin(r'D:\DropBox\ZbrushFile\TransferMap\example_05 - 2 Custom Node\wheel.py')
+node = cmds.createNode("WheelNode")
+wheel = "pPipe1"
+wheelShape = "polyPipe1"
+body = "pCube1"
+bodyShape = "polyCube1"
+
+cmds.connectAttr(wheelShape+".radius",node+".radius",f=True)
+cmds.connectAttr(body+".translateZ",node+".translate",f=True)
+cmds.connectAttr(node+".rotation",wheel+".rotateX",f=True)

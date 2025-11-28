@@ -1,0 +1,22 @@
+{
+  "name": "com.itk.foundation.filtering",
+  "displayName": "[ITK] Filtering",
+  "version": "19.0.0",
+  "unity": "2020.3",
+  "description": "Interaction Toolkit Filtering",
+  "author": {},
+  "keywords": [
+    "ITK",
+    "Interaction",
+    "Toolkit",
+    "Foundation",
+    "Filter",
+    "OneEuro",
+    "Signal"
+  ],
+  "type": "library",
+  "hideInEditor": false,
+  "dependencies": {
+    "com.itk.foundation.inspector": "19.0.0"
+  }
+}

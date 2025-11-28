@@ -1,0 +1,27 @@
+{
+  "name": "com.osig.tools.layout",
+  "displayName": "[UI] Layouts",
+  "version": "2.0.3-preview.1",
+  "unity": "2020.3",
+  "description": "This package provides a collection of components that control the spacing and sizing of gameObjects relative to each other.  This package is specifically tuned to be used for arranging and laying out user interfaces, but is also powerful enough to be used for things that are not user interfaces too!\n\nThe power of this package is that it provides:\n* Powerful components used for all your UI layout needs\n* Integration with the Dynamic Units package, allowing you to work in Pixels easily \n* The Third Dimension as a first class citizen, make interfaces with depth and thickness!\n\n",
+  "dependencies": {
+    "com.osig.tools.utility": "1.0.19",
+    "com.osig.tools.units": "1.0.3",
+    "com.unity.textmeshpro": "2.0.1"
+  },
+  "samples": [
+    {
+      "displayName": "Layout Example Scenes",
+      "path": "Samples/ExampleScenes~"
+    },
+    {
+      "displayName": "Make Your Own Layout Components",
+      "path": "Samples/LayoutComponentCreation~"
+    }
+  ],
+  "author": {
+    "name": "Alex Marcolina",
+    "email": "amarcolina@fb.com",
+    "url": "https://fb.workplace.com/profile.php?id=100027345590466"
+  }
+}

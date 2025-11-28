@@ -1,0 +1,26 @@
+{
+  "name": "com.osig.tools.figmaunity",
+  "displayName": "[Protokit] FigmaUnity",
+  "version": "19.0.18",
+  "description": "Figma to Unity\nFigma Plugin: https://fburl.com/figmaunityplugin\nDesign Guidelines: https://www.figma.com/file/avjosQExh6q2MgS3sUR38K/Design-Guidelines\nDocumentation: https://fburl.com/figmaunity\nAnnouncement Group: https://fb.workplace.com/groups/483628486249495",
+  "type": "tool",
+  "author": {
+    "name": "Chayan Goswami",
+    "email": "chayan@fb.com",
+    "url": "https://fb.workplace.com/profile.php?id=100020276950297"
+  },
+  "keywords": [
+    "Figma",
+    "FigmaUnity",
+    "SketchUnity"
+  ],
+  "dependencies": {
+    "com.unity.textmeshpro": "3.0.6",
+    "com.osig.tools.statemachine": "1.0.9-preview.3",
+    "com.osig.tools.ui": "19.0.0-preview.25",
+    "com.osig.ocui.components": "19.0.0-preview.25",
+    "com.osig.tools.layout": "2.0.3-preview.1",
+    "com.spark.thirdparty.simplejson": "1.1.0"
+  },
+  "unity": "2020.3"
+}

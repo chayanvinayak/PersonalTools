@@ -1,0 +1,16 @@
+{
+  "name": "com.osig.tools.units",
+  "displayName": "[Util] Dynamic Units",
+  "version": "1.0.3",
+  "unity": "2019.3",
+  "description": "Allows your behaviors to specify size by meters, pixels, or degrees.  Has many configurable settings that provide a lot of flexibility.",
+  "samples": [],
+  "dependencies": {
+    "com.osig.tools.utility": "1.0.19"
+  },
+  "author": {
+    "name": "Alex Marcolina",
+    "email": "amarcolina@fb.com",
+    "url": "https://fb.workplace.com/profile.php?id=100027345590466"
+  }
+}

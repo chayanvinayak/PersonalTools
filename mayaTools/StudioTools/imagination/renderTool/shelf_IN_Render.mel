@@ -1,0 +1,32 @@
+global proc shelf_IN_Render () {
+    global string $gBuffStr;
+    global string $gBuffStr0;
+    global string $gBuffStr1;
+	
+	shelfButton
+        -enableCommandRepeat 1
+        -enable 1
+        -width 35
+        -height 35
+        -manage 1
+        -visible 1
+        -preventOverride 0
+        -annotation "Render-Tool" 
+        -enableBackground 0
+        -align "center" 
+        -label "import AlienbrainMaya\nimport res\n\nreload(AlienbrainMaya)\nreload(..." 
+        -labelOffset 0
+        -font "plainLabelFont" 
+        -overlayLabelColor 0.8 0.8 0.8 
+        -overlayLabelBackColor 0 0 0 0.5 
+        -image "Z:/Art_Tools/maya/python/imagination/renderTool/renderTool.png" 
+        -image1 "Z:/Art_Tools/maya/python/imagination/renderTool/renderTool.png" 
+        -style "iconOnly" 
+        -marginWidth 1
+        -marginHeight 1
+        -command "import AlienbrainMaya\nimport res\n\nreload(AlienbrainMaya)\nreload(res)\n\n#AlienbrainMaya.getLatest(res.path_artTools_mayaPython)\n#AlienbrainMaya.getLatest(res.path_artTools_mayaScripts)\n\n\n#------------------------------------------\n\nimport sys,os\npath = sys.path \nnewPath = \"Z:/Art_Tools/maya/python/imagination\"\nAlienbrainMaya.getLatest(newPath+\"/renderTool\")\nif not (newPath in path):\n    sys.path.append(newPath)\nfrom renderTool import renderTool as rT\nsys.path.remove(newPath)\n    \nreload(rT)\nrT.main()\n" 
+        -sourceType "python" 
+        -commandRepeatable 1
+    ;
+
+} 

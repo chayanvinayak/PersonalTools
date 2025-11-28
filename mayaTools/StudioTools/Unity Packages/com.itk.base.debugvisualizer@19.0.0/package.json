@@ -1,0 +1,26 @@
+{
+  "name": "com.itk.base.debugvisualizer",
+  "displayName": "[ITK] Debug Visualizer",
+  "version": "19.0.0",
+  "unity": "2020.3",
+  "description": "Interaction Toolkit Debug Visualizer",
+  "author": {},
+  "keywords": [
+    "ITK",
+    "Interaction",
+    "Toolkit",
+    "Debug",
+    "Visualizer",
+    "Immediate",
+    "Draw"
+  ],
+  "dependencies": {
+    "com.itk.foundation.util": "19.0.0",
+    "com.itk.foundation.filtering": "19.0.0",
+    "com.itk.foundation.inspector": "19.0.0",
+    "com.thirdparty.fonts.roboto": "2.1.1",
+    "com.unity.textmeshpro": "3.0.6"
+  },
+  "type": "library",
+  "hideInEditor": false
+}

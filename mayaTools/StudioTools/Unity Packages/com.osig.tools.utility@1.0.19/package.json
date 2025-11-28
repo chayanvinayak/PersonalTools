@@ -1,0 +1,8 @@
+{
+  "name": "com.osig.tools.utility",
+  "displayName": "[Util] Scripting Utilities",
+  "version": "1.0.19",
+  "unity": "2019.1",
+  "description": "Package of general scripting utilities and helpers that can be used by other packages.\n\nIncludes:\n - EditorBase: A helper class for accelerating the process of creating custom editors.\n - BezierAnimationCurve: A variant of AnimationCurve that allows you to specify curves using bezier parameters.  Comes with a bunch of presets.\n - UnityEvent Definitions: A bunch of non-generic UnityEvent classes for common primitives and Unity types.\n - Interpolators: A bunch of interpolator types that can make it easier when you need to write generic code that interpolates values.\n - Transform Extensions: MonoBehavior with setters for all Transform local and world parameters.\n - Inline List: A data structure to allow List-style operations without Heap allocation.",
+  "samples": []
+}

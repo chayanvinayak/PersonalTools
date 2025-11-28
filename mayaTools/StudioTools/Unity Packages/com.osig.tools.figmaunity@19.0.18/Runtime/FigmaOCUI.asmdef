@@ -1,0 +1,42 @@
+{
+    "name": "FigmaOCUI",
+    "rootNamespace": "",
+    "references": [
+        "GUID:921f6a119bc324303ae24c2979174be7",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:a7f8a3dead421a94f92e35d31ced8c27",
+        "GUID:1ace04766ab9b614194f1e493c37a656",
+        "GUID:b498593cc1ea4544f90772201b527d71",
+        "GUID:cfa5789d82965c64084c5cb1b5d43a88",
+        "GUID:cc8b241b62a6c8c4285f75d0bacfd62a",
+        "GUID:87a5250444bc64f468c2061c404a9c17",
+        "GUID:df76266762ba85743a833ec646375a80",
+        "GUID:23a187d4efac04f489afc94f2e0e0adb",
+        "GUID:de8d9f6bbe7887b4badb1dc75cd1191e",
+        "GUID:92ec0f3771212444d85c6ef2deb1b78f"
+    ],
+    "includePlatforms": [
+        "Android",
+        "Editor",
+        "iOS",
+        "LinuxStandalone64",
+        "macOSStandalone",
+        "WebGL",
+        "WindowsStandalone32",
+        "WindowsStandalone64"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.osig.tools.ui",
+            "expression": "0.0.24",
+            "define": "OCUI"
+        }
+    ],
+    "noEngineReferences": false
+}

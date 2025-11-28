@@ -1,0 +1,29 @@
+{
+    "name": "osig.tools.ui.editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:cfa5789d82965c64084c5cb1b5d43a88",
+        "GUID:e61ce01a892b9cf45968bb00ee9e39b6",
+        "GUID:a7f8a3dead421a94f92e35d31ced8c27",
+        "GUID:6bb7e45c5ecd08449bd3490a30a4988a",
+        "GUID:1ace04766ab9b614194f1e493c37a656",
+        "GUID:0aed137bb9c94394bae9557ff432b028",
+        "GUID:de8d9f6bbe7887b4badb1dc75cd1191e",
+        "GUID:23a187d4efac04f489afc94f2e0e0adb",
+        "GUID:343deaaf83e0cee4ca978e7df0b80d21",
+        "GUID:2bafac87e7f4b9b418d9448d219b01ab",
+        "GUID:0acc523941302664db1f4e527237feb3",
+        "GUID:27619889b8ba8c24980f49ee34dbb44a"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

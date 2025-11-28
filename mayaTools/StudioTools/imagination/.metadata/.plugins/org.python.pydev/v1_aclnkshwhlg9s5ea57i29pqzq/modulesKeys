@@ -1,0 +1,1733 @@
+MODULES_MANAGER_V2
+--COMMON--
+0=C:\Program Files\Autodesk\Maya2012\bin\python26.zip
+--END-COMMON--
+MODULES_MANAGER_V2
+3dGraphics|C:\Program Files\Autodesk\Maya2012\bin\3dGraphics.dll
+AG|C:\Program Files\Autodesk\Maya2012\bin\AG.dll
+AnimEngine|C:\Program Files\Autodesk\Maya2012\bin\AnimEngine.dll
+AnimSlice|C:\Program Files\Autodesk\Maya2012\bin\AnimSlice.dll
+AnimUISlice|C:\Program Files\Autodesk\Maya2012\bin\AnimUISlice.dll
+AppVersion|C:\Program Files\Autodesk\Maya2012\bin\AppVersion.dll
+ArubaModelBase|C:\Program Files\Autodesk\Maya2012\bin\ArubaModelBase.dll
+ArubaModelDefn|C:\Program Files\Autodesk\Maya2012\bin\ArubaModelDefn.dll
+Ashli|C:\Program Files\Autodesk\Maya2012\bin\Ashli.dll
+AshliFX|C:\Program Files\Autodesk\Maya2012\bin\AshliFX.dll
+AutoCam|C:\Program Files\Autodesk\Maya2012\bin\AutoCam.dll
+Base|C:\Program Files\Autodesk\Maya2012\bin\Base.dll
+BaseHTTPServer|0|BaseHTTPServer.py|1
+Bastion|0|Bastion.py|1
+CGIHTTPServer|0|CGIHTTPServer.py|1
+Cloth|C:\Program Files\Autodesk\Maya2012\bin\Cloth.dll
+CommandEngine|C:\Program Files\Autodesk\Maya2012\bin\CommandEngine.dll
+ConfigParser|0|ConfigParser.py|1
+Cookie|0|Cookie.py|1
+DataModel|C:\Program Files\Autodesk\Maya2012\bin\DataModel.dll
+DeformSlice|C:\Program Files\Autodesk\Maya2012\bin\DeformSlice.dll
+DeformUISlice|C:\Program Files\Autodesk\Maya2012\bin\DeformUISlice.dll
+DependCommand|C:\Program Files\Autodesk\Maya2012\bin\DependCommand.dll
+DependEngine|C:\Program Files\Autodesk\Maya2012\bin\DependEngine.dll
+Devices|C:\Program Files\Autodesk\Maya2012\bin\Devices.dll
+DocXMLRPCServer|0|DocXMLRPCServer.py|1
+DynSlice|C:\Program Files\Autodesk\Maya2012\bin\DynSlice.dll
+DynUISlice|C:\Program Files\Autodesk\Maya2012\bin\DynUISlice.dll
+ExplorerSlice|C:\Program Files\Autodesk\Maya2012\bin\ExplorerSlice.dll
+ExtensionLayer|C:\Program Files\Autodesk\Maya2012\bin\ExtensionLayer.dll
+Foundation|C:\Program Files\Autodesk\Maya2012\bin\Foundation.dll
+GeometryAlg|C:\Program Files\Autodesk\Maya2012\bin\GeometryAlg.dll
+GeometryDefn|C:\Program Files\Autodesk\Maya2012\bin\GeometryDefn.dll
+GeometryEngine|C:\Program Files\Autodesk\Maya2012\bin\GeometryEngine.dll
+HTMLParser|0|HTMLParser.py|1
+HWDirectX|C:\Program Files\Autodesk\Maya2012\bin\HWDirectX.dll
+HWFoundation|C:\Program Files\Autodesk\Maya2012\bin\HWFoundation.dll
+HWGL|C:\Program Files\Autodesk\Maya2012\bin\HWGL.dll
+HWRender|C:\Program Files\Autodesk\Maya2012\bin\HWRender.dll
+HWRenderMaya|C:\Program Files\Autodesk\Maya2012\bin\HWRenderMaya.dll
+IMFBase|C:\Program Files\Autodesk\Maya2012\bin\IMFBase.dll
+Image|C:\Program Files\Autodesk\Maya2012\bin\Image.dll
+ImageAlg|C:\Program Files\Autodesk\Maya2012\bin\ImageAlg.dll
+ImageDefn|C:\Program Files\Autodesk\Maya2012\bin\ImageDefn.dll
+ImageUI|C:\Program Files\Autodesk\Maya2012\bin\ImageUI.dll
+JasperSlice|C:\Program Files\Autodesk\Maya2012\bin\JasperSlice.dll
+KinSlice|C:\Program Files\Autodesk\Maya2012\bin\KinSlice.dll
+KinUISlice|C:\Program Files\Autodesk\Maya2012\bin\KinUISlice.dll
+MC3|C:\Program Files\Autodesk\Maya2012\bin\MC3.dll
+Manips|C:\Program Files\Autodesk\Maya2012\bin\Manips.dll
+MgMdfModel|C:\Program Files\Autodesk\Maya2012\bin\MgMdfModel.dll
+MgMdfParser|C:\Program Files\Autodesk\Maya2012\bin\MgMdfParser.dll
+MimeWriter|0|MimeWriter.py|1
+ModelSlice|C:\Program Files\Autodesk\Maya2012\bin\ModelSlice.dll
+ModelUISlice|C:\Program Files\Autodesk\Maya2012\bin\ModelUISlice.dll
+Modifiers|C:\Program Files\Autodesk\Maya2012\bin\Modifiers.dll
+Nurbs|C:\Program Files\Autodesk\Maya2012\bin\Nurbs.dll
+NurbsEngine|C:\Program Files\Autodesk\Maya2012\bin\NurbsEngine.dll
+NurbsSlice|C:\Program Files\Autodesk\Maya2012\bin\NurbsSlice.dll
+NurbsUISlice|C:\Program Files\Autodesk\Maya2012\bin\NurbsUISlice.dll
+OGSMayaBridge|C:\Program Files\Autodesk\Maya2012\bin\OGSMayaBridge.dll
+OGSRender|C:\Program Files\Autodesk\Maya2012\bin\OGSRender.dll
+OpenAL32|C:\Program Files\Autodesk\Maya2012\bin\OpenAL32.dll
+OpenGL
+OpenMaya|C:\Program Files\Autodesk\Maya2012\bin\OpenMaya.dll
+OpenMayaAnim|C:\Program Files\Autodesk\Maya2012\bin\OpenMayaAnim.dll
+OpenMayaFX|C:\Program Files\Autodesk\Maya2012\bin\OpenMayaFX.dll
+OpenMayaRender|C:\Program Files\Autodesk\Maya2012\bin\OpenMayaRender.dll
+OpenMayaUI|C:\Program Files\Autodesk\Maya2012\bin\OpenMayaUI.dll
+Poly|C:\Program Files\Autodesk\Maya2012\bin\Poly.dll
+PolyEngine|C:\Program Files\Autodesk\Maya2012\bin\PolyEngine.dll
+PolySlice|C:\Program Files\Autodesk\Maya2012\bin\PolySlice.dll
+PolyUISlice|C:\Program Files\Autodesk\Maya2012\bin\PolyUISlice.dll
+ProjectSlice|C:\Program Files\Autodesk\Maya2012\bin\ProjectSlice.dll
+PsdTexture|C:\Program Files\Autodesk\Maya2012\bin\PsdTexture.dll
+Ptex|C:\Program Files\Autodesk\Maya2012\bin\Ptex.dll
+PyQt4.QAxContainer|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QAxContainer.pyd
+PyQt4.Qt|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\Qt.pyd
+PyQt4.QtAssistant|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtAssistant.pyd
+PyQt4.QtAssistantClient4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtAssistantClient4.dll
+PyQt4.QtCLucene4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtCLucene4.dll
+PyQt4.QtCore|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtCore.pyd
+PyQt4.QtCore4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtCore4.dll
+PyQt4.QtDesigner|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtDesigner.pyd
+PyQt4.QtDesigner4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtDesigner4.dll
+PyQt4.QtDesignerComponents4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtDesignerComponents4.dll
+PyQt4.QtGui|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtGui.pyd
+PyQt4.QtGui4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtGui4.dll
+PyQt4.QtHelp|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtHelp.pyd
+PyQt4.QtHelp4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtHelp4.dll
+PyQt4.QtNetwork|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtNetwork.pyd
+PyQt4.QtNetwork4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtNetwork4.dll
+PyQt4.QtOpenGL|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtOpenGL.pyd
+PyQt4.QtOpenGL4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtOpenGL4.dll
+PyQt4.QtScript|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtScript.pyd
+PyQt4.QtScript4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtScript4.dll
+PyQt4.QtScriptTools|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtScriptTools.pyd
+PyQt4.QtScriptTools4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtScriptTools4.dll
+PyQt4.QtSql|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtSql.pyd
+PyQt4.QtSql4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtSql4.dll
+PyQt4.QtSvg|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtSvg.pyd
+PyQt4.QtSvg4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtSvg4.dll
+PyQt4.QtTest|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtTest.pyd
+PyQt4.QtTest4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtTest4.dll
+PyQt4.QtWebKit|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtWebKit.pyd
+PyQt4.QtWebKit4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtWebKit4.dll
+PyQt4.QtXml|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtXml.pyd
+PyQt4.QtXml4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtXml4.dll
+PyQt4.QtXmlPatterns|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtXmlPatterns.pyd
+PyQt4.QtXmlPatterns4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\QtXmlPatterns4.dll
+PyQt4.__init__|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\__init__.py
+PyQt4.phonon|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\phonon.pyd
+PyQt4.phonon4|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\phonon4.dll
+PyQt4.pyqtconfig|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\pyqtconfig.py
+PyQt4.uic.Compiler.__init__|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Compiler\__init__.py
+PyQt4.uic.Compiler.compiler|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Compiler\compiler.py
+PyQt4.uic.Compiler.indenter|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Compiler\indenter.py
+PyQt4.uic.Compiler.misc|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Compiler\misc.py
+PyQt4.uic.Compiler.proxy_type|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Compiler\proxy_type.py
+PyQt4.uic.Compiler.qobjectcreator|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Compiler\qobjectcreator.py
+PyQt4.uic.Compiler.qtproxies|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Compiler\qtproxies.py
+PyQt4.uic.Loader.__init__|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Loader\__init__.py
+PyQt4.uic.Loader.loader|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Loader\loader.py
+PyQt4.uic.Loader.qobjectcreator|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\Loader\qobjectcreator.py
+PyQt4.uic.__init__|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\__init__.py
+PyQt4.uic.driver|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\driver.py
+PyQt4.uic.exceptions|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\exceptions.py
+PyQt4.uic.icon_cache|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\icon_cache.py
+PyQt4.uic.objcreator|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\objcreator.py
+PyQt4.uic.port_v2.__init__|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v2\__init__.py
+PyQt4.uic.port_v2.ascii_upper|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v2\ascii_upper.py
+PyQt4.uic.port_v2.encode_utf8|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v2\encode_utf8.py
+PyQt4.uic.port_v2.invoke|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v2\invoke.py
+PyQt4.uic.port_v2.load_plugin|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v2\load_plugin.py
+PyQt4.uic.port_v2.proxy_base|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v2\proxy_base.py
+PyQt4.uic.port_v2.string_io|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v2\string_io.py
+PyQt4.uic.port_v3.__init__|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v3\__init__.py
+PyQt4.uic.port_v3.ascii_upper|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v3\ascii_upper.py
+PyQt4.uic.port_v3.encode_utf8|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v3\encode_utf8.py
+PyQt4.uic.port_v3.invoke|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v3\invoke.py
+PyQt4.uic.port_v3.load_plugin|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v3\load_plugin.py
+PyQt4.uic.port_v3.proxy_base|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v3\proxy_base.py
+PyQt4.uic.port_v3.string_io|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\port_v3\string_io.py
+PyQt4.uic.properties|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\properties.py
+PyQt4.uic.pyuic|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\pyuic.py
+PyQt4.uic.uiparser|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\PyQt4\uic\uiparser.py
+QtCLucene4|C:\Program Files\Autodesk\Maya2012\bin\QtCLucene4.dll
+QtCore4|C:\Program Files\Autodesk\Maya2012\bin\QtCore4.dll
+QtDeclarative4|C:\Program Files\Autodesk\Maya2012\bin\QtDeclarative4.dll
+QtDesigner4|C:\Program Files\Autodesk\Maya2012\bin\QtDesigner4.dll
+QtDesignerComponents4|C:\Program Files\Autodesk\Maya2012\bin\QtDesignerComponents4.dll
+QtGui4|C:\Program Files\Autodesk\Maya2012\bin\QtGui4.dll
+QtHelp4|C:\Program Files\Autodesk\Maya2012\bin\QtHelp4.dll
+QtMultimedia4|C:\Program Files\Autodesk\Maya2012\bin\QtMultimedia4.dll
+QtNetwork4|C:\Program Files\Autodesk\Maya2012\bin\QtNetwork4.dll
+QtOpenGL4|C:\Program Files\Autodesk\Maya2012\bin\QtOpenGL4.dll
+QtScript4|C:\Program Files\Autodesk\Maya2012\bin\QtScript4.dll
+QtScriptTools4|C:\Program Files\Autodesk\Maya2012\bin\QtScriptTools4.dll
+QtSql4|C:\Program Files\Autodesk\Maya2012\bin\QtSql4.dll
+QtSvg4|C:\Program Files\Autodesk\Maya2012\bin\QtSvg4.dll
+QtTest4|C:\Program Files\Autodesk\Maya2012\bin\QtTest4.dll
+QtWebKit4|C:\Program Files\Autodesk\Maya2012\bin\QtWebKit4.dll
+QtXml4|C:\Program Files\Autodesk\Maya2012\bin\QtXml4.dll
+QtXmlPatterns4|C:\Program Files\Autodesk\Maya2012\bin\QtXmlPatterns4.dll
+Queue|0|Queue.py|1
+RenderModel|C:\Program Files\Autodesk\Maya2012\bin\RenderModel.dll
+RenderSlice|C:\Program Files\Autodesk\Maya2012\bin\RenderSlice.dll
+RenderUISlice|C:\Program Files\Autodesk\Maya2012\bin\RenderUISlice.dll
+Shared|C:\Program Files\Autodesk\Maya2012\bin\Shared.dll
+SharedUI|C:\Program Files\Autodesk\Maya2012\bin\SharedUI.dll
+SimpleHTTPServer|0|SimpleHTTPServer.py|1
+SimpleXMLRPCServer|0|SimpleXMLRPCServer.py|1
+SocketServer|0|SocketServer.py|1
+StringIO|0|StringIO.py|1
+Subdiv|C:\Program Files\Autodesk\Maya2012\bin\Subdiv.dll
+SubdivEngine|C:\Program Files\Autodesk\Maya2012\bin\SubdivEngine.dll
+SubdivGeom|C:\Program Files\Autodesk\Maya2012\bin\SubdivGeom.dll
+SubdivUI|C:\Program Files\Autodesk\Maya2012\bin\SubdivUI.dll
+Tesselation|C:\Program Files\Autodesk\Maya2012\bin\Tesselation.dll
+ThirdParty.__init__|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\ThirdParty\__init__.py
+Translators|C:\Program Files\Autodesk\Maya2012\bin\Translators.dll
+UIComponents|C:\Program Files\Autodesk\Maya2012\bin\UIComponents.dll
+UrchinSlice|C:\Program Files\Autodesk\Maya2012\bin\UrchinSlice.dll
+UrchinUISlice|C:\Program Files\Autodesk\Maya2012\bin\UrchinUISlice.dll
+UserDict|0|UserDict.py|1
+UserList|0|UserList.py|1
+UserString|0|UserString.py|1
+_LWPCookieJar|0|_LWPCookieJar.py|1
+_MozillaCookieJar|0|_MozillaCookieJar.py|1
+__builtin__
+__future__|0|__future__.py|1
+__main__
+__phello__.foo|0|__phello__.foo.py|1
+_abcoll|0|_abcoll.py|1
+_ast
+_bisect
+_bsddb|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_bsddb.pyd
+_bytesio
+_codecs
+_codecs_cn
+_codecs_hk
+_codecs_iso2022
+_codecs_jp
+_codecs_kr
+_codecs_tw
+_collections
+_completer|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\_completer.py
+_csv
+_ctypes|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_ctypes.pyd
+_elementtree|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_elementtree.pyd
+_fileio
+_functools
+_hashlib|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_hashlib.pyd
+_heapq
+_hotshot
+_json
+_locale
+_lsprof
+_md5
+_msi|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_msi.pyd
+_multibytecodec
+_multiprocessing|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_multiprocessing.pyd
+_pydev_SimpleXMLRPCServer|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\_pydev_SimpleXMLRPCServer.py
+_pydev_execfile|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\_pydev_execfile.py
+_pydev_inspect|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\_pydev_inspect.py
+_pydev_log|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\_pydev_log.py
+_pydev_xmlrpclib|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\_pydev_xmlrpclib.py
+_pydevd_re|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\_pydevd_re.py
+_random
+_sha
+_sha256
+_sha512
+_socket|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_socket.pyd
+_sqlite3|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_sqlite3.pyd
+_sre
+_ssl|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_ssl.pyd
+_strptime|0|_strptime.py|1
+_struct
+_subprocess
+_symtable
+_testcapi|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_testcapi.pyd
+_threading_local|0|_threading_local.py|1
+_tipper_common|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\_tipper_common.py
+_tkinter|C:\Program Files\Autodesk\Maya2012\Python\DLLs\_tkinter.pyd
+_warnings
+_weakref
+_winreg
+abc|0|abc.py|1
+adlmPIT|C:\Program Files\Autodesk\Maya2012\bin\adlmPIT.dll
+adlmint|C:\Program Files\Autodesk\Maya2012\bin\adlmint.dll
+adlmint_libFNP|C:\Program Files\Autodesk\Maya2012\bin\adlmint_libFNP.dll
+adlmutil|C:\Program Files\Autodesk\Maya2012\bin\adlmutil.dll
+aifc|0|aifc.py|1
+anydbm|0|anydbm.py|1
+array
+ast|0|ast.py|1
+asynchat|0|asynchat.py|1
+asyncore|0|asyncore.py|1
+atexit|0|atexit.py|1
+audiodev|0|audiodev.py|1
+audioop
+awCacheShared|C:\Program Files\Autodesk\Maya2012\bin\awCacheShared.dll
+awGR|C:\Program Files\Autodesk\Maya2012\bin\awGR.dll
+awnSolver|C:\Program Files\Autodesk\Maya2012\bin\awnSolver.dll
+base64|0|base64.py|1
+bdb|0|bdb.py|1
+binascii
+binhex|0|binhex.py|1
+bisect|0|bisect.py|1
+bsddb.__init__|0|bsddb/__init__.py|1
+bsddb.db|0|bsddb/db.py|1
+bsddb.dbobj|0|bsddb/dbobj.py|1
+bsddb.dbrecio|0|bsddb/dbrecio.py|1
+bsddb.dbshelve|0|bsddb/dbshelve.py|1
+bsddb.dbtables|0|bsddb/dbtables.py|1
+bsddb.dbutils|0|bsddb/dbutils.py|1
+bsddb.test.__init__|0|bsddb/test/__init__.py|1
+bsddb.test.test_all|0|bsddb/test/test_all.py|1
+bsddb.test.test_associate|0|bsddb/test/test_associate.py|1
+bsddb.test.test_basics|0|bsddb/test/test_basics.py|1
+bsddb.test.test_compare|0|bsddb/test/test_compare.py|1
+bsddb.test.test_compat|0|bsddb/test/test_compat.py|1
+bsddb.test.test_cursor_pget_bug|0|bsddb/test/test_cursor_pget_bug.py|1
+bsddb.test.test_dbobj|0|bsddb/test/test_dbobj.py|1
+bsddb.test.test_dbshelve|0|bsddb/test/test_dbshelve.py|1
+bsddb.test.test_dbtables|0|bsddb/test/test_dbtables.py|1
+bsddb.test.test_distributed_transactions|0|bsddb/test/test_distributed_transactions.py|1
+bsddb.test.test_early_close|0|bsddb/test/test_early_close.py|1
+bsddb.test.test_get_none|0|bsddb/test/test_get_none.py|1
+bsddb.test.test_join|0|bsddb/test/test_join.py|1
+bsddb.test.test_lock|0|bsddb/test/test_lock.py|1
+bsddb.test.test_misc|0|bsddb/test/test_misc.py|1
+bsddb.test.test_pickle|0|bsddb/test/test_pickle.py|1
+bsddb.test.test_queue|0|bsddb/test/test_queue.py|1
+bsddb.test.test_recno|0|bsddb/test/test_recno.py|1
+bsddb.test.test_replication|0|bsddb/test/test_replication.py|1
+bsddb.test.test_sequence|0|bsddb/test/test_sequence.py|1
+bsddb.test.test_thread|0|bsddb/test/test_thread.py|1
+bz2|C:\Program Files\Autodesk\Maya2012\Python\DLLs\bz2.pyd
+cPickle
+cProfile|0|cProfile.py|1
+cStringIO
+calendar|0|calendar.py|1
+cg|C:\Program Files\Autodesk\Maya2012\bin\cg.dll
+cgGL|C:\Program Files\Autodesk\Maya2012\bin\cgGL.dll
+cgi|0|cgi.py|1
+cgitb|0|cgitb.py|1
+characterizationTool|C:\Program Files\Autodesk\Maya2012\bin\characterizationTool.dll
+chunk|0|chunk.py|1
+cmath
+cmd|0|cmd.py|1
+code|0|code.py|1
+codecs|0|codecs.py|1
+codeop|0|codeop.py|1
+collections|0|collections.py|1
+colorsys|0|colorsys.py|1
+commands|0|commands.py|1
+compileall|0|compileall.py|1
+compiler.__init__|0|compiler/__init__.py|1
+compiler.ast|0|compiler/ast.py|1
+compiler.consts|0|compiler/consts.py|1
+compiler.future|0|compiler/future.py|1
+compiler.misc|0|compiler/misc.py|1
+compiler.pyassem|0|compiler/pyassem.py|1
+compiler.pycodegen|0|compiler/pycodegen.py|1
+compiler.symbols|0|compiler/symbols.py|1
+compiler.syntax|0|compiler/syntax.py|1
+compiler.transformer|0|compiler/transformer.py|1
+compiler.visitor|0|compiler/visitor.py|1
+contextlib|0|contextlib.py|1
+cookielib|0|cookielib.py|1
+copy|0|copy.py|1
+copy_reg|0|copy_reg.py|1
+csv|0|csv.py|1
+ctypes.__init__|0|ctypes/__init__.py|1
+ctypes._endian|0|ctypes/_endian.py|1
+ctypes.macholib.__init__|0|ctypes/macholib/__init__.py|1
+ctypes.macholib.dyld|0|ctypes/macholib/dyld.py|1
+ctypes.macholib.dylib|0|ctypes/macholib/dylib.py|1
+ctypes.macholib.framework|0|ctypes/macholib/framework.py|1
+ctypes.test.__init__|0|ctypes/test/__init__.py|1
+ctypes.test.runtests|0|ctypes/test/runtests.py|1
+ctypes.test.test_anon|0|ctypes/test/test_anon.py|1
+ctypes.test.test_array_in_pointer|0|ctypes/test/test_array_in_pointer.py|1
+ctypes.test.test_arrays|0|ctypes/test/test_arrays.py|1
+ctypes.test.test_as_parameter|0|ctypes/test/test_as_parameter.py|1
+ctypes.test.test_bitfields|0|ctypes/test/test_bitfields.py|1
+ctypes.test.test_buffers|0|ctypes/test/test_buffers.py|1
+ctypes.test.test_byteswap|0|ctypes/test/test_byteswap.py|1
+ctypes.test.test_callbacks|0|ctypes/test/test_callbacks.py|1
+ctypes.test.test_cast|0|ctypes/test/test_cast.py|1
+ctypes.test.test_cfuncs|0|ctypes/test/test_cfuncs.py|1
+ctypes.test.test_checkretval|0|ctypes/test/test_checkretval.py|1
+ctypes.test.test_delattr|0|ctypes/test/test_delattr.py|1
+ctypes.test.test_errcheck|0|ctypes/test/test_errcheck.py|1
+ctypes.test.test_errno|0|ctypes/test/test_errno.py|1
+ctypes.test.test_find|0|ctypes/test/test_find.py|1
+ctypes.test.test_frombuffer|0|ctypes/test/test_frombuffer.py|1
+ctypes.test.test_funcptr|0|ctypes/test/test_funcptr.py|1
+ctypes.test.test_functions|0|ctypes/test/test_functions.py|1
+ctypes.test.test_incomplete|0|ctypes/test/test_incomplete.py|1
+ctypes.test.test_init|0|ctypes/test/test_init.py|1
+ctypes.test.test_integers|0|ctypes/test/test_integers.py|1
+ctypes.test.test_internals|0|ctypes/test/test_internals.py|1
+ctypes.test.test_keeprefs|0|ctypes/test/test_keeprefs.py|1
+ctypes.test.test_libc|0|ctypes/test/test_libc.py|1
+ctypes.test.test_loading|0|ctypes/test/test_loading.py|1
+ctypes.test.test_macholib|0|ctypes/test/test_macholib.py|1
+ctypes.test.test_memfunctions|0|ctypes/test/test_memfunctions.py|1
+ctypes.test.test_numbers|0|ctypes/test/test_numbers.py|1
+ctypes.test.test_objects|0|ctypes/test/test_objects.py|1
+ctypes.test.test_parameters|0|ctypes/test/test_parameters.py|1
+ctypes.test.test_pep3118|0|ctypes/test/test_pep3118.py|1
+ctypes.test.test_pickling|0|ctypes/test/test_pickling.py|1
+ctypes.test.test_pointers|0|ctypes/test/test_pointers.py|1
+ctypes.test.test_prototypes|0|ctypes/test/test_prototypes.py|1
+ctypes.test.test_python_api|0|ctypes/test/test_python_api.py|1
+ctypes.test.test_random_things|0|ctypes/test/test_random_things.py|1
+ctypes.test.test_refcounts|0|ctypes/test/test_refcounts.py|1
+ctypes.test.test_repr|0|ctypes/test/test_repr.py|1
+ctypes.test.test_returnfuncptrs|0|ctypes/test/test_returnfuncptrs.py|1
+ctypes.test.test_simplesubclasses|0|ctypes/test/test_simplesubclasses.py|1
+ctypes.test.test_sizes|0|ctypes/test/test_sizes.py|1
+ctypes.test.test_slicing|0|ctypes/test/test_slicing.py|1
+ctypes.test.test_stringptr|0|ctypes/test/test_stringptr.py|1
+ctypes.test.test_strings|0|ctypes/test/test_strings.py|1
+ctypes.test.test_struct_fields|0|ctypes/test/test_struct_fields.py|1
+ctypes.test.test_structures|0|ctypes/test/test_structures.py|1
+ctypes.test.test_unaligned_structures|0|ctypes/test/test_unaligned_structures.py|1
+ctypes.test.test_unicode|0|ctypes/test/test_unicode.py|1
+ctypes.test.test_values|0|ctypes/test/test_values.py|1
+ctypes.test.test_varsize_struct|0|ctypes/test/test_varsize_struct.py|1
+ctypes.test.test_win32|0|ctypes/test/test_win32.py|1
+ctypes.util|0|ctypes/util.py|1
+ctypes.wintypes|0|ctypes/wintypes.py|1
+curses.__init__|0|curses/__init__.py|1
+curses.ascii|0|curses/ascii.py|1
+curses.has_key|0|curses/has_key.py|1
+curses.panel|0|curses/panel.py|1
+curses.textpad|0|curses/textpad.py|1
+curses.wrapper|0|curses/wrapper.py|1
+datetime
+dbghelp|C:\Program Files\Autodesk\Maya2012\bin\dbghelp.dll
+dbhash|0|dbhash.py|1
+decimal|0|decimal.py|1
+difflib|0|difflib.py|1
+dircache|0|dircache.py|1
+dis|0|dis.py|1
+distutils.__init__|0|distutils/__init__.py|1
+distutils.archive_util|0|distutils/archive_util.py|1
+distutils.bcppcompiler|0|distutils/bcppcompiler.py|1
+distutils.ccompiler|0|distutils/ccompiler.py|1
+distutils.cmd|0|distutils/cmd.py|1
+distutils.command.__init__|0|distutils/command/__init__.py|1
+distutils.command.bdist|0|distutils/command/bdist.py|1
+distutils.command.bdist_dumb|0|distutils/command/bdist_dumb.py|1
+distutils.command.bdist_msi|0|distutils/command/bdist_msi.py|1
+distutils.command.bdist_rpm|0|distutils/command/bdist_rpm.py|1
+distutils.command.bdist_wininst|0|distutils/command/bdist_wininst.py|1
+distutils.command.build|0|distutils/command/build.py|1
+distutils.command.build_clib|0|distutils/command/build_clib.py|1
+distutils.command.build_ext|0|distutils/command/build_ext.py|1
+distutils.command.build_py|0|distutils/command/build_py.py|1
+distutils.command.build_scripts|0|distutils/command/build_scripts.py|1
+distutils.command.clean|0|distutils/command/clean.py|1
+distutils.command.config|0|distutils/command/config.py|1
+distutils.command.install|0|distutils/command/install.py|1
+distutils.command.install_data|0|distutils/command/install_data.py|1
+distutils.command.install_egg_info|0|distutils/command/install_egg_info.py|1
+distutils.command.install_headers|0|distutils/command/install_headers.py|1
+distutils.command.install_lib|0|distutils/command/install_lib.py|1
+distutils.command.install_scripts|0|distutils/command/install_scripts.py|1
+distutils.command.register|0|distutils/command/register.py|1
+distutils.command.sdist|0|distutils/command/sdist.py|1
+distutils.command.upload|0|distutils/command/upload.py|1
+distutils.config|0|distutils/config.py|1
+distutils.core|0|distutils/core.py|1
+distutils.cygwinccompiler|0|distutils/cygwinccompiler.py|1
+distutils.debug|0|distutils/debug.py|1
+distutils.dep_util|0|distutils/dep_util.py|1
+distutils.dir_util|0|distutils/dir_util.py|1
+distutils.dist|0|distutils/dist.py|1
+distutils.emxccompiler|0|distutils/emxccompiler.py|1
+distutils.errors|0|distutils/errors.py|1
+distutils.extension|0|distutils/extension.py|1
+distutils.fancy_getopt|0|distutils/fancy_getopt.py|1
+distutils.file_util|0|distutils/file_util.py|1
+distutils.filelist|0|distutils/filelist.py|1
+distutils.log|0|distutils/log.py|1
+distutils.msvc9compiler|0|distutils/msvc9compiler.py|1
+distutils.msvccompiler|0|distutils/msvccompiler.py|1
+distutils.mwerkscompiler|0|distutils/mwerkscompiler.py|1
+distutils.spawn|0|distutils/spawn.py|1
+distutils.sysconfig|0|distutils/sysconfig.py|1
+distutils.tests.__init__|0|distutils/tests/__init__.py|1
+distutils.tests.setuptools_build_ext|0|distutils/tests/setuptools_build_ext.py|1
+distutils.tests.setuptools_extension|0|distutils/tests/setuptools_extension.py|1
+distutils.tests.support|0|distutils/tests/support.py|1
+distutils.tests.test_bdist_wininst|0|distutils/tests/test_bdist_wininst.py|1
+distutils.tests.test_build_ext|0|distutils/tests/test_build_ext.py|1
+distutils.tests.test_build_py|0|distutils/tests/test_build_py.py|1
+distutils.tests.test_build_scripts|0|distutils/tests/test_build_scripts.py|1
+distutils.tests.test_config|0|distutils/tests/test_config.py|1
+distutils.tests.test_core|0|distutils/tests/test_core.py|1
+distutils.tests.test_dist|0|distutils/tests/test_dist.py|1
+distutils.tests.test_filelist|0|distutils/tests/test_filelist.py|1
+distutils.tests.test_install|0|distutils/tests/test_install.py|1
+distutils.tests.test_install_scripts|0|distutils/tests/test_install_scripts.py|1
+distutils.tests.test_msvc9compiler|0|distutils/tests/test_msvc9compiler.py|1
+distutils.tests.test_register|0|distutils/tests/test_register.py|1
+distutils.tests.test_sdist|0|distutils/tests/test_sdist.py|1
+distutils.tests.test_sysconfig|0|distutils/tests/test_sysconfig.py|1
+distutils.tests.test_upload|0|distutils/tests/test_upload.py|1
+distutils.tests.test_versionpredicate|0|distutils/tests/test_versionpredicate.py|1
+distutils.text_file|0|distutils/text_file.py|1
+distutils.unixccompiler|0|distutils/unixccompiler.py|1
+distutils.util|0|distutils/util.py|1
+distutils.version|0|distutils/version.py|1
+distutils.versionpredicate|0|distutils/versionpredicate.py|1
+doctest|0|doctest.py|1
+dumbdbm|0|dumbdbm.py|1
+dummy_thread|0|dummy_thread.py|1
+dummy_threading|0|dummy_threading.py|1
+email
+email.__init__|0|email/__init__.py|1
+email._parseaddr|0|email/_parseaddr.py|1
+email.base64mime|0|email/base64mime.py|1
+email.charset|0|email/charset.py|1
+email.encoders|0|email/encoders.py|1
+email.errors|0|email/errors.py|1
+email.feedparser|0|email/feedparser.py|1
+email.generator|0|email/generator.py|1
+email.header|0|email/header.py|1
+email.iterators|0|email/iterators.py|1
+email.message|0|email/message.py|1
+email.mime.__init__|0|email/mime/__init__.py|1
+email.mime.application|0|email/mime/application.py|1
+email.mime.audio|0|email/mime/audio.py|1
+email.mime.base|0|email/mime/base.py|1
+email.mime.image|0|email/mime/image.py|1
+email.mime.message|0|email/mime/message.py|1
+email.mime.multipart|0|email/mime/multipart.py|1
+email.mime.nonmultipart|0|email/mime/nonmultipart.py|1
+email.mime.text|0|email/mime/text.py|1
+email.parser|0|email/parser.py|1
+email.quoprimime|0|email/quoprimime.py|1
+email.test.__init__|0|email/test/__init__.py|1
+email.test.test_email|0|email/test/test_email.py|1
+email.test.test_email_codecs|0|email/test/test_email_codecs.py|1
+email.test.test_email_codecs_renamed|0|email/test/test_email_codecs_renamed.py|1
+email.test.test_email_renamed|0|email/test/test_email_renamed.py|1
+email.test.test_email_torture|0|email/test/test_email_torture.py|1
+email.utils|0|email/utils.py|1
+encodings.__init__|0|encodings/__init__.py|1
+encodings.aliases|0|encodings/aliases.py|1
+encodings.ascii|0|encodings/ascii.py|1
+encodings.base64_codec|0|encodings/base64_codec.py|1
+encodings.big5|0|encodings/big5.py|1
+encodings.big5hkscs|0|encodings/big5hkscs.py|1
+encodings.bz2_codec|0|encodings/bz2_codec.py|1
+encodings.charmap|0|encodings/charmap.py|1
+encodings.cp037|0|encodings/cp037.py|1
+encodings.cp1006|0|encodings/cp1006.py|1
+encodings.cp1026|0|encodings/cp1026.py|1
+encodings.cp1140|0|encodings/cp1140.py|1
+encodings.cp1250|0|encodings/cp1250.py|1
+encodings.cp1251|0|encodings/cp1251.py|1
+encodings.cp1252|0|encodings/cp1252.py|1
+encodings.cp1253|0|encodings/cp1253.py|1
+encodings.cp1254|0|encodings/cp1254.py|1
+encodings.cp1255|0|encodings/cp1255.py|1
+encodings.cp1256|0|encodings/cp1256.py|1
+encodings.cp1257|0|encodings/cp1257.py|1
+encodings.cp1258|0|encodings/cp1258.py|1
+encodings.cp424|0|encodings/cp424.py|1
+encodings.cp437|0|encodings/cp437.py|1
+encodings.cp500|0|encodings/cp500.py|1
+encodings.cp737|0|encodings/cp737.py|1
+encodings.cp775|0|encodings/cp775.py|1
+encodings.cp850|0|encodings/cp850.py|1
+encodings.cp852|0|encodings/cp852.py|1
+encodings.cp855|0|encodings/cp855.py|1
+encodings.cp856|0|encodings/cp856.py|1
+encodings.cp857|0|encodings/cp857.py|1
+encodings.cp860|0|encodings/cp860.py|1
+encodings.cp861|0|encodings/cp861.py|1
+encodings.cp862|0|encodings/cp862.py|1
+encodings.cp863|0|encodings/cp863.py|1
+encodings.cp864|0|encodings/cp864.py|1
+encodings.cp865|0|encodings/cp865.py|1
+encodings.cp866|0|encodings/cp866.py|1
+encodings.cp869|0|encodings/cp869.py|1
+encodings.cp874|0|encodings/cp874.py|1
+encodings.cp875|0|encodings/cp875.py|1
+encodings.cp932|0|encodings/cp932.py|1
+encodings.cp949|0|encodings/cp949.py|1
+encodings.cp950|0|encodings/cp950.py|1
+encodings.euc_jis_2004|0|encodings/euc_jis_2004.py|1
+encodings.euc_jisx0213|0|encodings/euc_jisx0213.py|1
+encodings.euc_jp|0|encodings/euc_jp.py|1
+encodings.euc_kr|0|encodings/euc_kr.py|1
+encodings.gb18030|0|encodings/gb18030.py|1
+encodings.gb2312|0|encodings/gb2312.py|1
+encodings.gbk|0|encodings/gbk.py|1
+encodings.hex_codec|0|encodings/hex_codec.py|1
+encodings.hp_roman8|0|encodings/hp_roman8.py|1
+encodings.hz|0|encodings/hz.py|1
+encodings.idna|0|encodings/idna.py|1
+encodings.iso2022_jp|0|encodings/iso2022_jp.py|1
+encodings.iso2022_jp_1|0|encodings/iso2022_jp_1.py|1
+encodings.iso2022_jp_2|0|encodings/iso2022_jp_2.py|1
+encodings.iso2022_jp_2004|0|encodings/iso2022_jp_2004.py|1
+encodings.iso2022_jp_3|0|encodings/iso2022_jp_3.py|1
+encodings.iso2022_jp_ext|0|encodings/iso2022_jp_ext.py|1
+encodings.iso2022_kr|0|encodings/iso2022_kr.py|1
+encodings.iso8859_1|0|encodings/iso8859_1.py|1
+encodings.iso8859_10|0|encodings/iso8859_10.py|1
+encodings.iso8859_11|0|encodings/iso8859_11.py|1
+encodings.iso8859_13|0|encodings/iso8859_13.py|1
+encodings.iso8859_14|0|encodings/iso8859_14.py|1
+encodings.iso8859_15|0|encodings/iso8859_15.py|1
+encodings.iso8859_16|0|encodings/iso8859_16.py|1
+encodings.iso8859_2|0|encodings/iso8859_2.py|1
+encodings.iso8859_3|0|encodings/iso8859_3.py|1
+encodings.iso8859_4|0|encodings/iso8859_4.py|1
+encodings.iso8859_5|0|encodings/iso8859_5.py|1
+encodings.iso8859_6|0|encodings/iso8859_6.py|1
+encodings.iso8859_7|0|encodings/iso8859_7.py|1
+encodings.iso8859_8|0|encodings/iso8859_8.py|1
+encodings.iso8859_9|0|encodings/iso8859_9.py|1
+encodings.johab|0|encodings/johab.py|1
+encodings.koi8_r|0|encodings/koi8_r.py|1
+encodings.koi8_u|0|encodings/koi8_u.py|1
+encodings.latin_1|0|encodings/latin_1.py|1
+encodings.mac_arabic|0|encodings/mac_arabic.py|1
+encodings.mac_centeuro|0|encodings/mac_centeuro.py|1
+encodings.mac_croatian|0|encodings/mac_croatian.py|1
+encodings.mac_cyrillic|0|encodings/mac_cyrillic.py|1
+encodings.mac_farsi|0|encodings/mac_farsi.py|1
+encodings.mac_greek|0|encodings/mac_greek.py|1
+encodings.mac_iceland|0|encodings/mac_iceland.py|1
+encodings.mac_latin2|0|encodings/mac_latin2.py|1
+encodings.mac_roman|0|encodings/mac_roman.py|1
+encodings.mac_romanian|0|encodings/mac_romanian.py|1
+encodings.mac_turkish|0|encodings/mac_turkish.py|1
+encodings.mbcs|0|encodings/mbcs.py|1
+encodings.palmos|0|encodings/palmos.py|1
+encodings.ptcp154|0|encodings/ptcp154.py|1
+encodings.punycode|0|encodings/punycode.py|1
+encodings.quopri_codec|0|encodings/quopri_codec.py|1
+encodings.raw_unicode_escape|0|encodings/raw_unicode_escape.py|1
+encodings.rot_13|0|encodings/rot_13.py|1
+encodings.shift_jis|0|encodings/shift_jis.py|1
+encodings.shift_jis_2004|0|encodings/shift_jis_2004.py|1
+encodings.shift_jisx0213|0|encodings/shift_jisx0213.py|1
+encodings.string_escape|0|encodings/string_escape.py|1
+encodings.tis_620|0|encodings/tis_620.py|1
+encodings.undefined|0|encodings/undefined.py|1
+encodings.unicode_escape|0|encodings/unicode_escape.py|1
+encodings.unicode_internal|0|encodings/unicode_internal.py|1
+encodings.utf_16|0|encodings/utf_16.py|1
+encodings.utf_16_be|0|encodings/utf_16_be.py|1
+encodings.utf_16_le|0|encodings/utf_16_le.py|1
+encodings.utf_32|0|encodings/utf_32.py|1
+encodings.utf_32_be|0|encodings/utf_32_be.py|1
+encodings.utf_32_le|0|encodings/utf_32_le.py|1
+encodings.utf_7|0|encodings/utf_7.py|1
+encodings.utf_8|0|encodings/utf_8.py|1
+encodings.utf_8_sig|0|encodings/utf_8_sig.py|1
+encodings.uu_codec|0|encodings/uu_codec.py|1
+encodings.zlib_codec|0|encodings/zlib_codec.py|1
+errno
+exceptions
+fbxassetscore2|C:\Program Files\Autodesk\Maya2012\bin\fbxassetscore2.dll
+filecmp|0|filecmp.py|1
+fileinput|0|fileinput.py|1
+fnmatch|0|fnmatch.py|1
+formatter|0|formatter.py|1
+fpformat|0|fpformat.py|1
+fractions|0|fractions.py|1
+ftplib|0|ftplib.py|1
+functools|0|functools.py|1
+future_builtins
+gc
+gen_llvm|C:\Program Files\Autodesk\Maya2012\bin\gen_llvm.dll
+genericpath|0|genericpath.py|1
+getopt|0|getopt.py|1
+getpass|0|getpass.py|1
+gettext|0|gettext.py|1
+glob|0|glob.py|1
+gzip|0|gzip.py|1
+hairlib|C:\Program Files\Autodesk\Maya2012\bin\hairlib.dll
+hashlib|0|hashlib.py|1
+heapq|0|heapq.py|1
+hmac|0|hmac.py|1
+hotshot.__init__|0|hotshot/__init__.py|1
+hotshot.log|0|hotshot/log.py|1
+hotshot.stats|0|hotshot/stats.py|1
+hotshot.stones|0|hotshot/stones.py|1
+htmlentitydefs|0|htmlentitydefs.py|1
+htmllib|0|htmllib.py|1
+httplib|0|httplib.py|1
+idlelib.AutoComplete|0|idlelib/AutoComplete.py|1
+idlelib.AutoCompleteWindow|0|idlelib/AutoCompleteWindow.py|1
+idlelib.AutoExpand|0|idlelib/AutoExpand.py|1
+idlelib.Bindings|0|idlelib/Bindings.py|1
+idlelib.CallTipWindow|0|idlelib/CallTipWindow.py|1
+idlelib.CallTips|0|idlelib/CallTips.py|1
+idlelib.ClassBrowser|0|idlelib/ClassBrowser.py|1
+idlelib.CodeContext|0|idlelib/CodeContext.py|1
+idlelib.ColorDelegator|0|idlelib/ColorDelegator.py|1
+idlelib.Debugger|0|idlelib/Debugger.py|1
+idlelib.Delegator|0|idlelib/Delegator.py|1
+idlelib.EditorWindow|0|idlelib/EditorWindow.py|1
+idlelib.FileList|0|idlelib/FileList.py|1
+idlelib.FormatParagraph|0|idlelib/FormatParagraph.py|1
+idlelib.GrepDialog|0|idlelib/GrepDialog.py|1
+idlelib.HyperParser|0|idlelib/HyperParser.py|1
+idlelib.IOBinding|0|idlelib/IOBinding.py|1
+idlelib.IdleHistory|0|idlelib/IdleHistory.py|1
+idlelib.MultiCall|0|idlelib/MultiCall.py|1
+idlelib.MultiStatusBar|0|idlelib/MultiStatusBar.py|1
+idlelib.ObjectBrowser|0|idlelib/ObjectBrowser.py|1
+idlelib.OutputWindow|0|idlelib/OutputWindow.py|1
+idlelib.ParenMatch|0|idlelib/ParenMatch.py|1
+idlelib.PathBrowser|0|idlelib/PathBrowser.py|1
+idlelib.Percolator|0|idlelib/Percolator.py|1
+idlelib.PyParse|0|idlelib/PyParse.py|1
+idlelib.PyShell|0|idlelib/PyShell.py|1
+idlelib.RemoteDebugger|0|idlelib/RemoteDebugger.py|1
+idlelib.RemoteObjectBrowser|0|idlelib/RemoteObjectBrowser.py|1
+idlelib.ReplaceDialog|0|idlelib/ReplaceDialog.py|1
+idlelib.ScriptBinding|0|idlelib/ScriptBinding.py|1
+idlelib.ScrolledList|0|idlelib/ScrolledList.py|1
+idlelib.SearchDialog|0|idlelib/SearchDialog.py|1
+idlelib.SearchDialogBase|0|idlelib/SearchDialogBase.py|1
+idlelib.SearchEngine|0|idlelib/SearchEngine.py|1
+idlelib.StackViewer|0|idlelib/StackViewer.py|1
+idlelib.ToolTip|0|idlelib/ToolTip.py|1
+idlelib.TreeWidget|0|idlelib/TreeWidget.py|1
+idlelib.UndoDelegator|0|idlelib/UndoDelegator.py|1
+idlelib.WidgetRedirector|0|idlelib/WidgetRedirector.py|1
+idlelib.WindowList|0|idlelib/WindowList.py|1
+idlelib.ZoomHeight|0|idlelib/ZoomHeight.py|1
+idlelib.__init__|0|idlelib/__init__.py|1
+idlelib.aboutDialog|0|idlelib/aboutDialog.py|1
+idlelib.configDialog|0|idlelib/configDialog.py|1
+idlelib.configHandler|0|idlelib/configHandler.py|1
+idlelib.configHelpSourceEdit|0|idlelib/configHelpSourceEdit.py|1
+idlelib.configSectionNameDialog|0|idlelib/configSectionNameDialog.py|1
+idlelib.dynOptionMenuWidget|0|idlelib/dynOptionMenuWidget.py|1
+idlelib.idle|0|idlelib/idle.pyw|1
+idlelib.idlever|0|idlelib/idlever.py|1
+idlelib.keybindingDialog|0|idlelib/keybindingDialog.py|1
+idlelib.macosxSupport|0|idlelib/macosxSupport.py|1
+idlelib.rpc|0|idlelib/rpc.py|1
+idlelib.run|0|idlelib/run.py|1
+idlelib.tabbedpages|0|idlelib/tabbedpages.py|1
+idlelib.testcode|0|idlelib/testcode.py|1
+idlelib.textView|0|idlelib/textView.py|1
+iff|C:\Program Files\Autodesk\Maya2012\bin\iff.dll
+ihooks|0|ihooks.py|1
+imageop
+imaplib|0|imaplib.py|1
+imghdr|0|imghdr.py|1
+imp
+importsTipper|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\importsTipper.py
+imputil|0|imputil.py|1
+inspect|0|inspect.py|1
+interpreterInfo|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\interpreterInfo.py
+io|0|io.py|1
+itertools
+json.__init__|0|json/__init__.py|1
+json.decoder|0|json/decoder.py|1
+json.encoder|0|json/encoder.py|1
+json.scanner|0|json/scanner.py|1
+json.tests.__init__|0|json/tests/__init__.py|1
+json.tests.test_decode|0|json/tests/test_decode.py|1
+json.tests.test_default|0|json/tests/test_default.py|1
+json.tests.test_dump|0|json/tests/test_dump.py|1
+json.tests.test_encode_basestring_ascii|0|json/tests/test_encode_basestring_ascii.py|1
+json.tests.test_fail|0|json/tests/test_fail.py|1
+json.tests.test_float|0|json/tests/test_float.py|1
+json.tests.test_indent|0|json/tests/test_indent.py|1
+json.tests.test_pass1|0|json/tests/test_pass1.py|1
+json.tests.test_pass2|0|json/tests/test_pass2.py|1
+json.tests.test_pass3|0|json/tests/test_pass3.py|1
+json.tests.test_recursion|0|json/tests/test_recursion.py|1
+json.tests.test_scanstring|0|json/tests/test_scanstring.py|1
+json.tests.test_separators|0|json/tests/test_separators.py|1
+json.tests.test_speedups|0|json/tests/test_speedups.py|1
+json.tests.test_unicode|0|json/tests/test_unicode.py|1
+json.tool|0|json/tool.py|1
+jyimportsTipper|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\jyimportsTipper.py
+keyword|0|keyword.py|1
+lib2to3.__init__|0|lib2to3/__init__.py|1
+lib2to3.fixer_base|0|lib2to3/fixer_base.py|1
+lib2to3.fixer_util|0|lib2to3/fixer_util.py|1
+lib2to3.fixes.__init__|0|lib2to3/fixes/__init__.py|1
+lib2to3.fixes.fix_apply|0|lib2to3/fixes/fix_apply.py|1
+lib2to3.fixes.fix_basestring|0|lib2to3/fixes/fix_basestring.py|1
+lib2to3.fixes.fix_buffer|0|lib2to3/fixes/fix_buffer.py|1
+lib2to3.fixes.fix_callable|0|lib2to3/fixes/fix_callable.py|1
+lib2to3.fixes.fix_dict|0|lib2to3/fixes/fix_dict.py|1
+lib2to3.fixes.fix_except|0|lib2to3/fixes/fix_except.py|1
+lib2to3.fixes.fix_exec|0|lib2to3/fixes/fix_exec.py|1
+lib2to3.fixes.fix_execfile|0|lib2to3/fixes/fix_execfile.py|1
+lib2to3.fixes.fix_filter|0|lib2to3/fixes/fix_filter.py|1
+lib2to3.fixes.fix_funcattrs|0|lib2to3/fixes/fix_funcattrs.py|1
+lib2to3.fixes.fix_future|0|lib2to3/fixes/fix_future.py|1
+lib2to3.fixes.fix_getcwdu|0|lib2to3/fixes/fix_getcwdu.py|1
+lib2to3.fixes.fix_has_key|0|lib2to3/fixes/fix_has_key.py|1
+lib2to3.fixes.fix_idioms|0|lib2to3/fixes/fix_idioms.py|1
+lib2to3.fixes.fix_import|0|lib2to3/fixes/fix_import.py|1
+lib2to3.fixes.fix_imports|0|lib2to3/fixes/fix_imports.py|1
+lib2to3.fixes.fix_imports2|0|lib2to3/fixes/fix_imports2.py|1
+lib2to3.fixes.fix_input|0|lib2to3/fixes/fix_input.py|1
+lib2to3.fixes.fix_intern|0|lib2to3/fixes/fix_intern.py|1
+lib2to3.fixes.fix_isinstance|0|lib2to3/fixes/fix_isinstance.py|1
+lib2to3.fixes.fix_itertools|0|lib2to3/fixes/fix_itertools.py|1
+lib2to3.fixes.fix_itertools_imports|0|lib2to3/fixes/fix_itertools_imports.py|1
+lib2to3.fixes.fix_long|0|lib2to3/fixes/fix_long.py|1
+lib2to3.fixes.fix_map|0|lib2to3/fixes/fix_map.py|1
+lib2to3.fixes.fix_metaclass|0|lib2to3/fixes/fix_metaclass.py|1
+lib2to3.fixes.fix_methodattrs|0|lib2to3/fixes/fix_methodattrs.py|1
+lib2to3.fixes.fix_ne|0|lib2to3/fixes/fix_ne.py|1
+lib2to3.fixes.fix_next|0|lib2to3/fixes/fix_next.py|1
+lib2to3.fixes.fix_nonzero|0|lib2to3/fixes/fix_nonzero.py|1
+lib2to3.fixes.fix_numliterals|0|lib2to3/fixes/fix_numliterals.py|1
+lib2to3.fixes.fix_paren|0|lib2to3/fixes/fix_paren.py|1
+lib2to3.fixes.fix_print|0|lib2to3/fixes/fix_print.py|1
+lib2to3.fixes.fix_raise|0|lib2to3/fixes/fix_raise.py|1
+lib2to3.fixes.fix_raw_input|0|lib2to3/fixes/fix_raw_input.py|1
+lib2to3.fixes.fix_reduce|0|lib2to3/fixes/fix_reduce.py|1
+lib2to3.fixes.fix_renames|0|lib2to3/fixes/fix_renames.py|1
+lib2to3.fixes.fix_repr|0|lib2to3/fixes/fix_repr.py|1
+lib2to3.fixes.fix_set_literal|0|lib2to3/fixes/fix_set_literal.py|1
+lib2to3.fixes.fix_standarderror|0|lib2to3/fixes/fix_standarderror.py|1
+lib2to3.fixes.fix_sys_exc|0|lib2to3/fixes/fix_sys_exc.py|1
+lib2to3.fixes.fix_throw|0|lib2to3/fixes/fix_throw.py|1
+lib2to3.fixes.fix_tuple_params|0|lib2to3/fixes/fix_tuple_params.py|1
+lib2to3.fixes.fix_types|0|lib2to3/fixes/fix_types.py|1
+lib2to3.fixes.fix_unicode|0|lib2to3/fixes/fix_unicode.py|1
+lib2to3.fixes.fix_urllib|0|lib2to3/fixes/fix_urllib.py|1
+lib2to3.fixes.fix_ws_comma|0|lib2to3/fixes/fix_ws_comma.py|1
+lib2to3.fixes.fix_xrange|0|lib2to3/fixes/fix_xrange.py|1
+lib2to3.fixes.fix_xreadlines|0|lib2to3/fixes/fix_xreadlines.py|1
+lib2to3.fixes.fix_zip|0|lib2to3/fixes/fix_zip.py|1
+lib2to3.main|0|lib2to3/main.py|1
+lib2to3.patcomp|0|lib2to3/patcomp.py|1
+lib2to3.pgen2.__init__|0|lib2to3/pgen2/__init__.py|1
+lib2to3.pgen2.conv|0|lib2to3/pgen2/conv.py|1
+lib2to3.pgen2.driver|0|lib2to3/pgen2/driver.py|1
+lib2to3.pgen2.grammar|0|lib2to3/pgen2/grammar.py|1
+lib2to3.pgen2.literals|0|lib2to3/pgen2/literals.py|1
+lib2to3.pgen2.parse|0|lib2to3/pgen2/parse.py|1
+lib2to3.pgen2.pgen|0|lib2to3/pgen2/pgen.py|1
+lib2to3.pgen2.token|0|lib2to3/pgen2/token.py|1
+lib2to3.pgen2.tokenize|0|lib2to3/pgen2/tokenize.py|1
+lib2to3.pygram|0|lib2to3/pygram.py|1
+lib2to3.pytree|0|lib2to3/pytree.py|1
+lib2to3.refactor|0|lib2to3/refactor.py|1
+lib2to3.tests.__init__|0|lib2to3/tests/__init__.py|1
+lib2to3.tests.data.fixers.myfixes.__init__|0|lib2to3/tests/data/fixers/myfixes/__init__.py|1
+lib2to3.tests.data.fixers.myfixes.fix_explicit|0|lib2to3/tests/data/fixers/myfixes/fix_explicit.py|1
+lib2to3.tests.data.fixers.myfixes.fix_first|0|lib2to3/tests/data/fixers/myfixes/fix_first.py|1
+lib2to3.tests.data.fixers.myfixes.fix_last|0|lib2to3/tests/data/fixers/myfixes/fix_last.py|1
+lib2to3.tests.data.fixers.myfixes.fix_parrot|0|lib2to3/tests/data/fixers/myfixes/fix_parrot.py|1
+lib2to3.tests.data.fixers.myfixes.fix_preorder|0|lib2to3/tests/data/fixers/myfixes/fix_preorder.py|1
+lib2to3.tests.pytree_idempotency|0|lib2to3/tests/pytree_idempotency.py|1
+lib2to3.tests.support|0|lib2to3/tests/support.py|1
+lib2to3.tests.test_all_fixers|0|lib2to3/tests/test_all_fixers.py|1
+lib2to3.tests.test_fixers|0|lib2to3/tests/test_fixers.py|1
+lib2to3.tests.test_parser|0|lib2to3/tests/test_parser.py|1
+lib2to3.tests.test_pytree|0|lib2to3/tests/test_pytree.py|1
+lib2to3.tests.test_refactor|0|lib2to3/tests/test_refactor.py|1
+lib2to3.tests.test_util|0|lib2to3/tests/test_util.py|1
+libDebugTools|C:\Program Files\Autodesk\Maya2012\bin\libDebugTools.dll
+libMarkingMenus|C:\Program Files\Autodesk\Maya2012\bin\libMarkingMenus.dll
+libarubaClient|C:\Program Files\Autodesk\Maya2012\bin\libarubaClient.dll
+libawxml2|C:\Program Files\Autodesk\Maya2012\bin\libawxml2.dll
+libiomp5md|C:\Program Files\Autodesk\Maya2012\bin\libiomp5md.dll
+libiompprof5md|C:\Program Files\Autodesk\Maya2012\bin\libiompprof5md.dll
+libiompstubs5md|C:\Program Files\Autodesk\Maya2012\bin\libiompstubs5md.dll
+libmmd|C:\Program Files\Autodesk\Maya2012\bin\libmmd.dll
+linecache|0|linecache.py|1
+locale|0|locale.py|1
+logging.__init__|0|logging/__init__.py|1
+logging.config|0|logging/config.py|1
+logging.handlers|0|logging/handlers.py|1
+macpath|0|macpath.py|1
+macurl2path|0|macurl2path.py|1
+mailbox|0|mailbox.py|1
+mailcap|0|mailcap.py|1
+markupbase|0|markupbase.py|1
+marshal
+math
+maya._OpenMaya|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\_OpenMaya.pyd
+maya._OpenMayaAnim|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\_OpenMayaAnim.pyd
+maya._OpenMayaCloth|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\_OpenMayaCloth.pyd
+maya._OpenMayaFX|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\_OpenMayaFX.pyd
+maya._OpenMayaMPx|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\_OpenMayaMPx.pyd
+maya._OpenMayaRender|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\_OpenMayaRender.pyd
+maya._OpenMayaUI|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\_OpenMayaUI.pyd
+maya.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\__init__.py
+maya.api.OpenMaya|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\api\OpenMaya.pyd
+maya.api.OpenMayaAnim|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\api\OpenMayaAnim.pyd
+maya.api.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\api\__init__.py
+maya.app.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\__init__.py
+maya.app.baseUI|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\baseUI.py
+maya.app.baseUI_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\baseUI_res.py
+maya.app.commands|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\commands.py
+maya.app.edl.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\edl\__init__.py
+maya.app.edl.fcp|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\edl\fcp.py
+maya.app.edl.importExport|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\edl\importExport.py
+maya.app.edl.translator|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\edl\translator.py
+maya.app.general.CommandPort|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\CommandPort.py
+maya.app.general.CommandPort_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\CommandPort_res.py
+maya.app.general.ServerRegistryMMap|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\ServerRegistryMMap.py
+maya.app.general.ServerRegistryMMap_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\ServerRegistryMMap_res.py
+maya.app.general.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\__init__.py
+maya.app.general.adjustBackgroundImageWin|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\adjustBackgroundImageWin.py
+maya.app.general.adjustBackgroundImageWin_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\adjustBackgroundImageWin_res.py
+maya.app.general.createImageFormats|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\createImageFormats.py
+maya.app.general.createImageFormats_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\createImageFormats_res.py
+maya.app.general.menuItemToShelf|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\menuItemToShelf.py
+maya.app.general.pointOnPolyConstraint|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\pointOnPolyConstraint.py
+maya.app.general.positionAlongCurve|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\positionAlongCurve.py
+maya.app.general.positionAlongCurve_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\positionAlongCurve_res.py
+maya.app.general.publishAttrToContainer|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\publishAttrToContainer.py
+maya.app.general.publishAttrToContainer_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\publishAttrToContainer_res.py
+maya.app.general.resourceBrowser|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\resourceBrowser.py
+maya.app.general.resourceBrowser_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\resourceBrowser_res.py
+maya.app.general.shelfEditorWindow|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\shelfEditorWindow.py
+maya.app.general.shelfEditorWindow_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\shelfEditorWindow_res.py
+maya.app.general.tlfavorites|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\tlfavorites.py
+maya.app.general.tlfavorites_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\tlfavorites_res.py
+maya.app.general.zipScene|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\zipScene.py
+maya.app.general.zipScene_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\general\zipScene_res.py
+maya.app.mentalray.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\mentalray\__init__.py
+maya.app.mentalray.invokeImfDisp|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\mentalray\invokeImfDisp.py
+maya.app.mentalray.invokeImfDisp_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\mentalray\invokeImfDisp_res.py
+maya.app.mentalray.renderProxyUtils|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\mentalray\renderProxyUtils.py
+maya.app.mentalray.renderProxyUtils_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\mentalray\renderProxyUtils_res.py
+maya.app.mentalray.textureFileConversionUtils|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\mentalray\textureFileConversionUtils.py
+maya.app.mentalray.textureFileConversionUtils_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\mentalray\textureFileConversionUtils_res.py
+maya.app.polygons.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\polygons\__init__.py
+maya.app.polygons.polyUtilMeshQuery|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\polygons\polyUtilMeshQuery.py
+maya.app.startup.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\startup\__init__.py
+maya.app.startup.basic|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\startup\basic.py
+maya.app.startup.batch|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\startup\batch.py
+maya.app.startup.gui|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\startup\gui.py
+maya.app.stereo.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\__init__.py
+maya.app.stereo.cameraSetTool|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\cameraSetTool.py
+maya.app.stereo.cameraSetTool_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\cameraSetTool_res.py
+maya.app.stereo.multiRig|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\multiRig.py
+maya.app.stereo.multiRig_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\multiRig_res.py
+maya.app.stereo.stereoCameraComplexRig|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraComplexRig.py
+maya.app.stereo.stereoCameraCustomPanel|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraCustomPanel.py
+maya.app.stereo.stereoCameraDefaultRig|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraDefaultRig.py
+maya.app.stereo.stereoCameraErrors|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraErrors.py
+maya.app.stereo.stereoCameraErrors_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraErrors_res.py
+maya.app.stereo.stereoCameraFetchMelVar|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraFetchMelVar.py
+maya.app.stereo.stereoCameraHierarchicalRig|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraHierarchicalRig.py
+maya.app.stereo.stereoCameraInitStereo|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraInitStereo.py
+maya.app.stereo.stereoCameraMenus|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraMenus.py
+maya.app.stereo.stereoCameraMenus_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraMenus_res.py
+maya.app.stereo.stereoCameraProxyRig|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraProxyRig.py
+maya.app.stereo.stereoCameraRig|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraRig.py
+maya.app.stereo.stereoCameraSets|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraSets.py
+maya.app.stereo.stereoCameraSettings|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraSettings.py
+maya.app.stereo.stereoCameraSettings_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraSettings_res.py
+maya.app.stereo.stereoCameraUI|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraUI.py
+maya.app.stereo.stereoCameraUILabel|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraUILabel.py
+maya.app.stereo.stereoCameraUtil|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoCameraUtil.py
+maya.app.stereo.stereoRigToolEditor|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoRigToolEditor.py
+maya.app.stereo.stereoRigToolEditor_res|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\app\stereo\stereoRigToolEditor_res.py
+maya.cmds.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\cmds\__init__.py
+maya.mel.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\mel\__init__.py
+maya.mel.melutils|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\mel\melutils.py
+maya.precomp|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\precomp.py
+maya.standalone|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\standalone.pyd
+maya.unsupported.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\unsupported\__init__.py
+maya.unsupported.convertToPre2009Workspace|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\unsupported\convertToPre2009Workspace.py
+maya.utils|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\maya\utils.py
+md5|0|md5.py|1
+mhlib|0|mhlib.py|1
+mimetools|0|mimetools.py|1
+mimetypes|0|mimetypes.py|1
+mimify|0|mimify.py|1
+mmap
+modulefinder|0|modulefinder.py|1
+msilib.__init__|0|msilib/__init__.py|1
+msilib.schema|0|msilib/schema.py|1
+msilib.sequence|0|msilib/sequence.py|1
+msilib.text|0|msilib/text.py|1
+msvcrt
+multifile|0|multifile.py|1
+multiprocessing.__init__|0|multiprocessing/__init__.py|1
+multiprocessing.connection|0|multiprocessing/connection.py|1
+multiprocessing.dummy.__init__|0|multiprocessing/dummy/__init__.py|1
+multiprocessing.dummy.connection|0|multiprocessing/dummy/connection.py|1
+multiprocessing.forking|0|multiprocessing/forking.py|1
+multiprocessing.heap|0|multiprocessing/heap.py|1
+multiprocessing.managers|0|multiprocessing/managers.py|1
+multiprocessing.pool|0|multiprocessing/pool.py|1
+multiprocessing.process|0|multiprocessing/process.py|1
+multiprocessing.queues|0|multiprocessing/queues.py|1
+multiprocessing.reduction|0|multiprocessing/reduction.py|1
+multiprocessing.sharedctypes|0|multiprocessing/sharedctypes.py|1
+multiprocessing.synchronize|0|multiprocessing/synchronize.py|1
+multiprocessing.util|0|multiprocessing/util.py|1
+mutex|0|mutex.py|1
+netrc|0|netrc.py|1
+new|0|new.py|1
+nntplib|0|nntplib.py|1
+nt
+ntpath|0|ntpath.py|1
+nturl2path|0|nturl2path.py|1
+numbers|0|numbers.py|1
+numpy
+opcode|0|opcode.py|1
+operator
+optparse|0|optparse.py|1
+os|0|os.py|1
+os.path
+os2emxpath|0|os2emxpath.py|1
+parser
+pcre|C:\Program Files\Autodesk\Maya2012\bin\pcre.dll
+pdb|0|pdb.py|1
+pickle|0|pickle.py|1
+pickletools|0|pickletools.py|1
+pipes|0|pipes.py|1
+pkgutil|0|pkgutil.py|1
+platform|0|platform.py|1
+plistlib|0|plistlib.py|1
+popen2|0|popen2.py|1
+poplib|0|poplib.py|1
+posixfile|0|posixfile.py|1
+posixpath|0|posixpath.py|1
+pprint|0|pprint.py|1
+precompTemplate|C:\Program Files\Autodesk\Maya2012\bin\precompTemplate.py
+profile|0|profile.py|1
+pstats|0|pstats.py|1
+pty|0|pty.py|1
+py_compile|0|py_compile.py|1
+pyclbr|0|pyclbr.py|1
+pycompletion|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pycompletion.py
+pycompletionserver|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pycompletionserver.py
+pydev_console_utils|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pydev_console_utils.py
+pydev_imports|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pydev_imports.py
+pydev_ipython_console|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pydev_ipython_console.py
+pydev_ipython_console_010|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pydev_ipython_console_010.py
+pydev_ipython_console_011|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pydev_ipython_console_011.py
+pydev_localhost|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pydev_localhost.py
+pydevconsole|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pydevconsole.py
+pydevconsole_code_for_ironpython|D:\Downloads\eclipse-SDK-3.7.2-win32-x86_64\eclipse\plugins\org.python.pydev_2.4.0.2012020116\PySrc\pydevconsole_code_for_ironpython.py
+pydoc|0|pydoc.py|1
+pydoc_topics|0|pydoc_topics.py|1
+pyexpat|C:\Program Files\Autodesk\Maya2012\Python\DLLs\pyexpat.pyd
+pymel..___init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\.___init__.py
+pymel.._all|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\._all.py
+pymel.._mayautils|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\._mayautils.py
+pymel.._versions|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\._versions.py
+pymel.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\__init__.py
+pymel.all|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\all.py
+pymel.api..___init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\api\.___init__.py
+pymel.api.._allapi|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\api\._allapi.py
+pymel.api.._plugins|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\api\._plugins.py
+pymel.api.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\api\__init__.py
+pymel.api.allapi|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\api\allapi.py
+pymel.api.plugins|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\api\plugins.py
+pymel.core..___init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\.___init__.py
+pymel.core.._animation|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._animation.py
+pymel.core.._context|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._context.py
+pymel.core.._datatypes|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._datatypes.py
+pymel.core.._effects|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._effects.py
+pymel.core.._general|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._general.py
+pymel.core.._language|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._language.py
+pymel.core.._modeling|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._modeling.py
+pymel.core.._nodetypes|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._nodetypes.py
+pymel.core.._other|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._other.py
+pymel.core.._rendering|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._rendering.py
+pymel.core.._runtime|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._runtime.py
+pymel.core.._system|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._system.py
+pymel.core.._uitypes|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._uitypes.py
+pymel.core.._windows|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\._windows.py
+pymel.core.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\__init__.py
+pymel.core.animation|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\animation.py
+pymel.core.context|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\context.py
+pymel.core.datatypes|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\datatypes.py
+pymel.core.effects|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\effects.py
+pymel.core.general|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\general.py
+pymel.core.language|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\language.py
+pymel.core.modeling|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\modeling.py
+pymel.core.nodetypes|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\nodetypes.py
+pymel.core.other|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\other.py
+pymel.core.rendering|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\rendering.py
+pymel.core.runtime|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\runtime.py
+pymel.core.system|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\system.py
+pymel.core.uitypes|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\uitypes.py
+pymel.core.windows|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\core\windows.py
+pymel.internal..___init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\.___init__.py
+pymel.internal.._apicache|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\._apicache.py
+pymel.internal.._cmdcache|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\._cmdcache.py
+pymel.internal.._factories|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\._factories.py
+pymel.internal.._parsers|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\._parsers.py
+pymel.internal.._plogging|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\._plogging.py
+pymel.internal.._pmcmds|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\._pmcmds.py
+pymel.internal.._pwarnings|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\._pwarnings.py
+pymel.internal.._startup|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\._startup.py
+pymel.internal.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\__init__.py
+pymel.internal.apicache|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\apicache.py
+pymel.internal.cmdcache|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\cmdcache.py
+pymel.internal.factories|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\factories.py
+pymel.internal.parsers|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\parsers.py
+pymel.internal.plogging|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\plogging.py
+pymel.internal.pmcmds|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\pmcmds.py
+pymel.internal.pwarnings|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\pwarnings.py
+pymel.internal.startup|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\internal\startup.py
+pymel.mayautils|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\mayautils.py
+pymel.tools..___init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\.___init__.py
+pymel.tools.._envparse|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\._envparse.py
+pymel.tools.._ipymel|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\._ipymel.py
+pymel.tools.._loggingControl|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\._loggingControl.py
+pymel.tools.._mel2pyCommand|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\._mel2pyCommand.py
+pymel.tools.._py2mel|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\._py2mel.py
+pymel.tools.._upgradeScripts|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\._upgradeScripts.py
+pymel.tools.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\__init__.py
+pymel.tools.envparse|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\envparse.py
+pymel.tools.ipymel|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\ipymel.py
+pymel.tools.loggingControl|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\loggingControl.py
+pymel.tools.mel2py..___init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\.___init__.py
+pymel.tools.mel2py.._mellex|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\._mellex.py
+pymel.tools.mel2py.._melparse|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\._melparse.py
+pymel.tools.mel2py.._melscan|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\._melscan.py
+pymel.tools.mel2py.._ui|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\._ui.py
+pymel.tools.mel2py.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\__init__.py
+pymel.tools.mel2py.mellex|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\mellex.py
+pymel.tools.mel2py.melparse|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\melparse.py
+pymel.tools.mel2py.melscan|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\melscan.py
+pymel.tools.mel2py.ui|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2py\ui.py
+pymel.tools.mel2pyCommand|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\mel2pyCommand.py
+pymel.tools.py2mel|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\py2mel.py
+pymel.tools.upgradeScripts|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\tools\upgradeScripts.py
+pymel.util..___init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\.___init__.py
+pymel.util.._arguments|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._arguments.py
+pymel.util.._arrays|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._arrays.py
+pymel.util.._common|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._common.py
+pymel.util.._conditions|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._conditions.py
+pymel.util.._decoration|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._decoration.py
+pymel.util.._enum|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._enum.py
+pymel.util.._mathutils|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._mathutils.py
+pymel.util.._namedtuple|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._namedtuple.py
+pymel.util.._nameparse|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._nameparse.py
+pymel.util.._objectParser|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._objectParser.py
+pymel.util.._path|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._path.py
+pymel.util.._picklezip|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._picklezip.py
+pymel.util.._scanf|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._scanf.py
+pymel.util.._shell|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._shell.py
+pymel.util.._testing|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._testing.py
+pymel.util.._trees|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._trees.py
+pymel.util.._utilitytypes|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\._utilitytypes.py
+pymel.util.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\__init__.py
+pymel.util.arguments|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\arguments.py
+pymel.util.arrays|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\arrays.py
+pymel.util.common|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\common.py
+pymel.util.conditions|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\conditions.py
+pymel.util.decoration|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\decoration.py
+pymel.util.enum|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\enum.py
+pymel.util.external.._BeautifulSoup|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\._BeautifulSoup.py
+pymel.util.external..___init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\.___init__.py
+pymel.util.external.BeautifulSoup|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\BeautifulSoup.py
+pymel.util.external.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\__init__.py
+pymel.util.external.ply..___init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\.___init__.py
+pymel.util.external.ply.._cpp|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\._cpp.py
+pymel.util.external.ply.._ctokens|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\._ctokens.py
+pymel.util.external.ply.._lex|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\._lex.py
+pymel.util.external.ply.._yacc|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\._yacc.py
+pymel.util.external.ply.__init__|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\__init__.py
+pymel.util.external.ply.cpp|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\cpp.py
+pymel.util.external.ply.ctokens|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\ctokens.py
+pymel.util.external.ply.lex|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\lex.py
+pymel.util.external.ply.yacc|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\external\ply\yacc.py
+pymel.util.mathutils|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\mathutils.py
+pymel.util.namedtuple|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\namedtuple.py
+pymel.util.nameparse|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\nameparse.py
+pymel.util.objectParser|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\objectParser.py
+pymel.util.path|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\path.py
+pymel.util.picklezip|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\picklezip.py
+pymel.util.scanf|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\scanf.py
+pymel.util.shell|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\shell.py
+pymel.util.testing|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\testing.py
+pymel.util.trees|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\trees.py
+pymel.util.utilitytypes|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\util\utilitytypes.py
+pymel.versions|C:\Program Files\Autodesk\Maya2012\Python\lib\site-packages\pymel\versions.py
+pytest
+python26|C:\Program Files\Autodesk\Maya2012\bin\python26.dll
+quopri|0|quopri.py|1
+random|0|random.py|1
+re|0|re.py|1
+repr|0|repr.py|1
+rexec|0|rexec.py|1
+rfc822|0|rfc822.py|1
+rlcompleter|0|rlcompleter.py|1
+robotparser|0|robotparser.py|1
+runpy|0|runpy.py|1
+sched|0|sched.py|1
+scipy
+select|C:\Program Files\Autodesk\Maya2012\Python\DLLs\select.pyd
+sets|0|sets.py|1
+sgmllib|0|sgmllib.py|1
+sha|0|sha.py|1
+shelve|0|shelve.py|1
+shlex|0|shlex.py|1
+shutil|0|shutil.py|1
+signal
+sip|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\sip.pyd
+sipconfig|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\sipconfig.py
+sipdistutils|Z:\Art_Tools\python\Libs\2.6\PyQt64bit\Lib\site-packages\sipdistutils.py
+site|0|site.py|1
+smtpd|0|smtpd.py|1
+smtplib|0|smtplib.py|1
+sndhdr|0|sndhdr.py|1
+socket|0|socket.py|1
+splash|C:\Program Files\Autodesk\Maya2012\bin\splash.dll
+sqlite3|C:\Program Files\Autodesk\Maya2012\Python\DLLs\sqlite3.dll
+sqlite3.__init__|0|sqlite3/__init__.py|1
+sqlite3.dbapi2|0|sqlite3/dbapi2.py|1
+sqlite3.dump|0|sqlite3/dump.py|1
+sqlite3.test.__init__|0|sqlite3/test/__init__.py|1
+sqlite3.test.dbapi|0|sqlite3/test/dbapi.py|1
+sqlite3.test.dump|0|sqlite3/test/dump.py|1
+sqlite3.test.factory|0|sqlite3/test/factory.py|1
+sqlite3.test.hooks|0|sqlite3/test/hooks.py|1
+sqlite3.test.py25tests|0|sqlite3/test/py25tests.py|1
+sqlite3.test.regression|0|sqlite3/test/regression.py|1
+sqlite3.test.transactions|0|sqlite3/test/transactions.py|1
+sqlite3.test.types|0|sqlite3/test/types.py|1
+sqlite3.test.userfunctions|0|sqlite3/test/userfunctions.py|1
+sre|0|sre.py|1
+sre_compile|0|sre_compile.py|1
+sre_constants|0|sre_constants.py|1
+sre_parse|0|sre_parse.py|1
+ssl|0|ssl.py|1
+stat|0|stat.py|1
+statvfs|0|statvfs.py|1
+string|0|string.py|1
+stringold|0|stringold.py|1
+stringprep|0|stringprep.py|1
+strop
+struct|0|struct.py|1
+subprocess|0|subprocess.py|1
+subprocess_original|0|subprocess_original.py|1
+substance_d3d9pc_blend|C:\Program Files\Autodesk\Maya2012\bin\substance_d3d9pc_blend.dll
+substance_linker|C:\Program Files\Autodesk\Maya2012\bin\substance_linker.dll
+substance_sse2_blend|C:\Program Files\Autodesk\Maya2012\bin\substance_sse2_blend.dll
+sunau|0|sunau.py|1
+sunaudio|0|sunaudio.py|1
+svml_dispmd|C:\Program Files\Autodesk\Maya2012\bin\svml_dispmd.dll
+symbol|0|symbol.py|1
+symtable|0|symtable.py|1
+synHub|C:\Program Files\Autodesk\Maya2012\bin\synHub.dll
+sys
+tabnanny|0|tabnanny.py|1
+tarfile|0|tarfile.py|1
+tbb|C:\Program Files\Autodesk\Maya2012\bin\tbb.dll
+tbbmalloc|C:\Program Files\Autodesk\Maya2012\bin\tbbmalloc.dll
+tbbmalloc_proxy|C:\Program Files\Autodesk\Maya2012\bin\tbbmalloc_proxy.dll
+tcl85|C:\Program Files\Autodesk\Maya2012\Python\DLLs\tcl85.dll
+tclpip85|C:\Program Files\Autodesk\Maya2012\Python\DLLs\tclpip85.dll
+telnetlib|0|telnetlib.py|1
+tempfile|0|tempfile.py|1
+test.__init__|0|test/__init__.py|1
+test.autotest|0|test/autotest.py|1
+test.bad_coding|0|test/bad_coding.py|1
+test.bad_coding2|0|test/bad_coding2.py|1
+test.badsyntax_future3|0|test/badsyntax_future3.py|1
+test.badsyntax_future4|0|test/badsyntax_future4.py|1
+test.badsyntax_future5|0|test/badsyntax_future5.py|1
+test.badsyntax_future6|0|test/badsyntax_future6.py|1
+test.badsyntax_future7|0|test/badsyntax_future7.py|1
+test.badsyntax_future8|0|test/badsyntax_future8.py|1
+test.badsyntax_future9|0|test/badsyntax_future9.py|1
+test.badsyntax_nocaret|0|test/badsyntax_nocaret.py|1
+test.buffer_tests|0|test/buffer_tests.py|1
+test.cjkencodings_test|0|test/cjkencodings_test.py|1
+test.curses_tests|0|test/curses_tests.py|1
+test.doctest_aliases|0|test/doctest_aliases.py|1
+test.double_const|0|test/double_const.py|1
+test.fork_wait|0|test/fork_wait.py|1
+test.infinite_reload|0|test/infinite_reload.py|1
+test.inspect_fodder|0|test/inspect_fodder.py|1
+test.inspect_fodder2|0|test/inspect_fodder2.py|1
+test.leakers.__init__|0|test/leakers/__init__.py|1
+test.leakers.test_ctypes|0|test/leakers/test_ctypes.py|1
+test.leakers.test_gestalt|0|test/leakers/test_gestalt.py|1
+test.leakers.test_selftype|0|test/leakers/test_selftype.py|1
+test.list_tests|0|test/list_tests.py|1
+test.mapping_tests|0|test/mapping_tests.py|1
+test.outstanding_bugs|0|test/outstanding_bugs.py|1
+test.pickletester|0|test/pickletester.py|1
+test.profilee|0|test/profilee.py|1
+test.pyclbr_input|0|test/pyclbr_input.py|1
+test.pydoc_mod|0|test/pydoc_mod.py|1
+test.pydocfodder|0|test/pydocfodder.py|1
+test.pystone|0|test/pystone.py|1
+test.re_tests|0|test/re_tests.py|1
+test.regex_tests|0|test/regex_tests.py|1
+test.regrtest|0|test/regrtest.py|1
+test.relimport|0|test/relimport.py|1
+test.reperf|0|test/reperf.py|1
+test.sample_doctest|0|test/sample_doctest.py|1
+test.seq_tests|0|test/seq_tests.py|1
+test.sortperf|0|test/sortperf.py|1
+test.string_tests|0|test/string_tests.py|1
+test.test_MimeWriter|0|test/test_MimeWriter.py|1
+test.test_SimpleHTTPServer|0|test/test_SimpleHTTPServer.py|1
+test.test_StringIO|0|test/test_StringIO.py|1
+test.test___all__|0|test/test___all__.py|1
+test.test___future__|0|test/test___future__.py|1
+test.test__locale|0|test/test__locale.py|1
+test.test_abc|0|test/test_abc.py|1
+test.test_abstract_numbers|0|test/test_abstract_numbers.py|1
+test.test_aepack|0|test/test_aepack.py|1
+test.test_aifc|0|test/test_aifc.py|1
+test.test_al|0|test/test_al.py|1
+test.test_anydbm|0|test/test_anydbm.py|1
+test.test_applesingle|0|test/test_applesingle.py|1
+test.test_array|0|test/test_array.py|1
+test.test_ast|0|test/test_ast.py|1
+test.test_asynchat|0|test/test_asynchat.py|1
+test.test_asyncore|0|test/test_asyncore.py|1
+test.test_atexit|0|test/test_atexit.py|1
+test.test_audioop|0|test/test_audioop.py|1
+test.test_augassign|0|test/test_augassign.py|1
+test.test_base64|0|test/test_base64.py|1
+test.test_bastion|0|test/test_bastion.py|1
+test.test_bigaddrspace|0|test/test_bigaddrspace.py|1
+test.test_bigmem|0|test/test_bigmem.py|1
+test.test_binascii|0|test/test_binascii.py|1
+test.test_binhex|0|test/test_binhex.py|1
+test.test_binop|0|test/test_binop.py|1
+test.test_bisect|0|test/test_bisect.py|1
+test.test_bool|0|test/test_bool.py|1
+test.test_bsddb|0|test/test_bsddb.py|1
+test.test_bsddb185|0|test/test_bsddb185.py|1
+test.test_bsddb3|0|test/test_bsddb3.py|1
+test.test_buffer|0|test/test_buffer.py|1
+test.test_bufio|0|test/test_bufio.py|1
+test.test_builtin|0|test/test_builtin.py|1
+test.test_bytes|0|test/test_bytes.py|1
+test.test_bz2|0|test/test_bz2.py|1
+test.test_calendar|0|test/test_calendar.py|1
+test.test_call|0|test/test_call.py|1
+test.test_capi|0|test/test_capi.py|1
+test.test_cd|0|test/test_cd.py|1
+test.test_cfgparser|0|test/test_cfgparser.py|1
+test.test_cgi|0|test/test_cgi.py|1
+test.test_charmapcodec|0|test/test_charmapcodec.py|1
+test.test_cl|0|test/test_cl.py|1
+test.test_class|0|test/test_class.py|1
+test.test_cmath|0|test/test_cmath.py|1
+test.test_cmd|0|test/test_cmd.py|1
+test.test_cmd_line|0|test/test_cmd_line.py|1
+test.test_cmd_line_script|0|test/test_cmd_line_script.py|1
+test.test_code|0|test/test_code.py|1
+test.test_codeccallbacks|0|test/test_codeccallbacks.py|1
+test.test_codecencodings_cn|0|test/test_codecencodings_cn.py|1
+test.test_codecencodings_hk|0|test/test_codecencodings_hk.py|1
+test.test_codecencodings_jp|0|test/test_codecencodings_jp.py|1
+test.test_codecencodings_kr|0|test/test_codecencodings_kr.py|1
+test.test_codecencodings_tw|0|test/test_codecencodings_tw.py|1
+test.test_codecmaps_cn|0|test/test_codecmaps_cn.py|1
+test.test_codecmaps_hk|0|test/test_codecmaps_hk.py|1
+test.test_codecmaps_jp|0|test/test_codecmaps_jp.py|1
+test.test_codecmaps_kr|0|test/test_codecmaps_kr.py|1
+test.test_codecmaps_tw|0|test/test_codecmaps_tw.py|1
+test.test_codecs|0|test/test_codecs.py|1
+test.test_codeop|0|test/test_codeop.py|1
+test.test_coding|0|test/test_coding.py|1
+test.test_coercion|0|test/test_coercion.py|1
+test.test_collections|0|test/test_collections.py|1
+test.test_colorsys|0|test/test_colorsys.py|1
+test.test_commands|0|test/test_commands.py|1
+test.test_compare|0|test/test_compare.py|1
+test.test_compile|0|test/test_compile.py|1
+test.test_compiler|0|test/test_compiler.py|1
+test.test_complex|0|test/test_complex.py|1
+test.test_complex_args|0|test/test_complex_args.py|1
+test.test_contains|0|test/test_contains.py|1
+test.test_contextlib|0|test/test_contextlib.py|1
+test.test_cookie|0|test/test_cookie.py|1
+test.test_cookielib|0|test/test_cookielib.py|1
+test.test_copy|0|test/test_copy.py|1
+test.test_copy_reg|0|test/test_copy_reg.py|1
+test.test_cpickle|0|test/test_cpickle.py|1
+test.test_cprofile|0|test/test_cprofile.py|1
+test.test_crypt|0|test/test_crypt.py|1
+test.test_csv|0|test/test_csv.py|1
+test.test_ctypes|0|test/test_ctypes.py|1
+test.test_curses|0|test/test_curses.py|1
+test.test_datetime|0|test/test_datetime.py|1
+test.test_dbm|0|test/test_dbm.py|1
+test.test_decimal|0|test/test_decimal.py|1
+test.test_decorators|0|test/test_decorators.py|1
+test.test_defaultdict|0|test/test_defaultdict.py|1
+test.test_deque|0|test/test_deque.py|1
+test.test_descr|0|test/test_descr.py|1
+test.test_descrtut|0|test/test_descrtut.py|1
+test.test_dict|0|test/test_dict.py|1
+test.test_difflib|0|test/test_difflib.py|1
+test.test_dircache|0|test/test_dircache.py|1
+test.test_dis|0|test/test_dis.py|1
+test.test_distutils|0|test/test_distutils.py|1
+test.test_dl|0|test/test_dl.py|1
+test.test_doctest|0|test/test_doctest.py|1
+test.test_doctest2|0|test/test_doctest2.py|1
+test.test_docxmlrpc|0|test/test_docxmlrpc.py|1
+test.test_dumbdbm|0|test/test_dumbdbm.py|1
+test.test_dummy_thread|0|test/test_dummy_thread.py|1
+test.test_dummy_threading|0|test/test_dummy_threading.py|1
+test.test_email|0|test/test_email.py|1
+test.test_email_codecs|0|test/test_email_codecs.py|1
+test.test_email_renamed|0|test/test_email_renamed.py|1
+test.test_enumerate|0|test/test_enumerate.py|1
+test.test_eof|0|test/test_eof.py|1
+test.test_epoll|0|test/test_epoll.py|1
+test.test_errno|0|test/test_errno.py|1
+test.test_exception_variations|0|test/test_exception_variations.py|1
+test.test_exceptions|0|test/test_exceptions.py|1
+test.test_extcall|0|test/test_extcall.py|1
+test.test_fcntl|0|test/test_fcntl.py|1
+test.test_file|0|test/test_file.py|1
+test.test_filecmp|0|test/test_filecmp.py|1
+test.test_fileinput|0|test/test_fileinput.py|1
+test.test_fileio|0|test/test_fileio.py|1
+test.test_float|0|test/test_float.py|1
+test.test_fnmatch|0|test/test_fnmatch.py|1
+test.test_fork1|0|test/test_fork1.py|1
+test.test_format|0|test/test_format.py|1
+test.test_fpformat|0|test/test_fpformat.py|1
+test.test_fractions|0|test/test_fractions.py|1
+test.test_frozen|0|test/test_frozen.py|1
+test.test_ftplib|0|test/test_ftplib.py|1
+test.test_funcattrs|0|test/test_funcattrs.py|1
+test.test_functools|0|test/test_functools.py|1
+test.test_future|0|test/test_future.py|1
+test.test_future1|0|test/test_future1.py|1
+test.test_future2|0|test/test_future2.py|1
+test.test_future3|0|test/test_future3.py|1
+test.test_future4|0|test/test_future4.py|1
+test.test_future5|0|test/test_future5.py|1
+test.test_future_builtins|0|test/test_future_builtins.py|1
+test.test_gc|0|test/test_gc.py|1
+test.test_gdbm|0|test/test_gdbm.py|1
+test.test_generators|0|test/test_generators.py|1
+test.test_genericpath|0|test/test_genericpath.py|1
+test.test_genexps|0|test/test_genexps.py|1
+test.test_getargs|0|test/test_getargs.py|1
+test.test_getargs2|0|test/test_getargs2.py|1
+test.test_getopt|0|test/test_getopt.py|1
+test.test_gettext|0|test/test_gettext.py|1
+test.test_gl|0|test/test_gl.py|1
+test.test_glob|0|test/test_glob.py|1
+test.test_global|0|test/test_global.py|1
+test.test_grammar|0|test/test_grammar.py|1
+test.test_grp|0|test/test_grp.py|1
+test.test_gzip|0|test/test_gzip.py|1
+test.test_hash|0|test/test_hash.py|1
+test.test_hashlib|0|test/test_hashlib.py|1
+test.test_heapq|0|test/test_heapq.py|1
+test.test_hmac|0|test/test_hmac.py|1
+test.test_hotshot|0|test/test_hotshot.py|1
+test.test_htmllib|0|test/test_htmllib.py|1
+test.test_htmlparser|0|test/test_htmlparser.py|1
+test.test_httplib|0|test/test_httplib.py|1
+test.test_httpservers|0|test/test_httpservers.py|1
+test.test_imageop|0|test/test_imageop.py|1
+test.test_imaplib|0|test/test_imaplib.py|1
+test.test_imgfile|0|test/test_imgfile.py|1
+test.test_imp|0|test/test_imp.py|1
+test.test_import|0|test/test_import.py|1
+test.test_importhooks|0|test/test_importhooks.py|1
+test.test_index|0|test/test_index.py|1
+test.test_inspect|0|test/test_inspect.py|1
+test.test_int|0|test/test_int.py|1
+test.test_int_literal|0|test/test_int_literal.py|1
+test.test_io|0|test/test_io.py|1
+test.test_ioctl|0|test/test_ioctl.py|1
+test.test_isinstance|0|test/test_isinstance.py|1
+test.test_iter|0|test/test_iter.py|1
+test.test_iterlen|0|test/test_iterlen.py|1
+test.test_itertools|0|test/test_itertools.py|1
+test.test_json|0|test/test_json.py|1
+test.test_kqueue|0|test/test_kqueue.py|1
+test.test_largefile|0|test/test_largefile.py|1
+test.test_lib2to3|0|test/test_lib2to3.py|1
+test.test_linecache|0|test/test_linecache.py|1
+test.test_linuxaudiodev|0|test/test_linuxaudiodev.py|1
+test.test_list|0|test/test_list.py|1
+test.test_locale|0|test/test_locale.py|1
+test.test_logging|0|test/test_logging.py|1
+test.test_long|0|test/test_long.py|1
+test.test_long_future|0|test/test_long_future.py|1
+test.test_longexp|0|test/test_longexp.py|1
+test.test_macos|0|test/test_macos.py|1
+test.test_macostools|0|test/test_macostools.py|1
+test.test_macpath|0|test/test_macpath.py|1
+test.test_mailbox|0|test/test_mailbox.py|1
+test.test_marshal|0|test/test_marshal.py|1
+test.test_math|0|test/test_math.py|1
+test.test_md5|0|test/test_md5.py|1
+test.test_memoryio|0|test/test_memoryio.py|1
+test.test_mhlib|0|test/test_mhlib.py|1
+test.test_mimetools|0|test/test_mimetools.py|1
+test.test_mimetypes|0|test/test_mimetypes.py|1
+test.test_minidom|0|test/test_minidom.py|1
+test.test_mmap|0|test/test_mmap.py|1
+test.test_module|0|test/test_module.py|1
+test.test_modulefinder|0|test/test_modulefinder.py|1
+test.test_multibytecodec|0|test/test_multibytecodec.py|1
+test.test_multibytecodec_support|0|test/test_multibytecodec_support.py|1
+test.test_multifile|0|test/test_multifile.py|1
+test.test_multiprocessing|0|test/test_multiprocessing.py|1
+test.test_mutants|0|test/test_mutants.py|1
+test.test_mutex|0|test/test_mutex.py|1
+test.test_netrc|0|test/test_netrc.py|1
+test.test_new|0|test/test_new.py|1
+test.test_nis|0|test/test_nis.py|1
+test.test_normalization|0|test/test_normalization.py|1
+test.test_ntpath|0|test/test_ntpath.py|1
+test.test_old_mailbox|0|test/test_old_mailbox.py|1
+test.test_opcodes|0|test/test_opcodes.py|1
+test.test_openpty|0|test/test_openpty.py|1
+test.test_operator|0|test/test_operator.py|1
+test.test_optparse|0|test/test_optparse.py|1
+test.test_os|0|test/test_os.py|1
+test.test_ossaudiodev|0|test/test_ossaudiodev.py|1
+test.test_parser|0|test/test_parser.py|1
+test.test_peepholer|0|test/test_peepholer.py|1
+test.test_pep247|0|test/test_pep247.py|1
+test.test_pep263|0|test/test_pep263.py|1
+test.test_pep277|0|test/test_pep277.py|1
+test.test_pep292|0|test/test_pep292.py|1
+test.test_pep352|0|test/test_pep352.py|1
+test.test_pickle|0|test/test_pickle.py|1
+test.test_pickletools|0|test/test_pickletools.py|1
+test.test_pipes|0|test/test_pipes.py|1
+test.test_pkg|0|test/test_pkg.py|1
+test.test_pkgimport|0|test/test_pkgimport.py|1
+test.test_pkgutil|0|test/test_pkgutil.py|1
+test.test_platform|0|test/test_platform.py|1
+test.test_plistlib|0|test/test_plistlib.py|1
+test.test_poll|0|test/test_poll.py|1
+test.test_popen|0|test/test_popen.py|1
+test.test_popen2|0|test/test_popen2.py|1
+test.test_poplib|0|test/test_poplib.py|1
+test.test_posix|0|test/test_posix.py|1
+test.test_posixpath|0|test/test_posixpath.py|1
+test.test_pow|0|test/test_pow.py|1
+test.test_pprint|0|test/test_pprint.py|1
+test.test_print|0|test/test_print.py|1
+test.test_profile|0|test/test_profile.py|1
+test.test_profilehooks|0|test/test_profilehooks.py|1
+test.test_property|0|test/test_property.py|1
+test.test_pstats|0|test/test_pstats.py|1
+test.test_pty|0|test/test_pty.py|1
+test.test_pwd|0|test/test_pwd.py|1
+test.test_py3kwarn|0|test/test_py3kwarn.py|1
+test.test_pyclbr|0|test/test_pyclbr.py|1
+test.test_pydoc|0|test/test_pydoc.py|1
+test.test_pyexpat|0|test/test_pyexpat.py|1
+test.test_queue|0|test/test_queue.py|1
+test.test_quopri|0|test/test_quopri.py|1
+test.test_random|0|test/test_random.py|1
+test.test_re|0|test/test_re.py|1
+test.test_repr|0|test/test_repr.py|1
+test.test_resource|0|test/test_resource.py|1
+test.test_rfc822|0|test/test_rfc822.py|1
+test.test_richcmp|0|test/test_richcmp.py|1
+test.test_robotparser|0|test/test_robotparser.py|1
+test.test_runpy|0|test/test_runpy.py|1
+test.test_sax|0|test/test_sax.py|1
+test.test_scope|0|test/test_scope.py|1
+test.test_scriptpackages|0|test/test_scriptpackages.py|1
+test.test_select|0|test/test_select.py|1
+test.test_set|0|test/test_set.py|1
+test.test_sets|0|test/test_sets.py|1
+test.test_sgmllib|0|test/test_sgmllib.py|1
+test.test_sha|0|test/test_sha.py|1
+test.test_shelve|0|test/test_shelve.py|1
+test.test_shlex|0|test/test_shlex.py|1
+test.test_shutil|0|test/test_shutil.py|1
+test.test_signal|0|test/test_signal.py|1
+test.test_site|0|test/test_site.py|1
+test.test_slice|0|test/test_slice.py|1
+test.test_smtplib|0|test/test_smtplib.py|1
+test.test_smtpnet|0|test/test_smtpnet.py|1
+test.test_socket|0|test/test_socket.py|1
+test.test_socketserver|0|test/test_socketserver.py|1
+test.test_softspace|0|test/test_softspace.py|1
+test.test_sort|0|test/test_sort.py|1
+test.test_sqlite|0|test/test_sqlite.py|1
+test.test_ssl|0|test/test_ssl.py|1
+test.test_startfile|0|test/test_startfile.py|1
+test.test_str|0|test/test_str.py|1
+test.test_strftime|0|test/test_strftime.py|1
+test.test_string|0|test/test_string.py|1
+test.test_stringprep|0|test/test_stringprep.py|1
+test.test_strop|0|test/test_strop.py|1
+test.test_strptime|0|test/test_strptime.py|1
+test.test_struct|0|test/test_struct.py|1
+test.test_structmembers|0|test/test_structmembers.py|1
+test.test_structseq|0|test/test_structseq.py|1
+test.test_subprocess|0|test/test_subprocess.py|1
+test.test_sunaudiodev|0|test/test_sunaudiodev.py|1
+test.test_sundry|0|test/test_sundry.py|1
+test.test_support|0|test/test_support.py|1
+test.test_symtable|0|test/test_symtable.py|1
+test.test_syntax|0|test/test_syntax.py|1
+test.test_sys|0|test/test_sys.py|1
+test.test_tarfile|0|test/test_tarfile.py|1
+test.test_tcl|0|test/test_tcl.py|1
+test.test_telnetlib|0|test/test_telnetlib.py|1
+test.test_tempfile|0|test/test_tempfile.py|1
+test.test_textwrap|0|test/test_textwrap.py|1
+test.test_thread|0|test/test_thread.py|1
+test.test_threaded_import|0|test/test_threaded_import.py|1
+test.test_threadedtempfile|0|test/test_threadedtempfile.py|1
+test.test_threading|0|test/test_threading.py|1
+test.test_threading_local|0|test/test_threading_local.py|1
+test.test_threadsignals|0|test/test_threadsignals.py|1
+test.test_time|0|test/test_time.py|1
+test.test_timeout|0|test/test_timeout.py|1
+test.test_tokenize|0|test/test_tokenize.py|1
+test.test_trace|0|test/test_trace.py|1
+test.test_traceback|0|test/test_traceback.py|1
+test.test_transformer|0|test/test_transformer.py|1
+test.test_tuple|0|test/test_tuple.py|1
+test.test_typechecks|0|test/test_typechecks.py|1
+test.test_types|0|test/test_types.py|1
+test.test_ucn|0|test/test_ucn.py|1
+test.test_unary|0|test/test_unary.py|1
+test.test_undocumented_details|0|test/test_undocumented_details.py|1
+test.test_unicode|0|test/test_unicode.py|1
+test.test_unicode_file|0|test/test_unicode_file.py|1
+test.test_unicodedata|0|test/test_unicodedata.py|1
+test.test_unittest|0|test/test_unittest.py|1
+test.test_univnewlines|0|test/test_univnewlines.py|1
+test.test_unpack|0|test/test_unpack.py|1
+test.test_urllib|0|test/test_urllib.py|1
+test.test_urllib2|0|test/test_urllib2.py|1
+test.test_urllib2_localnet|0|test/test_urllib2_localnet.py|1
+test.test_urllib2net|0|test/test_urllib2net.py|1
+test.test_urllibnet|0|test/test_urllibnet.py|1
+test.test_urlparse|0|test/test_urlparse.py|1
+test.test_userdict|0|test/test_userdict.py|1
+test.test_userlist|0|test/test_userlist.py|1
+test.test_userstring|0|test/test_userstring.py|1
+test.test_uu|0|test/test_uu.py|1
+test.test_uuid|0|test/test_uuid.py|1
+test.test_wait3|0|test/test_wait3.py|1
+test.test_wait4|0|test/test_wait4.py|1
+test.test_warnings|0|test/test_warnings.py|1
+test.test_wave|0|test/test_wave.py|1
+test.test_weakref|0|test/test_weakref.py|1
+test.test_whichdb|0|test/test_whichdb.py|1
+test.test_winreg|0|test/test_winreg.py|1
+test.test_winsound|0|test/test_winsound.py|1
+test.test_with|0|test/test_with.py|1
+test.test_wsgiref|0|test/test_wsgiref.py|1
+test.test_xdrlib|0|test/test_xdrlib.py|1
+test.test_xml_etree|0|test/test_xml_etree.py|1
+test.test_xml_etree_c|0|test/test_xml_etree_c.py|1
+test.test_xmllib|0|test/test_xmllib.py|1
+test.test_xmlrpc|0|test/test_xmlrpc.py|1
+test.test_xpickle|0|test/test_xpickle.py|1
+test.test_xrange|0|test/test_xrange.py|1
+test.test_zipfile|0|test/test_zipfile.py|1
+test.test_zipfile64|0|test/test_zipfile64.py|1
+test.test_zipimport|0|test/test_zipimport.py|1
+test.test_zipimport_support|0|test/test_zipimport_support.py|1
+test.test_zlib|0|test/test_zlib.py|1
+test.testall|0|test/testall.py|1
+test.testcodec|0|test/testcodec.py|1
+test.tf_inherit_check|0|test/tf_inherit_check.py|1
+test.threaded_import_hangers|0|test/threaded_import_hangers.py|1
+test.time_hashlib|0|test/time_hashlib.py|1
+test.warning_tests|0|test/warning_tests.py|1
+test.xmltests|0|test/xmltests.py|1
+textwrap|0|textwrap.py|1
+this|0|this.py|1
+thread
+threading|0|threading.py|1
+time
+timeit|0|timeit.py|1
+tk85|C:\Program Files\Autodesk\Maya2012\Python\DLLs\tk85.dll
+toaiff|0|toaiff.py|1
+token|0|token.py|1
+tokenize|0|tokenize.py|1
+trace|0|trace.py|1
+traceback|0|traceback.py|1
+tsm9ag554|C:\Program Files\Autodesk\Maya2012\bin\tsm9ag554.dll
+tsm9bl554|C:\Program Files\Autodesk\Maya2012\bin\tsm9bl554.dll
+tsm9cl554|C:\Program Files\Autodesk\Maya2012\bin\tsm9cl554.dll
+tsm9dg554|C:\Program Files\Autodesk\Maya2012\bin\tsm9dg554.dll
+tsm9hl554|C:\Program Files\Autodesk\Maya2012\bin\tsm9hl554.dll
+tsm9mg554|C:\Program Files\Autodesk\Maya2012\bin\tsm9mg554.dll
+tsm9nl554|C:\Program Files\Autodesk\Maya2012\bin\tsm9nl554.dll
+tsm9ol554|C:\Program Files\Autodesk\Maya2012\bin\tsm9ol554.dll
+tsm9sl554|C:\Program Files\Autodesk\Maya2012\bin\tsm9sl554.dll
+tsm9tl554|C:\Program Files\Autodesk\Maya2012\bin\tsm9tl554.dll
+tsm9ut554|C:\Program Files\Autodesk\Maya2012\bin\tsm9ut554.dll
+tty|0|tty.py|1
+types|0|types.py|1
+unicodedata|C:\Program Files\Autodesk\Maya2012\Python\DLLs\unicodedata.pyd
+unittest|0|unittest.py|1
+urllib|0|urllib.py|1
+urllib2|0|urllib2.py|1
+urlparse|0|urlparse.py|1
+user|0|user.py|1
+uu|0|uu.py|1
+uuid|0|uuid.py|1
+warnings|0|warnings.py|1
+wave|0|wave.py|1
+weakref|0|weakref.py|1
+webbrowser|0|webbrowser.py|1
+weightXML|C:\Program Files\Autodesk\Maya2012\bin\weightXML.dll
+whichdb|0|whichdb.py|1
+winsound|C:\Program Files\Autodesk\Maya2012\Python\DLLs\winsound.pyd
+wsgiref.__init__|0|wsgiref/__init__.py|1
+wsgiref.handlers|0|wsgiref/handlers.py|1
+wsgiref.headers|0|wsgiref/headers.py|1
+wsgiref.simple_server|0|wsgiref/simple_server.py|1
+wsgiref.util|0|wsgiref/util.py|1
+wsgiref.validate|0|wsgiref/validate.py|1
+wx
+wxPython
+xdrlib|0|xdrlib.py|1
+xml.__init__|0|xml/__init__.py|1
+xml.dom.NodeFilter|0|xml/dom/NodeFilter.py|1
+xml.dom.__init__|0|xml/dom/__init__.py|1
+xml.dom.domreg|0|xml/dom/domreg.py|1
+xml.dom.expatbuilder|0|xml/dom/expatbuilder.py|1
+xml.dom.minicompat|0|xml/dom/minicompat.py|1
+xml.dom.minidom|0|xml/dom/minidom.py|1
+xml.dom.pulldom|0|xml/dom/pulldom.py|1
+xml.dom.xmlbuilder|0|xml/dom/xmlbuilder.py|1
+xml.etree.ElementInclude|0|xml/etree/ElementInclude.py|1
+xml.etree.ElementPath|0|xml/etree/ElementPath.py|1
+xml.etree.ElementTree|0|xml/etree/ElementTree.py|1
+xml.etree.__init__|0|xml/etree/__init__.py|1
+xml.etree.cElementTree|0|xml/etree/cElementTree.py|1
+xml.parsers.__init__|0|xml/parsers/__init__.py|1
+xml.parsers.expat|0|xml/parsers/expat.py|1
+xml.sax.__init__|0|xml/sax/__init__.py|1
+xml.sax._exceptions|0|xml/sax/_exceptions.py|1
+xml.sax.expatreader|0|xml/sax/expatreader.py|1
+xml.sax.handler|0|xml/sax/handler.py|1
+xml.sax.saxutils|0|xml/sax/saxutils.py|1
+xml.sax.xmlreader|0|xml/sax/xmlreader.py|1
+xmllib|0|xmllib.py|1
+xmlrpclib|0|xmlrpclib.py|1
+xxsubtype
+zipfile|0|zipfile.py|1
+zipimport
+zlib

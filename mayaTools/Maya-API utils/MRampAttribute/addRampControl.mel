@@ -1,0 +1,11 @@
+$nodeName = "MRampTest1";
+global proc AErampDeformerTemplate( string $nodeName )
+{
+    editorTemplate -beginScrollLayout; 
+        editorTemplate -beginLayout "Ramp Deformer Attributes" -collapse 0;
+            AEaddRampControl( $nodeName + ".bulgeCurve" );
+        editorTemplate -endLayout; 
+    editorTemplate -addExtraControls;
+    editorTemplate -endScrollLayout;
+}
+AErampDeformerTemplate( $nodeName);

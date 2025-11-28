@@ -1,0 +1,11 @@
+commandPort -name "localhost:7001" -sourceType "mel" -echoOutput;
+commandPort -name "localhost:7002" -sourceType "python" -echoOutput;
+
+
+file -f -new;
+
+file -f -options "v=0;"  -ignoreVersion  -typ "mayaBinary" -o "D:/Dropbox/Chayan-Only/Rhymes/Characters/scenes/del.mb";
+
+
+artAttrSkinPaintCtx -e -clear `currentCtx`;
+cycleCheck -e off;

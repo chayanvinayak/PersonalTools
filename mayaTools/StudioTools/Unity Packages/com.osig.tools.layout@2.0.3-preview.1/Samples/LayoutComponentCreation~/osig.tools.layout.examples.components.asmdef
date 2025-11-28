@@ -1,0 +1,15 @@
+{
+    "name": "osig.tools.layout.examples.components",
+    "references": [
+        "GUID:23a187d4efac04f489afc94f2e0e0adb"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,63 @@
+import sys, os
+sys.path.append(r'D:\gitRepo\mayaTools\Maya-API utils\Rigging\Facial_moCap')
+sys.path.append(r'D:\gitRepo\mayaTools\Maya-API utils\Rigging')
+import importlib
+
+import uiLoad
+importlib.reload(uiLoad)
+
+
+from ui import uiLoadFace
+importlib.reload(uiLoadFace)
+
+import FMoCapSetup
+importlib.reload(FMoCapSetup)
+FMoCapSetup.SetupFacialMoCapWithSelectedJoints()
+
+
+from FMoCapSetup import ui
+FMoCapSetup
+
+
+import meshLib as meshl
+importlib.reload(meshl)
+
+
+meshVertIndexAndPos =  meshl.GetSelectedVertexInfo()
+
+mDagPath_mesh = meshVertIndexAndPos[0]["dagPath"]
+vertIndices = meshVertIndexAndPos[0]["vertIndices"]
+symVertIndices = meshl.FindSymmetricVertices(mDagPath_mesh, vertIndices, axis = 'x')[0]
+
+meshl.SelectVerts(mDagPath_mesh, symVertIndices, select = True)
+
+
+import maya.OpenMaya as OpenMaya
+mFnSingleIndComp_verts = OpenMaya.MFnSingleIndexedComponent()
+kMeshVert_component = mFnSingleIndComp_verts.create(OpenMaya.MFn.kMeshVertComponent)
+for i in symVertIndices:
+	print(i)
+	mFnSingleIndComp_verts.addElement(i)
+
+
+mSelList = OpenMaya.MSelectionList()
+mSelList.add(mDagPath_mesh, kMeshVert_component)
+print(mSelList.length())
+
+for i in range(mSelList.length()):
+    mDagPath_mesh = OpenMaya.MDagPath()
+    mObj_vert = OpenMaya.MObject()
+    mSelList.getDagPath(i, mDagPath_mesh, mObj_vert)
+
+OpenMaya.MGlobal.setActiveSelectionList(mSelList)
+
+
+C:\gitRepo\mayaTools\Maya-API utils\Facial_moCap\ui\poses
+
+dirPath = r'C:\gitRepo\mayaTools\Maya-API utils\Rigging\Facial_moCap\ui\poses'
+files = os.listdir(dirPath)
+for fileName in files:
+	if "Left" in fileName or "Right" in fileName:
+		newName = fileName.replace("Left", "_L").replace("Right","_R")
+		print (fileName)
+	os.rename(os.path.join(dirPath,fileName), os.path.join(dirPath,newName))

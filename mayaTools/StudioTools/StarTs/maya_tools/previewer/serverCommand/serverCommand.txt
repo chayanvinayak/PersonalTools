@@ -1,0 +1,8 @@
+export PATH=$PATH:/usr/local/bin
+#echo $PATH; sleep 1
+#cd ~/src/starts-art
+#svn update --username start-ts
+cd ~/src/starts-tools
+sleep 1
+tmux new -s testbuilding_emp '~/src/starts-tools/queue.sh testbuilding_emp'
+sleep 100

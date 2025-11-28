@@ -1,0 +1,36 @@
+//Maya Preference 2023 (Release 1)
+//
+//
+
+optionVar -version 3;
+
+// RecentFiles
+optionVar -cat "RecentFiles"
+ -sa "RecentFilesList"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/Characters/scenes/char_rig.mb"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/Characters/scenes/del_01.mb"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/Characters/scenes/del_02.mb"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/Characters/scenes/del.mb"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/21_paperCut_env/scene.mb"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/Characters/scenes/del_anim.mb"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/18_Directions_song/mocap/Export/directions_200rate_edit.fbx"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/18_Directions_song/mocap/Export/directions_musicTrack_adjusted.fbx"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/18_Directions_song/maya_proj/scenes/direction_tikkyNikky_anim.mb"
+ -sva "RecentFilesList" "D:/Dropbox/Chayan-Only/Rhymes/18_Directions_song/maya_proj/scenes/direction_tikkyNikky_anim_00.mb"
+ -sa "RecentFilesTypeList"
+ -sva "RecentFilesTypeList" "mayaBinary"
+ -sva "RecentFilesTypeList" "mayaBinary"
+ -sva "RecentFilesTypeList" "mayaBinary"
+ -sva "RecentFilesTypeList" "mayaBinary"
+ -sva "RecentFilesTypeList" "mayaBinary"
+ -sva "RecentFilesTypeList" "mayaBinary"
+ -sva "RecentFilesTypeList" "FBX"
+ -sva "RecentFilesTypeList" "FBX"
+ -sva "RecentFilesTypeList" "mayaBinary"
+ -sva "RecentFilesTypeList" "mayaBinary"
+ -sa "RecentProjectsList"
+ -sva "RecentProjectsList" "D:/Dropbox/Chayan-Only/Rhymes/TikkyNikky"
+ -sva "RecentProjectsList" "D:/Dropbox/Chayan-Only/Rhymes/18_Directions_song/maya_proj"
+ -sva "RecentProjectsList" "D:/Dropbox/Chayan-Only/Rhymes/Characters"
+ ;
+

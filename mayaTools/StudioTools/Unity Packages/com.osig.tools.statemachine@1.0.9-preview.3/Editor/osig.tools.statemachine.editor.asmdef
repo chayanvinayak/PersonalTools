@@ -1,0 +1,18 @@
+{
+    "name": "osig.tools.statemachine.editor",
+    "references": [
+        "GUID:87a5250444bc64f468c2061c404a9c17",
+        "GUID:df76266762ba85743a833ec646375a80"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": []
+}

@@ -1,0 +1,298 @@
+
+/*** Shader made with ShaderFX by Amir Abdaoui (abdaouiamir@hotmail.fr)  ***/ 
+// Version 0.1a supports Crytek's blendlayer shader technique
+//TODO : - sync the values with the CE3 sdk for perfect translation from maya to CE3.
+//       - Add support for specular and detail bump mapping.
+//       - Support for more then 2 texture samples blending method (UDK).
+// This shader was built in Maya's CgFX format. 
+
+
+float Constant_multiplier_01
+<
+	string UIWidget = "slider";
+	float UIMin = 0.0;
+	float UIMax = 64.0;
+	float UIStep = 1.0;
+	string UIName = "UV multiplier 01";
+> = 1.0;
+ 
+texture Diffusemap_01_
+<
+	string ResourceName = "";
+	string UIName = "Texture Map";
+	string ResourceType = "2D";
+>;
+ 
+sampler2D Diffusemap_01_Sampler = sampler_state
+{
+	Texture = <Diffusemap_01_>;
+	MinFilter = LinearMipMapLinear;
+	MagFilter = Linear;
+	WrapS = Repeat;
+	WrapT = Repeat;
+};
+ 
+float Constant_multiplier_02
+<
+	string UIWidget = "slider";
+	float UIMin = 0.0;
+	float UIMax = 64.0;
+	float UIStep = 1.0;
+	string UIName = "UV multiplier 02";
+> = 1.0;
+ 
+texture Diffusemap_02_
+<
+	string ResourceName = "";
+	string UIName = "Texture Map";
+	string ResourceType = "2D";
+>;
+ 
+sampler2D Diffusemap_02_Sampler = sampler_state
+{
+	Texture = <Diffusemap_02_>;
+	MinFilter = LinearMipMapLinear;
+	MagFilter = Linear;
+	WrapS = Repeat;
+	WrapT = Repeat;
+};
+ 
+texture BlendMask_01_
+<
+	string ResourceName = "";
+	string UIName = "Texture Map";
+	string ResourceType = "2D";
+>;
+ 
+sampler2D BlendMask_01_Sampler = sampler_state
+{
+	Texture = <BlendMask_01_>;
+	MinFilter = LinearMipMapLinear;
+	MagFilter = Linear;
+	WrapS = Repeat;
+	WrapT = Repeat;
+};
+ 
+float Sharpness_Exp_Value
+<
+	string UIWidget = "slider";
+	float UIMin = -100.0;
+	float UIMax = 100.0;
+	float UIStep = 0.1;
+	string UIName = "Sharpness";
+> = 1.0;
+ 
+bool Show_Vertex_RGBA
+<
+	string UIName = "Display Full RGBA";
+> = false;
+ 
+texture Normalmap_01_
+<
+	string ResourceName = "";
+	string UIName = "Texture Map";
+	string ResourceType = "2D";
+>;
+ 
+sampler2D Normalmap_01_Sampler = sampler_state
+{
+	Texture = <Normalmap_01_>;
+	MinFilter = LinearMipMapLinear;
+	MagFilter = Linear;
+	WrapS = Repeat;
+	WrapT = Repeat;
+};
+ 
+texture Normalmap_02_
+<
+	string ResourceName = "";
+	string UIName = "Texture Map";
+	string ResourceType = "2D";
+>;
+ 
+sampler2D Normalmap_02_Sampler = sampler_state
+{
+	Texture = <Normalmap_02_>;
+	MinFilter = LinearMipMapLinear;
+	MagFilter = Linear;
+	WrapS = Repeat;
+	WrapT = Repeat;
+};
+ 
+
+// this function does the different types of light attenuation 
+float attenuation_func(int lightattenType, float4 lightAttenuation, float3 lightVec) 
+{ 
+	float att = 1.0; 
+	return att; 
+} 
+	 
+// this function does the different types of cone angle 
+float coneangle_func(int lightconeType, float lightHotspot, float lightFalloff, float3 lightVec, float3 lightDir) 
+{ 
+	float cone = 1.0; 
+	return cone; 
+} 
+
+/************** light info **************/ 
+
+float3 light1Dir : Direction 
+< 
+	string UIName = "Light 1 Direction"; 
+	string Object = "DirectionalLight"; 
+	string Space = "World"; 
+> = {100.0f, 100.0f, 100.0f}; 
+
+float3 light1Pos : Position 
+< 
+	string UIName = "Light 1 Position"; 
+	string Object = "PointLight"; 
+	string Space = "World"; 
+> = {100.0f, 100.0f, 100.0f}; 
+
+float4 light1Color : Diffuse <string UIName = "Light 1 Color"; string UIWidget = "Color"; > = { 1.0f, 1.0f, 1.0f, 1.0f}; 
+float4 light1Attenuation : Attenuation <string UIName = "Attenuation Settings"; > = { 1.0f, 1.0f, 1.0f, 1.0f}; 
+float light1Hotspot : HotSpot
+<
+	string UIWidget = "slider";
+	float UIMin = 0.0f;
+	float UIMax = 90.0f;
+	float UIStep = 0.01f;
+	string UIName = "Hot Spot Value";
+> = 43.0f;
+ 
+float light1Falloff : FallOff
+<
+	string UIWidget = "slider";
+	float UIMin = 0.0f;
+	float UIMax = 90.0f;
+	float UIStep = 0.01f;
+	string UIName = "Falloff Value";
+> = 45.0f;
+ 
+
+#define light1Type 1
+#define light1attenType 0
+#define light1coneType 0
+#define light1CastShadows false
+
+//---------------------------------- 
+
+float4x4 wvp : WorldViewProjection < string UIWidget = "None"; >;  
+float4x4 worldI : WorldInverse < string UIWidget = "None"; >;  
+float4x4 worldIT : WorldInverseTranspose < string UIWidget = "None"; >;  
+float4x4 viewInv : ViewInverse < string UIWidget = "None"; >;  
+float4x4 world : World < string UIWidget = "None"; >;  
+// create the light vector 
+float3 lightVec_func(float3 worldSpacePos, float3 lightVector, float3x3 objTangentXf, int lightType) 
+{ 
+	float3 lightVec = mul( objTangentXf, mul(float4((lightVector - worldSpacePos), 1.0), world ).xyz ); 
+	return lightVec; 
+} 
+
+
+
+// input from application 
+	struct a2v { 
+	float4 position		: POSITION; 
+	float4 tangent		: TANGENT; 
+	float4 binormal		: BINORMAL; 
+	float4 normal		: NORMAL; 
+
+	float2 texCoord		: TEXCOORD0; 
+	float4 vertcol		: COLOR0; 
+
+}; 
+
+// output to fragment program 
+struct v2f { 
+        float4 position    		: POSITION; 
+        float3 lightVec    		: TEXCOORD0; 
+
+	float2 texCoord			: TEXCOORD1; 
+        float4 color    		: COLOR0; 
+
+}; 
+
+//Diffuse and Specular Pass Vertex Shader
+v2f v(a2v In, uniform float3 lightPos, uniform int lightType, uniform float3 lightDir) 
+{ 
+    v2f Out = (v2f)0; 
+	float3x3 objTangentXf;								//build object to tangent space transform matrix 
+	objTangentXf[0] = In.tangent.xyz; 
+	objTangentXf[1] = In.binormal.xyz; 
+	objTangentXf[2] = In.normal.xyz; 
+	float3 worldSpacePos = mul(world, In.position).xyz;	//world space position 
+	Out.lightVec = lightVec_func(worldSpacePos, lightPos, objTangentXf, lightType); 
+	Out.position = mul(wvp, In.position);				//transform vert position to homogeneous clip space 
+
+	Out.texCoord = In.texCoord;						//pass through texture coordinates from channel 1 
+	//this code was added by the Vertex Color Node 
+	Out.color = In.vertcol; 
+
+
+	return Out; 
+} 
+
+//Diffuse and Specular Pass Pixel Shader
+float4 f(v2f In, uniform float3 lightDir, uniform float4 lightColor, uniform float4 lightAttenuation, uniform float lightHotspot, uniform float lightFalloff, uniform int lightType, uniform int lightattenType, uniform int lightconeType, uniform bool lightCastShadows, uniform int shadowPassCount) : COLOR 
+{ 
+	float3 ret = float3(0,0,0); 
+	float3 L = normalize(In.lightVec);		//creating the light vector  
+
+	float2 UVs_tex_01 = In.texCoord.xy; 
+	float2 Multiply_01 = UVs_tex_01 * Constant_multiplier_01;
+	float4 Diffusemap_01_ = tex2D(Diffusemap_01_Sampler, Multiply_01.xy);
+	float2 UVs_tex_02 = In.texCoord.xy; 
+	float2 Multiply_02 = UVs_tex_02 * Constant_multiplier_02;
+	float4 Diffusemap_02_ = tex2D(Diffusemap_02_Sampler, Multiply_02.xy);
+	float4 Vertex_Colors_RGBA = In.color; 		//bringing in the vertex color 
+	float4 BlendMask_01_ = tex2D(BlendMask_01_Sampler, In.texCoord.xy);
+	float Power = pow((Vertex_Colors_RGBA.a + (Vertex_Colors_RGBA.a * BlendMask_01_.r)),Sharpness_Exp_Value);		//x to the power of y 
+	float Constant_01 = 0.0; 
+	float Constant_02 = 1.0; 
+	float Constant_Clamp_01 = clamp(Power, Constant_01, Constant_02); 
+	float3 Diffuse_01_Lerp = lerp(Diffusemap_01_.rgb, Diffusemap_02_.rgb, Constant_Clamp_01); 
+	float3 MathLerp_51 = lerp(Diffuse_01_Lerp, (Diffuse_01_Lerp * Vertex_Colors_RGBA.rgb), Show_Vertex_RGBA); 
+	float3 input2 = MathLerp_51; 
+
+
+	float4 Normalmap_01_ = tex2D(Normalmap_01_Sampler, Multiply_01.xy);
+	Normalmap_01_.xyz = Normalmap_01_.xyz * 2 - 1;		//expand to -1 to 1 range 
+	Normalmap_01_.rgb = normalize(Normalmap_01_.rgb); 		//normalized the normal vector 
+	float4 Normalmap_02_ = tex2D(Normalmap_02_Sampler, Multiply_02.xy);
+	Normalmap_02_.xyz = Normalmap_02_.xyz * 2 - 1;		//expand to -1 to 1 range 
+	Normalmap_02_.rgb = normalize(Normalmap_02_.rgb); 		//normalized the normal vector 
+	float3 Normal_01_Lerp = lerp(Normalmap_01_.rgb, Normalmap_02_.rgb, Constant_Clamp_01); 
+	float3 input8 = Normal_01_Lerp; 
+
+	float3 N = input8;						//using the Normal socket  
+	float3 diffuseColor = input2;			//using the Diffuse Color socket  
+	float NdotL = dot(N, L);				//calculate the diffuse  
+	float diffuse = saturate(NdotL);		//clamp to zero  
+	diffuseColor *= diffuse;				//the resulting diffuse color  
+	float3 specularColor = float3(0, 0, 0);	//Specular Color socket is empty so using black
+	ret += specularColor + diffuseColor;	//add specular and diffuse color together
+	ret *= lightColor;						//multiply by the color of the light 
+	float attenuation = attenuation_func(lightattenType, lightAttenuation, In.lightVec); 					//calculate the light attenuation  
+	float coneangle = coneangle_func(lightconeType, lightHotspot, lightFalloff, In.lightVec, lightDir); 	//calculate the light's cone angle 
+	ret *= attenuation * coneangle;			//multiply by the light decay  
+	float4 done = float4(ret, 1);			//create the final ouput value 
+	return done; 
+} 
+
+technique Cryengine_3_technique
+{  
+	pass light1  
+    {		 
+		VertexProgram = compile arbvp1 v(light1Pos,  light1Type, light1Dir); 
+		DepthTestEnable = true; 
+		CullFaceEnable = true; 
+		ShadeModel = Smooth;
+		DepthMask = true; 
+		BlendEnable = false; 
+		BlendFunc = int2(SrcAlpha, One); 
+		AlphaTestEnable = false; 
+		FragmentProgram = compile arbfp1 f(-light1Dir, light1Color, light1Attenuation, light1Hotspot, light1Falloff, light1Type, light1attenType, light1coneType, light1CastShadows, 1); 
+	}  
+}    

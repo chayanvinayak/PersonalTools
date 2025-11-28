@@ -1,0 +1,37 @@
+{
+    "name": "osig.tools.layout",
+    "references": [
+        "GUID:df76266762ba85743a833ec646375a80",
+        "GUID:de8d9f6bbe7887b4badb1dc75cd1191e",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:2665a8d13d1b3f18800f46e256720795",
+        "GUID:87a5250444bc64f468c2061c404a9c17",
+        "GUID:a7f8a3dead421a94f92e35d31ced8c27",
+        "GUID:6bb7e45c5ecd08449bd3490a30a4988a"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.itk.core",
+            "expression": "19.0.0",
+            "define": "ITK_19_PRESENT"
+        },
+        {
+            "name": "com.unity.burst",
+            "expression": "0.0.0",
+            "define": "LAYOUT_BURST_PRESENT"
+        },
+        {
+            "name": "com.osig.tools.statemachine",
+            "expression": "1.0.4-preview.1",
+            "define": "STATE_MACHINE_PRESENT_WITH_VARIANT_SUPPRESSION"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,21 @@
+{
+  "name": "com.itk.foundation.tweenkit",
+  "displayName": "[ITK] Tweenkit",
+  "version": "19.0.0",
+  "unity": "2020.3",
+  "description": "Interaction Toolkit Tweenkit",
+  "author": {},
+  "keywords": [
+    "ITK",
+    "Interaction",
+    "Toolkit",
+    "Foundation",
+    "Tween",
+    "Animation"
+  ],
+  "type": "library",
+  "hideInEditor": false,
+  "dependencies": {
+    "com.itk.foundation.inspector": "19.0.0"
+  }
+}

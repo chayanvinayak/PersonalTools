@@ -1,0 +1,488 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7836755723027426901
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6914304111541477715}
+  - component: {fileID: 6282158074371591185}
+  - component: {fileID: 5705657058305833020}
+  - component: {fileID: 3664677176338986420}
+  - component: {fileID: 7391499970254389975}
+  - component: {fileID: 8363129249214171856}
+  - component: {fileID: -1959929497905935005}
+  - component: {fileID: -2848040436436227895}
+  - component: {fileID: -6404880841921644648}
+  m_Layer: 0
+  m_Name: itk_button_collider
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &6914304111541477715
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7836755723027426901}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 40, y: 40}
+  m_Pivot: {x: 0, y: 1}
+--- !u!114 &6282158074371591185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7836755723027426901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3f45382606974d50868398a63b86e31, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  LayoutComponentBase: {fileID: -6404880841921644648}
+  Element: {fileID: -2848040436436227895}
+  ElementManipulationModel: {fileID: 5705657058305833020}
+  ElementManipulationController: {fileID: 3664677176338986420}
+  WhenClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6282158074371591185}
+        m_TargetAssemblyTypeName: FigmaUnity.FigmaButton, FigmaOCUI
+        m_MethodName: TransitionToState
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: active
+          m_BoolArgument: 0
+        m_CallState: 2
+  WhenHoverEnter:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6282158074371591185}
+        m_TargetAssemblyTypeName: FigmaUnity.FigmaButton, FigmaOCUI
+        m_MethodName: TransitionToState
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: hover
+          m_BoolArgument: 0
+        m_CallState: 2
+  WhenHoverExit:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6282158074371591185}
+        m_TargetAssemblyTypeName: FigmaUnity.FigmaButton, FigmaOCUI
+        m_MethodName: TransitionToState
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: normal
+          m_BoolArgument: 0
+        m_CallState: 2
+  WhileHovering:
+    m_PersistentCalls:
+      m_Calls: []
+  WhenPressDown:
+    m_PersistentCalls:
+      m_Calls: []
+  WhenPressUp:
+    m_PersistentCalls:
+      m_Calls: []
+  WhilePressing:
+    m_PersistentCalls:
+      m_Calls: []
+  WhenCancel:
+    m_PersistentCalls:
+      m_Calls: []
+  DrawDebug: 0
+  TouchSettings: {fileID: 11400000, guid: a9845fce87b4927478cf5ebf38433274, type: 2}
+  StateMachineComp: {fileID: 7391499970254389975}
+  InteractiveGroupName: 
+  OnStateTransition: []
+  _stateRef:
+    Id: 0
+  FigmaButtonGroupComp: {fileID: 0}
+--- !u!114 &5705657058305833020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7836755723027426901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e833a098bf1a7b4e814289eeb565ac4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Element: {fileID: 0}
+  ManipulationSettings: {fileID: 11400000, guid: 4c88b57dce6d1834bb3894df5003bf28, type: 2}
+  LocalCenterOfMassFromElementSize: 1
+  localCenterOfMass: {x: 0.025, y: -0.025, z: 0}
+  ManipulationSettingsChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  IsPressedChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  Click:
+    m_PersistentCalls:
+      m_Calls: []
+  ClickCommandBinding: {fileID: 0}
+  LongPress:
+    m_PersistentCalls:
+      m_Calls: []
+  IsGrabbedChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  HasInertiaChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  Fling:
+    m_PersistentCalls:
+      m_Calls: []
+  GrabMoved:
+    m_PersistentCalls:
+      m_Calls: []
+  DebugVisualization: 0
+--- !u!114 &3664677176338986420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7836755723027426901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7274c60c62b79074185b3ef4a49cc2ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Element: {fileID: 0}
+  ManipulationModel: {fileID: 5705657058305833020}
+  ManipulationTarget: {fileID: 6914304111541477715}
+  ApplyGrabToTarget: 1
+  ApplyInertiaToTarget: 1
+  PositionFilterParameters:
+    FilterType: 0
+    SingleExponentialParameters: {fileID: 0}
+    SimpleDoubleExponentialParameters: {fileID: 0}
+    DoubleExponentialParameters: {fileID: 0}
+    OneEuroParameters: {fileID: 0}
+    OneRupeeParameters: {fileID: 0}
+  RotationFilterParameters:
+    FilterType: 0
+    SingleExponentialParameters: {fileID: 0}
+    SimpleDoubleExponentialParameters: {fileID: 0}
+    DoubleExponentialParameters: {fileID: 0}
+    OneEuroParameters: {fileID: 0}
+    OneRupeeParameters: {fileID: 0}
+  ScaleFilterParameters:
+    FilterType: 0
+    SingleExponentialParameters: {fileID: 0}
+    SimpleDoubleExponentialParameters: {fileID: 0}
+    DoubleExponentialParameters: {fileID: 0}
+    OneEuroParameters: {fileID: 0}
+    OneRupeeParameters: {fileID: 0}
+  PressFilterParameters:
+    FilterType: 0
+    SingleExponentialParameters: {fileID: 0}
+    SimpleDoubleExponentialParameters: {fileID: 0}
+    DoubleExponentialParameters: {fileID: 0}
+    OneEuroParameters: {fileID: 0}
+    OneRupeeParameters: {fileID: 0}
+  DebugVisualization: 0
+--- !u!114 &7391499970254389975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7836755723027426901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97b1a913fc67114469901d48fea022a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _machine:
+    _definition: {fileID: 11400000, guid: b5f02af0bd8944becbf9d18b26ddfb0c, type: 2}
+    _updateEveryFrame: 0
+    _events:
+      OnBeginTransitioningIn:
+        m_PersistentCalls:
+          m_Calls: []
+      OnFinishTransitioningIn:
+        m_PersistentCalls:
+          m_Calls: []
+      OnBeginTransitioningOut:
+        m_PersistentCalls:
+          m_Calls: []
+      OnFinishTransitioningOut:
+        m_PersistentCalls:
+          m_Calls: []
+    _variableBindings:
+      _dummy: 0
+    _boolBindings: []
+    _intBindings: []
+    _floatBindings: []
+    _colorBindings: []
+    _vector2Bindings: []
+    _vector3Bindings: []
+    _vector4Bindings: []
+    _quaternionBindings: []
+    _stringBindings: []
+    _materialBindings: []
+    _textureBindings: []
+    _spriteBindings: []
+  _startingState:
+    Id: 1
+--- !u!95 &8363129249214171856
+Animator:
+  serializedVersion: 4
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7836755723027426901}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 0}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorControllerStateOnDisable: 0
+--- !u!114 &-1959929497905935005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7836755723027426901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b753307cf81e1f458abf7d7ad4fb7b3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  dependHelper:
+    hasInjected: 1
+    assemblyReloading: 0
+    preInjectKeys:
+    - ClipManager
+    - ClipParent
+    preInjectValues:
+    - {fileID: 0}
+    - {fileID: 0}
+    currentKeys:
+    - ClipManager
+    - ClipParent
+    currentValues:
+    - {fileID: 0}
+    - {fileID: 0}
+  ClipManager: {fileID: 0}
+  ClipParent: {fileID: 0}
+  UnclippedLocalHitBounds:
+    m_Center: {x: 20, y: -20, z: 0}
+    m_Extent: {x: 20, y: 20, z: 0}
+  ClippedLocalHitBounds:
+    m_Center: {x: 20, y: -20, z: 0}
+    m_Extent: {x: 20, y: 20, z: 0}
+  DebugVisualization: 0
+  ClipChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  FullyClippedChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  SmartEditorClippingEnabled: 1
+  ClipToBounds: 0
+  LocalClippingBounds:
+    m_Center: {x: 20, y: -20, z: 0}
+    m_Extent: {x: 20, y: 20, z: 0}
+  ClipZ: 0
+--- !u!114 &-2848040436436227895
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7836755723027426901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5907c32a7177ff64aa3b7da25a76c783, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  InputRouter: {fileID: 0}
+  FocusManager: {fileID: 0}
+  CommandManager: {fileID: 0}
+  proximityCollider: {fileID: 0}
+  proximityHysteresisCollider: {fileID: 0}
+  hoverCollider: {fileID: 0}
+  hoverHysteresisCollider: {fileID: 0}
+  hitCollider: {fileID: 0}
+  hitHysteresisCollider: {fileID: 0}
+  CursorOrientation: 0
+  EnableTargetAssist: 0
+  TargetAssistHint: {fileID: 0}
+  ProximityEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  ProximityExit:
+    m_PersistentCalls:
+      m_Calls: []
+  HoverEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  HoverExit:
+    m_PersistentCalls:
+      m_Calls: []
+  HitEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  HitExit:
+    m_PersistentCalls:
+      m_Calls: []
+  GazeEnter:
+    m_PersistentCalls:
+      m_Calls: []
+  GazeExit:
+    m_PersistentCalls:
+      m_Calls: []
+  ManipulatorDown:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6282158074371591185}
+        m_TargetAssemblyTypeName: FigmaUnity.FigmaButton, FigmaOCUI
+        m_MethodName: TransitionToState
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: click
+          m_BoolArgument: 0
+        m_CallState: 2
+  ManipulatorMove:
+    m_PersistentCalls:
+      m_Calls: []
+  ManipulatorUp:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6282158074371591185}
+        m_TargetAssemblyTypeName: FigmaUnity.FigmaButton, FigmaOCUI
+        m_MethodName: TransitionToState
+        m_Mode: 5
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: active
+          m_BoolArgument: 0
+        m_CallState: 2
+  GotCapture:
+    m_PersistentCalls:
+      m_Calls: []
+  LostCapture:
+    m_PersistentCalls:
+      m_Calls: []
+  GotFocus:
+    m_PersistentCalls:
+      m_Calls: []
+  LostFocus:
+    m_PersistentCalls:
+      m_Calls: []
+  DebugVisualization: 0
+  ManipulatorMask: -1
+  ManipulatorsInProximity: []
+  ManipulatorsInHover: []
+  ManipulatorsInHit: []
+  ManipulatorsInGaze: []
+  HitInflation:
+    Out:
+      _rawValue: 0
+      _units: 0
+    Front:
+      _rawValue: 0.01
+      _units: 1
+    Back:
+      _rawValue: 5
+      _units: 0
+  HoverInflation:
+    Out:
+      _rawValue: 5
+      _units: 0
+    Front:
+      _rawValue: 5
+      _units: 0
+    Back:
+      _rawValue: 5
+      _units: 0
+  ProximityInflation:
+    Out:
+      _rawValue: 5
+      _units: 0
+    Front:
+      _rawValue: 5
+      _units: 0
+    Back:
+      _rawValue: 5
+      _units: 0
+  _clipModel: {fileID: 0}
+  collidersMask: 1
+--- !u!114 &-6404880841921644648
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7836755723027426901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8aa23a738a40e047b146c8acb44b8a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  X:
+    Mode: 1
+    Size:
+      _rawValue: 20000
+      _units: 0
+  Y:
+    Mode: 1
+    Size:
+      _rawValue: 20000
+      _units: 0
+  Z:
+    Mode: 0
+    Size:
+      _rawValue: 0
+      _units: 0

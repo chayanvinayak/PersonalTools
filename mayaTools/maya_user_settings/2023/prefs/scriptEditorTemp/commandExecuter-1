@@ -1,0 +1,14 @@
+import maya.cmds as cmds
+cmds.commandPort(name="localhost:7001", sourceType="mel", echoOutput=False)
+cmds.commandPort(name="localhost:7002", sourceType="python", echoOutput=False)
+
+
+cmds.ls(sl=True)
+i = 1
+for item in cmds.ls(sl=True):
+    try:
+        cmds.rename(item, "hairChain_08_jnt_" + str(i).zfill(2))
+        i += 1
+    except:
+        print(item + " could not set");
+    

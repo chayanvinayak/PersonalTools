@@ -1,0 +1,37 @@
+1. Install Python 2.6 32 bit
+
+
+2. Install py2exe into Python 2.6 32 bit version
+
+
+3. create a setup.py file and paste following 4 lines in it :
+	from distutils.core import setup
+	import py2exe
+
+	setup(console=['SCRIPTNAME.py'])
+
+4. Include following 2 lines in setup.py to include the required packages. We also need MSVCP.dll file to be included.
+
+	setup(options = {"py2exe": {"dll_excludes": ["MSVCP90.dll"]}   })
+	setup(console=[{"script":"CP_inventory.py"}],options={"py2exe":{"includes":["sip","ElementTree"]}})
+
+
+5. save it in the folder where your SCRIPTNAME.py exists.
+
+
+
+6. In your script file include ---> " import xml.etree.ElementTree "
+
+7. go to command prompt and in the command prompt go to the folder where your SCRIPTNAME.py exists.
+	* then you will see something like this : D:\ scriptFolder>
+
+8. type "python setup.py py2exe"
+
+
+______________________________________________________________________________________________
+
+
+ DO NOT USE : 
+
+1. __file__  for standalone 
+	

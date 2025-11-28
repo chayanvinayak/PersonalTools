@@ -1,0 +1,54 @@
+import runpy
+import sys, os
+sys.path.append("Z:/Art_Tools/python/Libs/2.6/PyQt64bit/Lib/site-packages")
+try:
+    from PyQt4 import QtGui, QtCore, uic
+    #from PyQt4 import QtWebKit
+    from pymel.core import *
+    import pymel.core as pm
+    import maya.cmds as cmds
+    import maya.mel as mel     
+    import subprocess
+except:
+    print("Libraries not found")
+
+ui_filename = os.path.dirname(__file__).replace("\\", "/") + "/renderTool.ui"
+form_class, base_class = uic.loadUiType(ui_filename)
+
+class RenderTool(base_class, form_class):
+    def __init__(self):
+        super(base_class, self).__init__()
+        self.setupUi(self)
+        self.setObjectName('renderTool')
+        self.setDockNestingEnabled(True)
+        self.connect_interface()
+        
+    def connect_interface(self):
+        print("Render Tool")
+        QtCore.QObject.connect(self.importImageplane_btn, QtCore.SIGNAL("clicked()"), self.ImportImagePlane)
+        #QtCore.QObject.connect(self.line_entityType,QtCore.SIGNAL('textChanged(QString)'),self.mayaSceneEntitySetter)
+        
+    def ImportImagePlane(self):
+        print("Button Pressed")
+        '''
+        cmds.select("renderCamera", r=True)
+        cmds.lookThru("renderCamera")
+        imagePlaneName = cmds.createNode(imagePlane, n="renderImagePlane")
+        cmds.setAttr(imagePlane, n="renderImagePlane")
+        cmds.connectAttr(f=True, "renderImagePlane.imageName", "renderCameraShape.imagePlane[0]")
+        
+        cmds.expression(s=True, "renderCameraShape.verticalFilmAperture = renderImagePlane.coverageY/renderImagePlane.coverageX ;", o=True, n="updateVertical_Aperture", ae=True, uc="all")
+        '''
+    
+def main():
+    global ui
+    ui = RenderTool()
+    ui.show()
+    if dockControl('ui_dock', q=1, ex=1):
+        deleteUI('ui_dock')
+    floatingLayout = paneLayout(configuration='single', width=345)
+    docControl = dockControl('ui_dock', area='right', content=floatingLayout, label='renderTool')
+    control('renderTool', e=True, p=floatingLayout)
+    
+if __name__ == "__main__":
+    main()

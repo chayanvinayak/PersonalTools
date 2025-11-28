@@ -1,0 +1,26 @@
+{
+  "name": "com.osig.tools.ui",
+  "displayName": "[UI] Protokit UI",
+  "version": "19.0.0-preview.25",
+  "unity": "2020.3",
+  "author": {
+    "name": "Gabriel Martzloff"
+  },
+  "description": "Protokit UI",
+  "dependencies": {
+    "com.osig.tools.layout": "2.0.2",
+    "com.osig.tools.units": "1.0.3",
+    "com.osig.tools.utility": "1.0.19",
+    "com.unity.textmeshpro": "3.0.6",
+    "com.thirdparty.fonts.roboto": "2.1.1",
+    "com.osig.ui.core": "19.0.0-preview.25",
+    "com.osig.tools.prefablibrary": "19.0.0-preview.25",
+    "com.osig.tools.overlayrendering": "1.0.1",
+    "com.itk.ui": "19.0.0",
+    "com.itk.core": "19.0.0",
+    "com.itk.foundation.depend": "19.0.0",
+    "com.itk.base.gesture": "19.0.0",
+    "com.itk.drivers": "19.0.0",
+    "com.itk.foundation.inspector": "19.0.0"
+  }
+}

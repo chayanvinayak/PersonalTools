@@ -1,0 +1,96 @@
+'''
+What is custom node ?
+
+
+
+
+
+
+
+
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import sys
+import maya.OpenMaya as OpenMaya
+import maya.OpenMayaMPx as OpenMayaMPx
+
+'''
+OpenMayaMPx : MPx stands for Maya Proxies. OpenMayaMPx are the API classes designed for the cases in which user designs 
+their own objects types such as commands, nodes or any other type of plugin 
+'''
+
+nodeName = "WheelNode"
+nodeId = OpenMaya.MTypeId(0x90001)
+'''
+Node Id is used to define a unique id that defines the node.
+
+MTypeId : In Maya each type of object has a unique id 
+
+eg: lights have an id.
+    Transform nodes have different id
+    Shape nodes have different id
+    
+so when we create a new node we have to define a unique id to it so that 
+Maya can maintain that internally
+
+'''
+
+class WheelNode(OpenMayaMPx.MPxNode):
+    '''
+     - For creating a command we derived our class from OpenMayaMPx.MPxCommand
+     - Here for creating custom nodes we will derive our class from OpenMayaMpx.MPxNode
+    
+        class DerivedClassName(BaseClassName):
+        <statement-1>
+        .
+        .
+        .
+        <statement-N>
+    '''
+    '''
+    Formula :
+    rotate =  translate / (2 x 3.14 x radius) x -360;
+    
+              translate
+    rotate = ----------  x (- 360)
+             ( 2 x pie x r)
+    
+    Based on the formula, there are 3 variables that we need :
+    Radius - Input
+    Translate - Input
+    Rotate - OutPut
+    
+    '''
+    
+    inRadius = OpenMaya.MObject()
+    inTranslate = OpenMaya.MObject()
+    outRotate = OpenMaya.MObject()
+    
+    
+    
+
+
+
+
+

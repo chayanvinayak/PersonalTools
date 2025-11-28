@@ -1,0 +1,22 @@
+import sys
+path = sys.path
+new_path = "C:/Program Files/Autodesk/Maya2012/Python/lib/site-packages"
+
+if not (new_path in path):
+    sys.path.append(new_path)
+try:
+    import maya.cmds as cmds
+    import maya.mel as mel
+except:
+    print("\n\nMaya Libraries not loaded\n\n") 
+
+try:
+    import pymel.core as pm 
+except:
+    print("\n\nPyMel Libraries not loaded\n\n")     
+
+sys.path.remove(new_path)
+
+
+import maya.OpenMaya as om
+import maya.OpenMayaMPx as omMPx

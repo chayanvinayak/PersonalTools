@@ -1,0 +1,38 @@
+import maya.OpenMaya as OpenMaya
+
+def nameToMObjectName(name):
+    selectionList = OpenMaya.MSelectionList()
+    try:
+        selectionList.add(name)
+        node = OpenMaya.MObject()
+        selectionList.getDependNode(0, node)
+        return node
+    except RuntimeError :
+        return None
+
+def mObjectNameToDagPath(mObjectName):
+    ''' we used terminology MObjectName for MFnDagNode '''
+    ''' MObjectName = MFnDagNode                       '''
+    dagpath = OpenMaya.MDagPath()  
+      
+    OpenMaya.MFnDagNode(mObjectName).getPath(dagpath)
+    ''' Use this class in conjunction with 
+    1. the DAG Iterator (MItDag), 
+    2. DAG Node Function Set (MFnDagNode) and 
+    3. DAG Path Array class (MDagPathArray) 
+    to query and edit the DAG.   '''
+
+    return dagpath
+
+    
+def nameToNodePlug(attrName, nodeObject):
+    depNodeFn = OpenMaya.MFnDependencyNode(nodeObject)
+    attrObject = depNodeFn.attribute(attrName)
+    plug = OpenMaya.MPlug(nodeObject, attrObject)
+    return plug   
+    
+
+   
+dagNode = nameToMObjectName("MetaplaceHeightData")
+dagPath = mObjectNameToDagPath(dagNode) 
+mFnMesh = OpenMaya.MFnMesh(dagPath)

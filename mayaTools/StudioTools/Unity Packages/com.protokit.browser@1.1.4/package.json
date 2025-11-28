@@ -1,0 +1,13 @@
+{
+  "name": "com.protokit.browser",
+  "displayName": "[Protokit] Browser",
+  "version": "1.1.4",
+  "unity": "2019.3",
+  "description": "Package for improving the browsing experience of the Protokit Package Ecosystem.",
+  "type": "tool",
+  "author": {
+    "name": "Alex Marcolina",
+    "email": "amarcolina@fb.com",
+    "url": "https://fb.workplace.com/profile.php?id=100027345590466"
+  }
+}

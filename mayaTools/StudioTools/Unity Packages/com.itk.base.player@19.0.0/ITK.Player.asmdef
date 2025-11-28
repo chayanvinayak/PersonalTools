@@ -1,0 +1,22 @@
+{
+    "name": "ITK.Player",
+    "rootNamespace": "ITK",
+    "references": [
+        "ITK.Filtering",
+        "ITK.DebugVisualizer",
+        "ITK.Recording",
+        "ITK.Util",
+        "ITK.Depend",
+        "ITK.Inspector",
+        "ITK.Gesture"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

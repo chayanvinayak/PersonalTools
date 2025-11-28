@@ -1,0 +1,19 @@
+{
+  "name": "com.itk.foundation.depend",
+  "displayName": "[ITK] Depend",
+  "version": "19.0.0",
+  "unity": "2020.3",
+  "description": "Interaction Toolkit Depend",
+  "author": {},
+  "keywords": [
+    "ITK",
+    "Interaction",
+    "Toolkit",
+    "Foundation",
+    "Depend",
+    "Dependency",
+    "Injection"
+  ],
+  "type": "library",
+  "hideInEditor": false
+}

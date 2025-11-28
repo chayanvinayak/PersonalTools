@@ -1,0 +1,139 @@
+import maya.OpenMaya as OpenMaya
+import sys
+
+
+def nameToMObjectName(name):
+    selectionList = OpenMaya.MSelectionList()
+    try:
+        selectionList.add(name)
+        node = OpenMaya.MObject()
+        selectionList.getDependNode(0, node)
+        return node
+    except RuntimeError :
+        return None
+
+def mObjectNameToDagPath(mObjectName):
+    ''' we used terminology MObjectName for MFnDagNode '''
+    ''' MObjectName = MFnDagNode                       '''
+    dagpath = OpenMaya.MDagPath()  
+      
+    OpenMaya.MFnDagNode(mObjectName).getPath(dagpath)
+    ''' Use this class in conjunction with 
+    1. the DAG Iterator (MItDag), 
+    2. DAG Node Function Set (MFnDagNode) and 
+    3. DAG Path Array class (MDagPathArray) 
+    to query and edit the DAG.   '''
+
+    return dagpath
+
+    
+def nameToNodePlug(attrName, nodeObject):
+    depNodeFn = OpenMaya.MFnDependencyNode(nodeObject)
+    attrObject = depNodeFn.attribute(attrName)
+    plug = OpenMaya.MPlug(nodeObject, attrObject)
+    return plug   
+
+def rayIntersect(raySource, intersectingMesh, direction=(0.0, 1.0, 0.0)):
+    #OM.MGlobal.selectByName(intersectingMesh)
+    sList = OpenMaya.MSelectionList()
+    sList.add(intersectingMesh)
+    
+    #Assign current selection to the selection list object
+    #OM.MGlobal.getActiveSelectionList(sList)
+    
+    item = OpenMaya.MDagPath()
+    sList.getDagPath(0, item)
+    item.extendToShape()
+    
+    fnMesh = OpenMaya.MFnMesh(item)
+
+    raySource = OpenMaya.MFloatPoint(raySource[0], raySource[1], raySource[2], 1.0)
+    rayDir = OpenMaya.MFloatVector(direction[0], direction[1], direction[2])
+    faceIds = None
+    triIds = None
+    idsSorted = False
+    testBothDirections = False
+    worldSpace = OpenMaya.MSpace.kWorld
+    maxParam = 999999
+    accelParams = None
+    sortHits = True
+    hitPoints = OpenMaya.MFloatPointArray()
+    #hitRayParams = OM.MScriptUtil().asFloatPtr()
+    hitRayParams = OpenMaya.MFloatArray()
+    hitFaces = OpenMaya.MIntArray()
+    hitTris = None
+    hitBarys1 = None
+    hitBarys2 = None
+    tolerance = 0.0001
+
+
+    #call the function with the parameters detailed above
+    hit = fnMesh.allIntersections(raySource, rayDir, faceIds, triIds, idsSorted, worldSpace, maxParam, testBothDirections, accelParams, sortHits, hitPoints, hitRayParams, hitFaces, hitTris, hitBarys1, hitBarys2, tolerance)
+    '''
+    print "Hit :" + str(hit)
+    print "HitPoints :"
+    for i in range(0,hitPoints.length()):
+        print str(hitPoints[i][0]) + "," + str(hitPoints[i][1]) + "," + str(hitPoints[i][1])
+    '''
+    #sys.stdout.write( "Hit Faces :" + str(hitFaces))
+    return hitFaces
+
+
+
+ 
+# sourceMesh
+   
+source_dagNode = nameToMObjectName("sourceMesh")
+source_dagPath = mObjectNameToDagPath(source_dagNode) 
+source_mFnMesh = OpenMaya.MFnMesh(source_dagPath)
+
+source_MPointArray = OpenMaya.MPointArray()
+source_MColorArray = OpenMaya.MColorArray()
+
+source_MFnMesh = OpenMaya.MFnMesh(source_dagPath)
+source_MFnMesh.getPoints(source_MPointArray, OpenMaya.MSpace.kWorld)
+source_MFnMesh.getVertexColors(source_MColorArray)
+
+
+# destinationMesh 
+
+dest_dagNode = nameToMObjectName("destinationMesh")
+dest_dagPath = mObjectNameToDagPath(dest_dagNode) 
+dest_mFnMesh = OpenMaya.MFnMesh(dest_dagPath)
+
+dest_MPointArray = OpenMaya.MPointArray()
+dest_MColorArray = OpenMaya.MColorArray()
+
+dest_MFnMesh = OpenMaya.MFnMesh(dest_dagPath)
+dest_MFnMesh.getPoints(dest_MPointArray, OpenMaya.MSpace.kWorld)
+dest_MFnMesh.getVertexColors(dest_MColorArray)
+
+
+
+for i in range(0, dest_MPointArray.length()):
+    hitFaces = rayIntersect(raySource=dest_MPointArray[i], intersectingMesh="sourceMesh")
+    if hitFaces:
+        sys.stdout.write(i)
+        sys.stdout.write(" : HitFaces : " + str(hitFaces))
+        print "\n"                
+        r = dest_MColorArray[i].r
+        g = dest_MColorArray[i].g
+        b = dest_MColorArray[i].b
+        a = dest_MColorArray[i].a        
+
+
+
+sys.stdout.write("installing xxx")
+
+# 1. Read Color of the Source Mesh Vertex.
+for i in range(0, dest_MColorArray.length()):
+    r = dest_MColorArray[i].r
+    g = dest_MColorArray[i].g
+    b = dest_MColorArray[i].b
+    a = dest_MColorArray[i].a
+
+
+
+
+
+

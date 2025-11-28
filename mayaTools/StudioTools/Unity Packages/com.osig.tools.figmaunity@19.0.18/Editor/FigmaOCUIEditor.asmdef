@@ -1,0 +1,23 @@
+{
+    "name": "FigmaOCUIEditor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:e510b73af8d9941529e018011d43b39a",
+        "GUID:921f6a119bc324303ae24c2979174be7",
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:18a8c466f7c912740b3dc4f70e6c2c18",
+        "GUID:02df1a63d59e2ec41b7f3be7d700c8ff",
+        "GUID:cc8b241b62a6c8c4285f75d0bacfd62a"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

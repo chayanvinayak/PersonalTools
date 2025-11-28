@@ -1,0 +1,8 @@
+// Create a variable to store the layer name
+[VarDef, selectedLayerName, ""]
+
+// Get the name of the selected layer and store it in the variable
+[VarSet, selectedLayerName, [IGetTitle, Tool:Layers:LayerList, 1]]
+
+// Display the name of the selected layer
+[Note, "Hello, this is a message!"]

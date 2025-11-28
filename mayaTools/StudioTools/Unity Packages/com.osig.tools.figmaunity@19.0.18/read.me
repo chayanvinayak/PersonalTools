@@ -1,0 +1,329 @@
+19.0.18:
+  Bug Fix:
+    - "EditorBase" not found
+  Dependency Update:
+    - StateMachine
+    - Layout
+
+19.0.17:
+  Bug Fix:
+    - AutoLayout is set to "BottomIn" instead of "TopIn"
+
+19.0.16:
+  Feature:
+    - ScrollView is now compatible with Protokit UI/Direct touch
+  Dependency Update:
+    - OCUI Components
+19.0.15:
+  Dependency Update:
+    - StateMachine
+19.0.14:
+  Features:
+    - Logout button to remove stored FigmaToken
+    - No need of FigmaUnity Project Settings.
+  Bug Fix:
+    - Compilation Error while exporting a build
+    - FigmaIndex Interface does not show "Additional Settings"
+
+19.0.13:
+  Bug Fix:
+    - Change Box Element collider Inflation
+
+19.0.12:
+  Features:
+    - Add global texture scale for high resolution sync-ing
+    - Generated screen now come in front of the center camera
+      of Camera Rig.
+
+19.0.11:
+  Features:
+    - Support for Toggle groups
+    - Support for Buttons that do not have active state
+
+19.0.10:
+  Features:
+    - Support for Active state
+    - Support for importing additional Button states
+    - Support for Button groups 
+      (Groups can be set using DesignSuite plugin)
+    - Refresh button for FigmaLayout node is 
+      placed on left side for better accessibility
+
+19.0.9:
+  Features:
+    - Support for toggle and checkbox
+    - Direct touch buttons (using ProtokitUI)
+  Dependency Update:
+    - ProtokitUI
+    
+19.0.8:
+  Dependency Update:
+    - OCUI Components 19.0.0-preview19
+    - ProtokitUI 19.0.0-preview19
+  Bug Fix:
+    - Hover state not working for a button
+    
+19.0.7:
+  Bug Fix: 
+    - Node list doesn't open in Unity 2021
+
+19.0.6:
+  Maintenance:
+    - Update OCUI dependency (to 19.0.0-preview 4)
+    - Disable traversal of prototyping section of Figma
+      (as it is not being currently used)
+
+19.0.5:
+  Features:
+    - Support for toggle & check-box
+
+19.0.4:
+  Features:
+    - Compatible with Unity 2021.3
+    
+19.0.3:
+  Bug Fix:
+    - Null reference while creating a scrollview.
+    
+19.0.2:
+  Features:
+    - Status update for each step of sync-ing.
+
+19.0.1:
+  Features:
+     - New log information when a panel is flattened
+  Bug Fix:
+     - Unity freezes when new Figma URL is entered
+     - Forced flat panel not sizing correctly when auto-layout comp is attached to it
+     - SetSizeAndPosition() null reference
+     - TraverseStateNodes() null reference
+
+
+19.0.0:
+  Features: 
+    - Auto-scroll view
+    - New DesignSuite plugin
+  Dependency Update:
+    - ITK 19
+    - OCUI 19
+    
+18.0.17:
+  Bus Fix:
+    -  FigmaButton colliders are created half the size of the button.
+
+18.0.16:
+  Features:
+    - Removed pre-existing collider from the FigmaUnity buttons (they are  causing confusion in the workflow).
+  Bus Fix:
+    -  When FigmaUnity button is clicked and hover exit without releasing mouse click, button stays in "Clicked" state.
+
+18.0.15:
+  Features: 
+    - Multiple textue scaling: User can select multiple image gameobject and update scale.
+    - Masking is added when "clipsContent" is enabled on Figma layer.
+
+18.0.14:
+  Bug Fix:
+    - "Force Flatten" feature flattens immediate children not the layer itself.
+
+18.0.13:
+  Features: 
+    - UI is updated to prevent incorect/accidental operations.
+  Bug Fix:
+    - Unity freezes when Figma URL is updated/changed to an invalid URL.
+
+18.0.12
+  Features:
+    - Figma shapes (circle, star, line etc) are now imported as Images.
+  Bug Fix:
+    - Masked group with 2 layers is not importing correctly.
+
+18.0.11
+  Features:
+    - Auto turn off the use of OCLayoutStack comp when "AutoLayout" is set to Fixed width or height in Figma
+    - By default "Turn On Layout Comp" is ON.
+
+18.0.10
+  Features:
+    - Force Flat option to flatten the hierarchy
+    - Root gameobject of synced hierarchy comes at the center.
+    
+18.0.9
+  Bug Fix:
+    - ITKCommonSetup rig in Resources folder is corrupted.
+    - Rounded Corner value is not applied on layers which have color and image fills.
+    
+18.0.8
+  Features:
+    - Option to turn off Autolayout/OClayoutStack component
+
+18.0.7
+  Features:
+    - New Unity editor option to convert selected gameobject to ITK button
+    - Simplified FigmaButton editor interface
+
+18.0.6
+  Bug Fixes: 
+    - Tools errors out when a layer has autolayout and no children
+    - Rounded corners are not assigned correctly when JSON contains 
+      information for separate rounded corners as 0,0,0,0 and other
+      property denoting a number for all corners.
+    - UI errors in Unity.
+
+
+18.0.5
+  Bug Fixes: 
+    - Property is serialzed multiple times
+  Code Fixes:
+    - Accidental code error is identifying Gradient in the layer
+
+18.0.4
+  Bug Fixes: 
+    - Box colliders of ITK buttons do not update size based on sizes provided in BoxElement.
+
+18.0.3
+  Bug Fixes: 
+    - A layer at the root of the page in Figma with no children comes as incorrect size.
+
+18.0.2
+  Features:
+    - Supports all four rounded corner seperately
+  Bug Fixes: 
+    - Gradient colors come as blank
+    - Layer with AutoLayout component and only one child comes at incorrect position
+    - In some cases layers are not getting correct top and left padding in Layoutsize component
+
+18.0.1
+  Features:
+    - Refresh button for updating Figma file hierarchy in Tree view
+  Bug Fixes: 
+    - FigmaUnity node freezes when selected in Unity editor
+    - Tree View is not scrollable or expandable
+
+18.0.0
+  Features:
+    - OCText integration
+    - Canvas not scaled anymore
+
+  Bug Fixes:
+    - Collider not matching the size of the button states.
+    - Auto layout component does not get correct offset values when its parent also has auto-layout node
+
+0.0.39
+  Feature:
+    - Auto Sync image [Experimental]
+    - New UI - one place to authenticate and sync figma files
+    - URL Sync - sync using URL, no need to add or remove files any more)
+
+0.0.38
+  Feature:
+    - FigmaIndex - sync/update node without destroying 
+    - Experimental auto-sync 
+  Bug:
+  	- where new Canvas node is not scaled correctly.
+  	
+0.0.37
+  Feature: 
+   - OCLayoutSize integration
+   - Hover and Click states can be of different sizes and positions.
+    
+  Bug Fix:
+   - Some of the users were not able to open Authentication page.
+   - Where user can not remove a Figma file if a new file is not added recently.
+   - When pages is switched, layers of previous selected page are still visible in the layer/node list.
+   - Masked images not coming in correctly in the UI.
+   - Image src field of FigmaIndex script does not get filled for all image nodes. 
+
+
+0.0.36
+  Bug Fix:
+   - Where SettingsProvider's scriptable object can not be created if "Editor" directory does not exist.
+
+0.0.35
+  Bug Fix:
+   - Add SimpleJSON as dependency
+
+0.0.34
+  Feature:
+   - Authenticate button appears when user is not authenticated.
+
+0.0.33
+  Features:
+   - Supports Fonts loading from "Resource" folder.
+   - Faster Figma file sync-ing.
+   - Figma Token gets saved in Unity Editor Prefs which is sharable between the projects.
+   - User authentication token (instead of app token).
+   - Reactive Settings panel (less button clicks to setup FigmaUnity)
+   Bug Fix:
+   - Figma file list saved in project settings gets wiped when Unity is restarted.
+
+   Removed dependency from [Spark] Figma
+
+0.0.32
+  Features:
+	- Support On/Off action in AnimationExtension
+
+0.0.31
+  Features:
+	- Supported with OCUI-components 1.1.0
+	- Auto enable TexCoord2 and TexCoord3 channels for Canvas (which is utilized by shader in OCUI-components 1.1.0)
+
+0.0.30
+  Bug Fix:
+	- Fix "Failed to ad separator" on windows
+
+0.0.29
+  Features:
+    - Mask component is added when node has "Clip content" option turned on.
+    - Vector layers are converted into images
+  Bug Fix:
+    - FigmaUnity code prevents build export
+
+
+
+0.0.28
+   Features:
+  	- Variant button support
+
+  Bug Fix:
+  	- Some image nodes are identified as color-nodes
+  	- If hove state and pressed state are not visible in Figma, button in Unity is not created correctly.
+  	- When page is selected, an incorrect node is automatically selected which generated unnecessary gameObj.
+
+0.0.27
+
+  Features:
+  	- Flatten hierarchy that has strokes/outline
+
+  Bug Fix:
+  	- When a node has image and color value, image gets ignored.
+
+
+0.0.26
+
+Bug Fix:
+	- Canvas resets to 1 when a new FigmLayout node is added inside it.
+
+
+0.0.25
+
+ Features:
+ 	- Add pop up to select "Page"
+ 	- Add "Use Downloaded Textures" option to use existing textures
+ 	- Add animation extention script for changing transforms upon button actions
+
+ Bug Fix:
+ 	- Newly created panel become tiny when another "FigmaLayout" component already exists inside a Canvas node
+
+
+0.0.24
+
+- Removing Layout component for the ease of moving object around and re-setting hierarchy
+
+Bug Fix: 
+  - Image not getting correct opacity
+  - Some of the TextMeshPro does not appear due to extra padding needed
+  - 004AB8 color becomes FF4AB8 color in Unity
+
+
+

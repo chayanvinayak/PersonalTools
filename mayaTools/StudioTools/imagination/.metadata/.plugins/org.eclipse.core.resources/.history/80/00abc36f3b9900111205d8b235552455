@@ -1,0 +1,111 @@
+import sys
+path = sys.path
+new_path = "C:/Program Files/Autodesk/Maya2012/Python/lib/site-packages"
+if not (new_path in path):
+    sys.path.append(new_path)
+try:
+    import maya.OpenMaya as OpenMaya
+    import maya.OpenMayaMPx as OpenMayaMPx
+except:
+    print("\n\nOpen Maya Libraries not loaded\n\n") 
+sys.path.remove(new_path)
+import maya.standalone
+maya.standalone.initialize()
+
+def listMesh(m_objName):
+
+    m_selectionList = OpenMaya.MSelectionList()     # create selectionList
+    m_objPath = OpenMaya.MDagPath()                 # define MDagPath
+    try:
+        m_selectionList.add(m_objName)              # add object to selectionList
+    except(RuntimeError):
+        return("Not Found"), None
+        
+    # get first element in the selection list and connect with MDagPath
+    m_selectionList.getDagPath(0, m_objPath)
+    # create NULL dagIterator
+    m_dagIterator = OpenMaya.MItDag(OpenMaya.MItDag.kDepthFirst, OpenMaya.MFn.kInvalid)
+    # connect dagIterator with MDagPath
+    m_dagIterator.reset(m_objPath.node(), OpenMaya.MItDag.kDepthFirst, OpenMaya.MFn.kInvalid)
+
+    while not m_dagIterator.isDone(): # iterate
+        try:
+            m_objCurr = m_dagIterator.currentItem()    # current item
+        except runtimeError:
+            print "Not found"
+            break
+        
+        if (m_objCurr.hasFn(OpenMaya.MFn.kMesh)):  # if current == kMesh
+            # create MObject and connect with current item
+            m_objNameMObj = OpenMaya.MObject(m_objCurr)
+            return m_dagIterator.fullPathName(), m_objCurr # Debug info
+            m_dagIterator.next() # next item
+            
+            
+
+
+
+
+
+
+def generateCode(fileName, division):
+    if fileName == "":
+         OpenMaya.MGlobal.displayError("No filename provider")
+    if (division < 1) or (division > 64):
+        OpenMaya.MGlobal.displayError("Divisions out of bound - must be between 1 and 64")
+        
+    ''' find MetaplaceMesh 
+    cmds.ls("MetaplaceMesh) -------------------'''
+    """
+    INPUT:  m_objName = '|group2|skinnedMesh'
+            full path to kTransform object stored in scene
+    RETURN: True - if m_objName has any skinCluster, False - otherwise
+    """
+    print listMesh("MetaplaceHeightDataShape")
+    
+    meshFullPath, meshDagPath = listMesh("MetaplaceHeightDataShape")
+    print meshPath
+    print meshDagPath
+
+    mesh = maya.OpenMaya.MFnMesh(meshDagPath)
+    numOfVertices = mesh.numVertices()
+
+
+    ''' Copying vertex list for this mesh into the given point array. '''
+    mPointArray = OpenMaya.MPointArray()
+    mesh.getPoints(mPointArray)
+    print numOfVertices
+    
+    ''' Copying color array for this mesh into the given color array. '''
+    mColorArray = OpenMaya.MColorArray()
+    hasColor = 1
+    
+    try:
+        mesh.getColor(mColorArray)
+    except:
+        hasColor = 0
+    
+    ''' Get Bounding Box of mesh '''
+        
+    mixx = maxx = mPointArray[0].x;
+    mixy = maxy = mPointArray[0].y;
+    mixz = maxz = mPointArray[0].z;
+      
+    for i in mPointArray:
+        if mPointArray[i].x < minx:
+            minx = mPointArray[i].x
+        if mPointArray[i].x > maxx:
+            maxx = mPointArray[i].x
+        if mPointArray[i].y < miny:
+            miny = mPointArray[i].y
+        if mPointArray[i].y > maxy:
+            maxy = mPointArray[i].y
+        if mPointArray[i].z < minz:
+            minz = mPointArray[i].z
+        if mPointArray[i].z > maxz:
+            maxz = mPointArray[i].z
+
+        
+        
+
+generateCode("xml", 1)

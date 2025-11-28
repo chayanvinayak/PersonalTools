@@ -1,0 +1,21 @@
+{
+  "name": "com.osig.tools.statemachine",
+  "displayName": "[Tool] State Machine",
+  "version": "1.0.9-preview.3",
+  "unity": "2019.3",
+  "description": "The State Machine package is a workflow-enhancing tool that provides a suite of features that revolve around state machines. This includes:\n * Authoring state machines without writing code\n * Triggering and reacting to state changes\n * Tying arbitary data like colors to states\n * Automatically handling transition animations\n\nState Machine is particularly useful when authoring interfaces that have multiple distinct states, as it allows you to easily switch between the states and react accordingly to the transitions.",
+  "dependencies": {
+    "com.osig.tools.utility": "1.0.19"
+  },
+  "samples": [
+    {
+      "displayName": "State Machine Example Scenes",
+      "path": "Examples~"
+    }
+  ],
+  "author": {
+    "name": "Alex Marcolina",
+    "email": "amarcolina@fb.com",
+    "url": "https://fb.workplace.com/profile.php?id=100027345590466"
+  }
+}

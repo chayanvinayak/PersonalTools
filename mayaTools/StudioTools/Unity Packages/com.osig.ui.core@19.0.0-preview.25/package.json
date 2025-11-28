@@ -1,0 +1,16 @@
+{
+  "name": "com.osig.ui.core",
+  "displayName": "[UI] Graphic Base",
+  "version": "19.0.0-preview.25",
+  "unity": "2020.3",
+  "author": {
+    "name": "Alex Marcolina"
+  },
+  "description": "OSIG UI Core contains common UI base.",
+  "dependencies": {
+    "com.osig.tools.layout": "2.0.2",
+    "com.osig.tools.units": "1.0.3",
+    "com.osig.tools.utility": "1.0.19",
+    "com.unity.textmeshpro": "3.0.6"
+  }
+}

@@ -1,0 +1,367 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+	<title>Collision Deformer</title>
+	<link rel="STYLESHEET" type="text/css" href="Collision%20Deformer_files/master.css">
+</head>
+
+<body>
+<div id="main">
+<div id="header"><div class="inner"></div></div>
+<h1>Collision Deformer</h1>
+
+<p style="text-align: justify"><img src="Collision%20Deformer_files/collisiondeformericon.png" alt="Collision deformer icon" height="23" width="31">
+ The new Collision deformer is one seriously cool deformer. What's even 
+better is it comes in all Release 13 editions. It allows you to deform 
+objects with other objects. It's sort of similar to soft body dynamics 
+but the collision and deforming is calculated much quicker. MAXON's <a href="http://www.cineversity.com/tutorials/lesson.asp?tid=1991">Cineversity site</a>
+ has an excellent free video showing what it's capable of doing. The 
+deformer has lots of tabs and settings and looks a lot harder to use 
+than what it really is. Let's have a look at some of the settings and 
+demonstrate a few examples. I'm going to go through some of the tabs out
+ of sequence as to get up and running with a simple example you only 
+need to add a collider object into the objects field on the Colliders 
+tab. So I'll start with the basic settings and move on to the more 
+advanced settings.</p>
+
+<h2>Colliders Tab</h2>
+
+<p style="text-align: justify">After applying the deformer as a child 
+object of the object you want deformer or by placing it in the same 
+hierarchy level you'll want to set up one or more object for it to 
+collided with. The various collision types are defined here. All the 
+objects that you want to interact with are added to the Object Field 
+Instead of colliding with entire objects you can also use polygon 
+selections by adding the selection tag to the Object field. Hierarchies 
+of objects can be added and there is a hierarchy toggle icon to disable 
+child objects being used in the collision calculations.</p>
+
+<center><img src="Collision%20Deformer_files/colliderstab.png" alt="Colliders tab" height="210" width="565"></center>
+
+<p align="center">Collision deformer - Colliders tab.</p>
+
+<p style="text-align: justify">There are 5 different "Solver" modes. They are:</p>
+
+<p style="text-align: justify">"Intersect" - This is the default mode 
+and the solver will do it's best to decide what mode to use. You have to
+ be careful using this mode as you can get popping of the mesh. The fun 
+animation below uses the default Intersect mode and shows what happens 
+when you have rubber drain pipes and try to flush something a bit too 
+big down the drain!!. A larger hidden sphere is the Collider object. The
+ red sphere is smaller and a child object of the hidden collider sphere.
+ The reason for using a smaller sphere is the larger sphere pokes out in
+ some places. In the Collision deformer settings I disabled the 
+Hierarchy option so that child objects weren't calculated. It doesn't 
+make any difference in this particular case apart from slightly faster 
+viewport playback speed.</p>
+
+<table align="center" cellspacing="0">
+  <tbody><tr>
+    <td><img src="Collision%20Deformer_files/collision_intersect.gif" alt="Collision intersect" height="240" width="320"></td>
+    <td><img src="Collision%20Deformer_files/intersect_settings.png" alt="Scene construction" height="257" width="466"></td>
+  </tr>
+  <tr>
+    <td align="center"><p>Solver: Intersect</p></td>
+    <td align="center"><p>Scene construction</p></td>
+  </tr>
+</tbody></table>
+
+<p style="text-align: justify">"Inside" - This mode assumes the collider
+ object is inside the object to be deformed. Once the object inside 
+moves past a certain tolerance no collision takes place. In the example 
+below an animated and hidden cube is moving around. Once it gets too far
+ away from the sphere the collision detection stops. I've made it so 
+that the cube moves a bit too far away at times.</p>
+
+<p style="text-align: justify">"Inside Stretch" - Same as Inside except 
+the object being deformer will stretch beyond the tolerance level. This 
+is the animation as above except the mode is set to Inside Stretch. No 
+matter how far away I animate the hidden cube the sphere will stretch to
+ keep it inside. Compare the same animation with different solver modes.</p>
+
+<table align="center" cellspacing="0">
+  <tbody><tr>
+    <td><img src="Collision%20Deformer_files/collision_inside.gif" alt="Collision inside" height="240" width="320"></td>
+    <td><img src="Collision%20Deformer_files/collision_insidestretch.gif" alt="Collision inside stretch" height="240" width="320"></td>
+  </tr>
+  <tr>
+    <td align="center"><p>Solver: Inside</p></td>
+    <td align="center"><p>Solver: Inside Stretch</p></td>
+  </tr>
+</tbody></table>
+
+<p style="text-align: justify">"Outside" - The Collision Deformer will 
+assume the Collider object is outside the geometry to be deformed and 
+will push the geometry accordingly. In the example below I made the 
+animated sphere go a bit too far so that it ended up inside the cube. 
+With less movement the sphere does not penetrate the cube.</p>
+
+<p style="text-align: justify">"Outside Volume" - Similar to the Outside
+ mode, except the geometry of the deformed object will be stretched to 
+always collide with its collider. Since it's based on volume, the 
+deformed object needs to have a volume. I found with this mode that I 
+got better results by tweaking some of the settings on the Advanced tab.
+ Again, same animation but different solver modes.</p>
+
+<table align="center" cellspacing="0">
+  <tbody><tr>
+    <td><img src="Collision%20Deformer_files/collision_outside.gif" alt="Collision outside" height="240" width="320"></td>
+    <td><img src="Collision%20Deformer_files/collision_outsidevolume.gif" alt="Collision outside volume" height="240" width="320"></td>
+  </tr>
+  <tr>
+    <td align="center"><p>Solver: Outside</p></td>
+    <td align="center"><p>Solver: Outside volume</p></td>
+  </tr>
+</tbody></table>
+
+<h2>Include Tab</h2>
+
+<p style="text-align: justify">Next up is the Include Tab. This tab has 
+an objects field where you can add objects that you want deformed but 
+exclude others. Take a look at the image below. As normal, to apply a 
+deformer to multiple objects you have the deformer at the same level in 
+the hierarchy (or make it a child object of the object that you want to 
+deform). When you do that all objects at the same level will deformed. 
+What the object field allows you do is to exclude objects not added to 
+the Include list but are at the same level in hierarchy. Got that? The 
+effect in the example is only 4 spheres are being deformed. This makes 
+working with complex scene easier as you don't need to rearrange the 
+hierarchy. A lot of the time you won't need to add objects at all as 
+you'll more often than not want to deform all objects at the same level 
+in the hierarchy. Note how Metaball like things can be using the Inside 
+solver mode. The advantage over using Metaballs is things are much 
+faster.</p>
+
+<table align="center" cellspacing="0">
+  <tbody><tr>
+    <td><img src="Collision%20Deformer_files/includetab.jpg" alt="Include tab" height="320" width="464"></td>
+    <td><img src="Collision%20Deformer_files/collision_include.gif" alt="Collision include tab" height="240" width="320"></td>
+  </tr>
+  <tr>
+    <td align="center"><p>Include Tab</p></td>
+    <td align="center"><p>Collision Include tab allows objects to be excluded.</p></td>
+  </tr>
+</tbody></table>
+
+<h2>Object Tab</h2>
+
+<p style="text-align: justify">The Object tab is to essentially define 
+what happens when collision occurs. First up is Falloff mode with a 
+range of options, the default being none. When you select one of the 
+other types, areas beyond the immediate collision area can be made to 
+deform. I found that most of the time that I noticed little difference 
+between the various falloff type except with None there is no additional
+ deformation. So once you've selected one of these other falloff types 
+you can then play around with the distance, strength, restore shape and 
+curve settings. Distance and strength are straight forward as these are 
+the distance from collision and the strength to be applied. Restore 
+Shape is one you'll want to play with a lot as you can make the object 
+being deformed return to its default shape (that's the default 
+behaviour) or often much more fun, stay deformed and any state in 
+between. The settings and animation below show where I created a ripple 
+type effect and the plane object slowly returns to its default shape. 
+Cool eh!!</p>
+
+<table align="center" cellspacing="0">
+  <tbody><tr>
+    <td><img src="Collision%20Deformer_files/objecttab.png" alt="Object tab" height="377" width="592"></td>
+    <td><img src="Collision%20Deformer_files/collision_objecttab.gif" alt="Collision object tab" height="240" width="320"></td>
+  </tr>
+  <tr>
+    <td align="center"><p>Object Tab</p></td>
+    <td align="center"><p>Animation with Falloff and limited return to original shape</p></td>
+  </tr>
+</tbody></table>
+
+<p style="text-align: justify">Here's something a bit more elaborate. 
+This time I'm crushing a beer can. Restore shape is off and I've played 
+around with some of the advanced settings. One thing to be careful of 
+and the documentation mentions this in relationship to using with 
+Characters is the deformer needs to be below the skin deformer as the 
+collision deformer calculations need to be calculated after the 
+character has moved. Something similar applies when using a HyperNURBS 
+object. Best results are to be had when the deformer is below the 
+HyperNURBS object. You'll likely also run into rendering problems as 
+well as the render subdivisions level is usually higher than viewport 
+subdivision level. I found that when I had the deformer applied to the 
+HyperNURBS object that it played ok in the viewport and even with 
+caching when rendered because I was using higher subdivision the effect 
+of the deformer wasn't being applied.</p>
+
+<center><a href="http://www.cafedownloads.com/reviews/r13/images/Beercan.mov"><img src="Collision%20Deformer_files/crushedcan.png" alt="Clicking on the image to play the animation" height="240" width="320"></a></center>
+<p align="center"><a href="http://www.cafedownloads.com/reviews/r13/images/Beercan.mov">Click here or on the image above to play the animation</a> (QT 9.2mb)</p>
+
+<h2>Maps Tab</h2>
+
+<p style="text-align: justify">The Maps tab has 3 fields where you can 
+add vertex maps. These fields and what they do are described below. Note
+ that in the first 2 examples I used Weights of 100% and 0% to better 
+illustrate the difference. You can of course have weights anywhere in 
+between so that smooth transitions can occur. In the Restore shape 
+example I used a Weight of 20% on one side and 0% on the other. This 
+gave a much more pleasing effect.</p>
+
+<p style="text-align: justify"><b>Stretch / Relax</b> - Defines how 
+smooth the transition between colliding points and unaffected points 
+should be. 100% weight will make the transition smoother.</p>
+
+<center><img src="Collision%20Deformer_files/collision_mapsrelax.png" alt="Vertex map to control stretch &amp; relax" height="422" width="882"></center>
+
+<p align="center">Vertex map to control stretch &amp; relax</p>
+
+<p style="text-align: justify"><b>Falloff</b> - Defines which area of 
+the deformed object will be affected by the falloff. Note that you'll 
+only see a difference when you have set up a falloff on the Objects tab 
+as shown in the image.</p>
+
+<center><img src="Collision%20Deformer_files/collision_mapsfalloff.png" alt="Vertex map used to control where Falloff occurs" height="545" width="889"></center>
+
+<p align="center">Vertex map used to control where Falloff occurs</p>
+
+<p style="text-align: justify"><b>Restore</b> - Defines the influence of
+ the parameter "Restore Shape" on the Object tab. If your Restore Shape 
+option is set at 0%, the vertex map will have no impact (since the shape
+ will not be restored on the object as a whole).</p>
+
+<center><img src="Collision%20Deformer_files/collision_mapsrestore.gif" alt="Vertex maps controls Restore Shape" height="360" width="480"></center>
+
+<p align="center">Vertex map used to control Restore shape option</p>
+
+<p style="text-align: justify">Also on the Maps tab are 2 "Output" 
+fields where Vertex maps can be generated dynamically as the animation 
+plays. You then load these Vertex maps into other things like shaders 
+where Vertex maps can be used e.g. Hair shader to control hair length.</p>
+
+<h2>Cache Tab</h2>
+
+<p style="text-align: justify">The Cache tab allows the deformation to 
+be cached. Viewport performance is excellent with simple scenes but once
+ you start working with more complex scenes, things start slowing down. 
+Like caching for Dynamics, once the Collision deformer calculations have
+ been cached the viewport performance is much quicker since the 
+calculations are worked out and saved to disc. Here's a fun animation 
+using 8 sphere's deforming a plane object at the same time. Viewport 
+playback speed was very slow because I used a highly subdivided mesh. 
+Caching the deformer which added 118mb to the scene file allowed me to 
+have virtually real time playback in the viewport. I've used the new 
+Terrain Mask shader to try an simulate toothpaste being squirted out. 
+Restore Shape on the Collision deformer is set to 0% so the mesh remains
+ deformed.</p>
+
+<center>
+<object classid="clsid:02BF25D5-8C17-4B23-BC80-D3488ABDDC6B" codebase="http://www.apple.com/qtactivex/qtplugin.cab" height="216" width="450">
+    <param name="src" value="images/collision_cacheterrainmask.mov">
+    <param name="controller" value="true">
+    <param name="autoplay" value="false">
+
+<object type="video/quicktime" data="Collision%20Deformer_files/collision_cacheterrainmask.mov" height="216" width="450">
+        <param name="autoplay" value="false">
+        <param name="controller" value="true">
+        </object>
+
+    </object>
+</center>
+
+<p align="center">Press the play button to play the animation (QT 1.2mb)</p>
+
+<h2>Falloff Tab</h2>
+
+<p style="text-align: justify">The Falloff tab settings are just the 
+same as regular MoGraph Falloff settings. The default Falloff mode is 
+"Infinite." By changing to one of the other falloff types you can 
+restrict the area on your object that gets deformed. This is useful when
+ you have multiple Collision deformers applied to the same object. Apart
+ from restrict the area being deformed the various falloff parameters 
+can be animated. The 2 animations below are the same. The one on the 
+left has the default "Infinite" falloff. The animation on the right has 
+"Spherical" falloff. The Collision mode is "Outside". To make the 
+spherical falloff follow the sphere collider object I used a Constraint 
+on the Collision deformer. "Restore shape" is set to 1%. This gives the 
+very soft syrup look.</p>
+
+<table align="center" cellspacing="0">
+  <tbody><tr>
+    <td><img src="Collision%20Deformer_files/collision_falloffinfinite.gif" alt="Inifinite falloff" height="240" width="320"></td>
+    <td><img src="Collision%20Deformer_files/collision_falloffspherical.gif" alt="Spherical falloff" height="240" width="320"></td>
+  </tr>
+  <tr>
+    <td align="center"><p>Infinite Falloff</p></td>
+    <td align="center"><p>Spherical Falloff</p></td>
+  </tr>
+</tbody></table>
+
+<h2>Advanced Tab</h2>
+
+<p style="text-align: justify">The Advanced tab has a number of settings
+ that control the mesh structure. By changing these settings you can go 
+from hard rigid objects to liquid like effects. Check out the animation.
+ I've included the Object tab settings as well as these are critical to 
+the overall effects. The colouring is done using the new Terrain Mask 
+Shader and I did a Cel render with edges to better show the deformation.
+ I&nbsp;love this deformer!!</p>
+
+<table align="center" cellspacing="0">
+  <tbody><tr>
+    <td><img src="Collision%20Deformer_files/collision_advancedsettings.png" alt="Inifinite falloff" height="515" width="363"></td>
+    <td><object classid="clsid:02BF25D5-8C17-4B23-BC80-D3488ABDDC6B" codebase="http://www.apple.com/qtactivex/qtplugin.cab" height="216" width="400">
+    <param name="src" value="images/collision_advanced.mov">
+    <param name="controller" value="true">
+    <param name="autoplay" value="false">
+
+<object type="video/quicktime" data="Collision%20Deformer_files/collision_advanced.mov" height="216" width="400">
+        <param name="autoplay" value="false">
+        <param name="controller" value="true">
+        </object>
+
+    </object></td>
+  </tr>
+  <tr>
+    <td align="center"><p>Advanced (and Object tab) settings</p></td>
+    <td align="center"><p>Press the play button</p></td>
+  </tr>
+</tbody></table>
+
+<h2>Modelling Helper</h2>
+
+<p style="text-align: justify">The Collision deformer can be used as for
+ modelling to deform one object on to the surface of another. This works
+ best with objects that start out flat and have no volume e.g. a disc 
+object or a plane object. The image below shows how I have projected a 
+disc object (still in its parametric state) on to the surface of a 
+cylinder. I find what works best is to move the object to be deformed 
+rather than moving the collider object. You do however have to alter 2 
+Advanced tab settings and set them to zero to get exact surface 
+collision and I have highlighted these. Then what you would probably do 
+to bake the deformation is to do a "Current state to object" command 
+from the Object Manager right click menu. The deformer can then be 
+deleted. The advantage using the Collision deformer compared to the 
+"Project Object" command that I demonstrate in the Miscellaneous section
+ of the review is you can just select the object and drag it using the 
+move tool. With the Project object command you're doing a project either
+ from the camera point of view or from an orthographic view. This means 
+you don't have to change views and can project from any angle.</p>
+
+<center><img src="Collision%20Deformer_files/collision_modelling.gif" alt="Collision deformer can be used for modelling" height="400" width="533"></center>
+
+<p align="center">Collision deformer can be used for modelling</p>
+
+<h2>Summary</h2>
+
+<p style="text-align: justify">I love the Collision deformer hence the 
+lengthy section on it. It looks a lot harder to use than what it really 
+is. I&nbsp;had a lot of fun learning and using all of the options. So 
+fabulous work MAXON. Extra points for including this in all editions.</p>
+
+<p align="center"><a href="http://www.cafedownloads.com/reviews/r13/sss.html" target="_self">Previous: New SSS Shader</a>&nbsp;&nbsp;&nbsp;&nbsp;<a href="http://www.cafedownloads.com/reviews/r13/miscellaneous.html" target="_self">Next: Miscellaneous</a></p>
+
+<br>
+
+<p class="middle">Review by <a href="http://www.c4dcafe.com/" target="_top">C4D Cafe</a>&nbsp;&nbsp;&nbsp;©&nbsp;2011</p>
+
+
+
+<br>
+</div>
+
+
+</body></html>

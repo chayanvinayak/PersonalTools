@@ -1,0 +1,98 @@
+import sys, os
+path = sys.path
+try:
+    import sys 
+    import subprocess, stat, shutil
+    import math
+    import datetime
+    from time import gmtime, strftime, ctime, strptime
+except:
+    print "Library not loaded"
+
+new_path = "C:/Program Files/Autodesk/Maya2012/Python/lib/site-packages"
+if not (new_path in path):
+    sys.path.append(new_path)
+try:
+    import maya.cmds as cmds
+    import maya.mel as mel
+    #import maya.OpenMaya as OpenMaya
+    #import pymel.core as pm 
+except:
+    print "Library not loaded"
+
+
+
+
+
+new_path = "Z:/Art_Tools/python/Libs/2.6/PyQt64bit/Lib/site-packages"
+if not (new_path in path):
+    sys.path.append(new_path)
+try:
+    #from PyQt4.QtGui import *
+    #from PyQt4.QtCore import *
+    #from PyQt4 import uic
+    from PyQt4 import QtGui, QtCore, uic
+except:
+    print sys.exc_info()
+    print "\nPyQt Library not loaded"
+
+
+#from qt import *
+#from form1 import *
+
+
+
+
+ui_filename = os.path.dirname(__file__).replace("\\", "/") + "/renderTool.ui"
+form_class, base_class = uic.loadUiType(ui_filename)
+
+     
+class CP_inventory(base_class, form_class):
+    def __init__(self):
+        super(base_class, self).__init__()
+        self.setObjectName('cp_inventory')
+        try:
+            self.setDockNestingEnabled(True)
+        except:
+            pass
+        self.connect_interface()
+
+    def connect_interface(self):
+        print("Club Penguin Inventory")
+        #QtCore.QObject.connect(self.reloadUI_btn, QtCore.SIGNAL("clicked()"), main) 
+
+
+def main():
+    print "test"
+    app = QtGui.QApplication(sys.argv)
+    global cp_inventoryWin
+    cp_inventoryWin = CP_inventory()
+    cp_inventoryWin.show()
+    '''
+    try:
+        if cmds.dockControl('cp_inventoryWin_dock', q=1, ex=1):
+            cmds.deleteUI('cp_inventoryWin_dock')
+        allowedAreas = ['right', 'left']
+        renderToolLayout = cmds.paneLayout(configuration='single', width=345)
+        docControl = cmds.dockControl('cp_inventoryWin_dock', allowedArea=allowedAreas, area='right', content=renderToolLayout, label='renderTool')
+        cmds.control('cp_inventory', e=True, p=renderToolLayout)
+        while (cmds.control('cp_inventory', q=True, p=1) == ""):
+            cmds.control('cp_inventory', e=True, p=floatingLayout)
+    except:
+        pass
+    '''
+    
+    #f = Form1()
+    #f.show()
+    #app.setMainWidget(cp_inventoryWin)
+    app.exec_loop()
+
+
+ 
+
+if __name__ == "__main__":
+    main()
+    
+#app = QApplication(sys.argv)
+raw_input("Press Enter to continue...")
+ 

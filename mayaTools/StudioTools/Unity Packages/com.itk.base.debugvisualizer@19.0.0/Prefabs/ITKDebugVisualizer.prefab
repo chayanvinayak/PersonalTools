@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8603158701409904786
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4006178456198065901}
+  - component: {fileID: 4946107385775601635}
+  m_Layer: 0
+  m_Name: ITKDebugVisualizer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4006178456198065901
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8603158701409904786}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4946107385775601635
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8603158701409904786}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd61f79e5118be741af20577a6316f91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DebugTextVisualizationPrefab: {fileID: 4515311149967312029, guid: 40474a5ef0959ea48aacab297676ca2f,
+    type: 3}
+  DebugDistanceVisualizationPrefab: {fileID: 9095306448719431954, guid: c386ea91151a7e549be44b106208808f,
+    type: 3}
+  DebugLineVisualizationPrefab: {fileID: 9095306448719431954, guid: c386ea91151a7e549be44b106208808f,
+    type: 3}
+  DebugPointVisualizationPrefab: {fileID: 1811010958087382538, guid: 2c95a2dadcbd6b04097cf79e6163fdef,
+    type: 3}
+  DebugConeVisualizationPrefab: {fileID: 506605282943102993, guid: 9e059ed153780924fa8120b45b1dac3e,
+    type: 3}
+  LeftTransform: {fileID: 0}
+  RightTransform: {fileID: 0}
+  CenterTransform: {fileID: 0}
+  EyeTransform: {fileID: 0}
+  LogNotifications: 1

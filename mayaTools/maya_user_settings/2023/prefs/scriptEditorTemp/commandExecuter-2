@@ -1,0 +1,144 @@
+import glob
+import os
+import maya.cmds as cmds
+import maya.mel as mel
+
+arKitPoseNames = ["browDown_L","browDown_R", "browInnerUp","browOuterUp_L","browOuterUp_R",
+					  "cheekPuff","cheekSquint_L","cheekSquint_R","eyeBlink_L", "eyeBlink_R", 
+					  "eyeLookDown_L", "eyeLookDown_R", "eyeLookIn_L", "eyeLookIn_R", "eyeLookOut_L", 
+					  "eyeLookOut_R", "eyeLookUp_L","eyeLookUp_R","eyeSquint_L","eyeSquint_R","eyeWide_L",
+					  "eyeWide_R","jawForward","jaw_L","jawOpen","jaw_R","mouthClose","mouthDimple_L",
+					  "mouthDimple_R","mouthFrown_L","mouthFrown_R","mouthFunnel","mouth_L","mouthLowerDown_L",
+					  "mouthLowerDown_R","mouthPress_L","mouthPress_R","mouthPucker","mouth_R","mouthRollLower",
+					  "mouthRollUpper","mouthShrugLower","mouthShrugUpper","mouthSmile_L","mouthSmile_R","mouthStretch_L",
+					  "mouthStretch_R","mouthUpperUp_L","mouthUpperUp_R","noseSneer_L","noseSneer_R","tongueOut"]
+
+def importARKitBlendshapes(baseMeshName, path):
+	# This function imports all the blendshape meshes from the provided path 
+	# and then create blendshape deformer on baseMesh for all the imported meshes	
+	files = glob.glob(path)
+	
+	meshNames = []
+	for item in files:
+		item = item.replace("\\","/")
+		fileName = os.path.basename(item).split(".")[0]
+		print(fileName)
+		mel.eval('file -import -type "OBJ"  -ignoreVersion -ra true -mergeNamespacesOnClash false -rpr "' + fileName + '" -options "mo=1;lo=0"  -pr  -importTimeRange "combine" "' + item + '";')
+		#mel.eval('file -r -type "OBJ"  -ignoreVersion -gl -mergeNamespacesOnClash false -namespace "moCap" -options "mo=1;lo=0" "' + item + '";')
+		meshName = fileName
+		
+		# We have to rename 2 layers as "Dwn" in Zbrush 
+		# due to the character limit of layer name
+		if "Dwn" in meshName:
+			meshName = meshName.replace("Dwn", "Down")
+
+		cmds.rename(fileName + "_ZBrushPolyMesh3D", meshName)
+		cmds.polySoftEdge(meshName,a=180,ch=0)
+		meshNames.append(meshName)
+	return meshNames
+
+def findInputPlugNumberOfABlendShape(shapeName, blendshapeNodeName):
+	plugs = cmds.listConnections(shapeName, d=True, p =True)
+	plugNumber = -1
+	for i in plugs:
+		if blendshapeNodeName in plugs[i]:
+			print(plugs[i])
+			plugNumber = plugs[i].split("inputTargetGroup")[1].split("[")[1].split("]")[0]
+			plugNumber = int(plugNumber)
+			break
+	return plugNumber
+	  	
+    	
+    	
+def connectBlendshapesWithBaseMesh(prefix, meshNames, baseMeshName):
+	blendshapeNodeName = "arKitBlendShapes"
+	if meshNames == None or len(meshNames) <= 0:
+		meshNames = arKitPoseNames
+	for meshName in meshNames:
+		mesh = cmds.ls(meshName)
+		fullMeshName = meshName
+		if mesh == []:
+			fullMeshName = prefix + meshName
+			mesh = cmds.ls(fullMeshName)
+		
+		if mesh == []:
+			print("Can not find blendShape :" + meshName)
+		else:
+			cmds.select(fullMeshName, add=True)
+	cmds.select(baseMeshName, add=True)
+	cmds.blendShape(automatic=True,n=blendshapeNodeName)
+	
+	# 8 is the index of eyeBlink_L 
+	# 9 is the index of eyeBlink_R
+	# We are adding an intermediate blendshape for blink so that eyelids dont penetrate with eyeballs
+	print (blendshapeNodeName, baseMeshName)
+	eyeBlinkLMeshShapeName = "";
+	eyeBlinkRMeshShapeName = "";	
+	try:
+		cmds.select(prefix+"eyeBlink_LShape")
+		eyeBlinkLMeshShapeName = prefix+"eyeBlink_LShape"
+		eyeBlinkRMeshShapeName = prefix+"eyeBlink_RShape"
+	except:
+		cmds.select("eyeBlink_LShape")
+		eyeBlinkMeshLShapeName = "eyeBlink_LShape"
+		eyeBlinkMeshRShapeName = "eyeBlink_LShape"
+
+	eyeBlinkLPlug = findInputPlugNumberOfABlendShape(eyeBlinkLMeshShapeName, blendshapeNodeName)
+	eyeBlinkRPlug = findInputPlugNumberOfABlendShape(eyeBlinkRMeshShapeName, blendshapeNodeName)
+	if eyeBlinkLPlug == -1 or eyeBlinkRPlug == -1:
+		print("EyeBlink blendshape could not be found")
+	else:
+		cmds.blendShape( blendshapeNodeName, edit=True, ib=True, t=(baseMeshName, eyeBlinkLPlug, "eyeBlinkInter_L", 0.5) )
+		cmds.blendShape( blendshapeNodeName, edit=True, ib=True, t=(baseMeshName, eyeBlinkRPlug, "eyeBlinkInter_R", 0.5) )
+
+	
+def arrangeBlendShapes(meshNames, offsetX = 1, offsetY = 1):
+	# This function arranges all the selected blendshapes side by side in the world
+	if (meshNames == None):
+		items = cmds.ls(sl=True)
+	else:
+		items = meshNames
+	
+	y=1
+	x=1
+	for item in items:
+		cmds.setAttr(item + ".translateX", y*3)
+		cmds.setAttr(item + ".translateY", x*4 + 25)
+		if (y<6):
+			y += offsetY
+		else:
+			y = offsetY
+			x += offsetX
+		
+def connectBlendShapedWithMoCapFileReader(arKitPoseNames, prefix ="", moCapDataReaderNodeName = "MocapDataReader1", baseNodeBlendshapeName = "arKitBlendShapes"):
+	dataReaderNodeName = cmds.ls(moCapDataReaderNodeName)
+	if dataReaderNodeName == []:
+		dataReaderNodeName = cmds.createNode("MocapDataReader")
+	else:
+		dataReaderNodeName = dataReaderNodeName[0]
+	i = 0
+	poseName = arKitPoseNames[0]
+	for poseName in arKitPoseNames:
+		try:
+			cmds.connectAttr(dataReaderNodeName + ".poseLerp[" + str(i) + "]", baseNodeBlendshapeName + "." + prefix + poseName,f=True)
+		except:
+			#print(sys.exc_info())
+			print("Couldn't connect : " + prefix + poseName)
+		i = i + 1;
+		
+	#cmds.connectAttr -f MocapDataReader1.poseLerp[0] model:arKitBlendShapes.browDown_L;
+
+
+
+baseMeshName = "head"
+path = r'D:\Dropbox\Chayan-Only\Rhymes\Characters\meshes\blendshapes/*.obj'
+# Run these in mesh file - To import all blendshape meshes and arrange them in line in the scene
+meshNames = importARKitBlendshapes(baseMeshName, path)
+arrangeBlendShapes(meshNames, 1, 1)
+
+
+meshNames = cmds.ls(sl =True)
+# Run these in rig file - To connect blendshapes with base mesh and MoCapDataReader node
+prefix = "model:"
+connectBlendshapesWithBaseMesh(prefix, [], prefix + baseMeshName)
+connectBlendShapedWithMoCapFileReader(arKitPoseNames,prefix, baseNodeBlendshapeName = "arKitBlendShapes")

@@ -1,0 +1,4 @@
+1. create a python script
+2. type print "Hello" in it
+3. build .exe of this script using py2exe method.
+4. msvcp90.dll will be generated inside the "build" folder.

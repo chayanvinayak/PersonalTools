@@ -1,0 +1,130 @@
+'''
+What is custom node ?
+
+
+Maya Node is composed of three parts : 
+1. Arrtibutes
+2. Plugs  - pointers to attributes.
+3. Data block and 
+4. Data Handles - pointers to data block
+
+
+DataBlock hold the data the node. Node doesn't hold the data for itself.
+
+
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+import sys
+import maya.OpenMaya as OpenMaya
+import maya.OpenMayaMPx as OpenMayaMPx
+
+'''
+OpenMayaMPx : MPx stands for Maya Proxies. OpenMayaMPx are the API classes designed for the cases in which user designs 
+their own objects types such as commands, nodes or any other type of plugin 
+'''
+
+nodeName = "WheelNode"
+nodeId = OpenMaya.MTypeId(0x90001)
+'''
+Node Id is used to define a unique id that defines the node.
+
+MTypeId : In Maya each type of object has a unique id 
+
+eg: lights have an id.
+    Transform nodes have different id
+    Shape nodes have different id
+    
+so when we create a new node we have to define a unique id to it so that 
+Maya can maintain that internally
+
+'''
+
+class WheelNode(OpenMayaMPx.MPxNode):
+    '''
+     - For creating a command we derived our class from OpenMayaMPx.MPxCommand
+     - Here for creating custom nodes we will derive our class from OpenMayaMpx.MPxNode
+    
+        class DerivedClassName(BaseClassName):
+        <statement-1>
+        .
+        .
+        .
+        <statement-N>
+    '''
+    '''
+    Formula :
+    rotate =  translate / (2 x 3.14 x radius) x -360;
+    
+              translate
+    rotate = ----------  x (- 360)
+             ( 2 x pie x r)
+    
+    Based on the formula, there are 3 variables that we need :
+    Radius - Input
+    Translate - Input
+    Rotate - OutPut
+    
+    '''
+    
+    inRadius = OpenMaya.MObject()
+    inTranslate = OpenMaya.MObject()
+    outRotate = OpenMaya.MObject()
+    
+    
+def nodeCreator ():
+    nodePtr = OpenMayaMPx.asMPxPtr(WheelNode())
+    return nodePtr
+
+def nodeInitializer():
+         
+    ''' 1. Creating Function set of Numeric Attributes so that using this function set we can create different attributes. '''
+    mFnAttr = OpenMaya.MFnNumericAttribute()
+    
+    ''' Creating attributes for all the input of the node ''' 
+    
+    inTranslate = mFnAttr.create("translate", "t", OpenMaya.MFnNumericData.kDouble, 0.0)
+    
+    ''' now we want this inTranslate in a way so that this can be a source as well as the destination in the dependency graph connection'''
+    
+    ''' to make the attribute so that it can be a SOURCE in the dependency graph connection
+        i.e. it can be readable by another node.
+     '''
+    inTranslate.setReadable() 
+    
+    ''' to make the attribute so that it can be a DESTINATION in the dependency graph connection
+        i.e. it can be modified/ written by another node
+    '''
+    inTranslate.setWritable()
+    
+    ''' makes the attribute keyable i.e. attribute can be keyed '''
+    
+    inTranslate.setKeyable()
+    
+    
+    
+    
+
+
+
+

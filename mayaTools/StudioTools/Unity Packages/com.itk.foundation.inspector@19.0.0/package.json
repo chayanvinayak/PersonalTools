@@ -1,0 +1,13 @@
+{
+  "name": "com.itk.foundation.inspector",
+  "displayName": "[ITK] Inspector",
+  "version": "19.0.0",
+  "unity": "2020.3",
+  "description": "Interaction Toolkit Inspector",
+  "author": {},
+  "dependencies": {
+    "com.itk.foundation.depend": "19.0.0"
+  },
+  "type": "library",
+  "hideInEditor": false
+}

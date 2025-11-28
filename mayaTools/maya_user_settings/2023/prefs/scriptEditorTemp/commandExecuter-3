@@ -1,0 +1,31 @@
+import maya.cmds as cmds
+import maya.mel as mel
+
+def SetKeyOnAnimLayer():
+    selectedLayerName = cmds.treeView("AnimLayerTabanimLayerEditor", q=True, selectItem=True )[0]
+    layerWeight = cmds.animLayer(selectedLayerName, query=True, weight=True)
+    print(layerWeight)
+    selectedObjects = cmds.ls(sl=True)
+    if selectedObjects == None:
+        print("No object selected")
+        return 
+    if layerWeight <=0.002:
+        # Starting key
+        cmds.setKeyframe(selectedLayerName + ".weight")
+        for item in selectedObjects:
+            cmds.setKeyframe(item +".rx");
+            cmds.setKeyframe(item +".ry");
+            cmds.setKeyframe(item +".rz");
+        mel.eval("playButtonStepForward;")
+        cmds.animLayer(selectedLayerName, edit=True, weight=1.0)
+    elif layerWeight >=1:
+        # Ending key
+        cmds.setKeyframe(selectedLayerName + ".weight")
+        mel.eval("playButtonStepForward;")
+        cmds.animLayer(selectedLayerName, edit=True, weight=0.0)
+        for item in selectedObjects:
+            cmds.setKeyframe(item +".rx");
+            cmds.setKeyframe(item +".ry");
+            cmds.setKeyframe(item +".rz");
+        
+SetKeyOnAnimLayer()

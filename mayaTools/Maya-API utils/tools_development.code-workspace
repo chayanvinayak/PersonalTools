@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"path": "Rigging"
+		},
+		{
+			"path": "Bezier_node"
+		},
+		{
+			"path": "Vector3_Node"
+		},
+		{
+			"path": "RotationLerp"
+		},
+		{
+			"path": "IKFK_BlendNode"
+		},
+		{
+			"path": "..\\Rhyme_project"
+		}
+	],
+	"settings": {
+		"python.pythonPath": "C:\\Python27\\miniconda2\\python.exe"
+	}
+}

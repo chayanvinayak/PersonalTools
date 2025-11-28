@@ -1,0 +1,58 @@
+[ISubPalette, "ZPlugin:Layer Tools"]
+[IButton, "ZPlugin:Layer Tools:Export All Layers", "Export all layers as obj",
+
+    [VarDef,dirPath, "D:\\Dropbox\\Chayan-Only\\Rhymes\\Characters\\meshes\\blendshapes\\cat\\"]
+    [VarDef, i, 0]
+    [VarDef, layerName, ""]
+    [VarDef, totalLayers, 0]
+    [VarDef, buttonPath, ""]
+
+
+    // Activate the Layers palette
+    [IPress, "Tool:Layers"]
+
+    // Check if Layers palette is available
+    [If, [IsEnabled, "Tool:Layers"],
+
+        // Make sure top most layer is selected
+        [Loop, 50, 
+        [If, [IsEnabled, "Tool:Layers:Select Up"],
+                                [IPress, "Tool:Layers:Select Up"]
+                            ,
+                                [LoopExit]
+                            ]
+            [VarInc, i]
+        , i]
+
+
+
+        [Loop, 50,  // Loop through a larger number to account for many layers
+        [If, [IsEnabled, "Tool:Layers:Select Down"],
+                                [VarSet, activeLayerName, [IGetTitle, "Tool:Layers:Layer Intensity"]]
+                                
+                                // 1. Set Layer visibility to 1
+                                [ISet,[StrMerge,"Tool:Layers:",activeLayerName],1]
+                                [IConfig,2022]
+
+                                // 2. Export obj file
+                                [FileNameSetNext, [StrMerge,dirPath,activeLayerName,".obj"]]
+                                [IPress,Tool:Export]
+
+                                // 3. Set visibility to 0
+                                [ISet,[StrMerge,"Tool:Layers:",activeLayerName], 0]
+
+                                // 4. Select next/lower layer
+                                //[Note, [StrMerge, "Layer ", ": ", activeLayerName]]
+                                [IPress, "Tool:Layers:Select Down"]
+
+                            ,
+                                [LoopExit]
+                            ]
+            [VarInc, i]
+        , i]
+
+        [Note, [StrMerge, "Total Layers Found: ", totalLayers]]
+    ,
+        [Note, "No layers found in the current SubTool."]
+    ]
+]

@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: a810a64747411964eb42ae5e28338cce
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - m_Target: {instanceID: 0}
+  - _iconTexture: {fileID: 2800000, guid: 1235e0d1b46f0b341bc49fa2110849c9, type: 3}
+  executionOrder: 0
+  icon: {fileID: 2800000, guid: 1235e0d1b46f0b341bc49fa2110849c9, type: 3}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

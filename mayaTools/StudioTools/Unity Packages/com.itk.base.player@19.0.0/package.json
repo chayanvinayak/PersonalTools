@@ -1,0 +1,27 @@
+{
+  "name": "com.itk.base.player",
+  "displayName": "[ITK] Player",
+  "version": "19.0.0",
+  "unity": "2020.3",
+  "description": "Interaction Toolkit Player",
+  "author": {},
+  "keywords": [
+    "ITK",
+    "Interaction",
+    "Toolkit",
+    "Player",
+    "Avatar",
+    "Skeleton"
+  ],
+  "dependencies": {
+    "com.itk.foundation.filtering": "19.0.0",
+    "com.itk.foundation.recording": "19.0.0",
+    "com.itk.foundation.util": "19.0.0",
+    "com.itk.foundation.depend": "19.0.0",
+    "com.itk.foundation.inspector": "19.0.0",
+    "com.itk.base.debugvisualizer": "19.0.0",
+    "com.itk.base.gesture": "19.0.0"
+  },
+  "type": "library",
+  "hideInEditor": false
+}

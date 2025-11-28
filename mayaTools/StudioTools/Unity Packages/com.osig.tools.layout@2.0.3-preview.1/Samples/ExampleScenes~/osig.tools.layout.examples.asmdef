@@ -1,0 +1,16 @@
+{
+    "name": "osig.tools.layout.examples",
+    "references": [
+        "GUID:23a187d4efac04f489afc94f2e0e0adb",
+        "GUID:de8d9f6bbe7887b4badb1dc75cd1191e"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": []
+}

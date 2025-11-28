@@ -1,0 +1,49 @@
+{
+    "name": "osig.tools.ui",
+    "rootNamespace": "",
+    "references": [
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "GUID:6546d7765b4165b40850b3667f981c26",
+        "GUID:23a187d4efac04f489afc94f2e0e0adb",
+        "GUID:de8d9f6bbe7887b4badb1dc75cd1191e",
+        "GUID:df76266762ba85743a833ec646375a80",
+        "GUID:a0fc7d531dc2a5845995ecbe0684b7ce",
+        "GUID:cc8b241b62a6c8c4285f75d0bacfd62a",
+        "GUID:f64c9ebcd7899c3448a08dc9f9ddbe30",
+        "GUID:3e1ca720227450c47b869c76ddf3f154",
+        "GUID:6bb7e45c5ecd08449bd3490a30a4988a",
+        "GUID:a7f8a3dead421a94f92e35d31ced8c27",
+        "GUID:1ace04766ab9b614194f1e493c37a656",
+        "GUID:0aed137bb9c94394bae9557ff432b028",
+        "GUID:c054c27ec124db6458dc16a393242200",
+        "GUID:57d7f52ebc74aaa43844c4479a63dea2",
+        "GUID:e61ce01a892b9cf45968bb00ee9e39b6",
+        "GUID:a5593bb0a4c075a4bb496f25bc10dcac",
+        "GUID:724e43c2797522944836f02a643e9c9f"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.textmeshpro",
+            "expression": "2.1.0",
+            "define": "TMP_2_1_0_OR_NEWER"
+        },
+        {
+            "name": "com.itk.ui",
+            "expression": "19.0.0",
+            "define": "ITK_UI_19"
+        },
+        {
+            "name": "com.itk.ui",
+            "expression": "19.0.1-preview.0",
+            "define": "ITK_UI_19_0_1"
+        }
+    ],
+    "noEngineReferences": false
+}

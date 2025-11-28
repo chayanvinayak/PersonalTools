@@ -1,0 +1,33 @@
+To modify/visualize dump this into https://mermaid-js.github.io/mermaid-live-editor/
+==============================
+graph TD
+
+classDef component fill:#fee;
+classDef kind fill:#efe;
+
+InteractionModel[Interaction Model]:::component
+InputRouter[Input Router]:::component
+Manipulator[Manipulator]:::component
+Poke([Poke]):::kind
+Pinch([Pinch]):::kind
+Ray([Ray]):::kind
+DeviceManager[DeviceManager]:::component
+Device[Device]:::component
+Element[Element]:::component
+FocusManager[Focus Manager]:::component
+InputConnection[Input Connection]:::component
+
+Manipulator-->|attached to|Device
+DeviceManager-->|produces|Device
+Manipulator-->|sends events to|Element
+InputRouter-->|targets|Manipulator
+InteractionModel-->|controls|Manipulator
+InputRouter-->|collides against|Element
+FocusManager-->|focuses|Element
+Element-->|requests connection|InteractionModel
+InputConnection-->|sends events to|Element
+InteractionModel-->|establishes|InputConnection
+Device-->|source of|InputConnection
+Manipulator---Poke
+Manipulator---Pinch
+Manipulator---Ray

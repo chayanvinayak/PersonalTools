@@ -1,0 +1,6 @@
+1.     If you want to create a custom deformer node and have your custom ramp attributes show up in your custom deformer node’s attribute editor, you need to set up an AE template
+
+2.     The correct way to do an AE template, first of all, your AE template MEL file should be named like this: AERampDeformerTemplate.mel, so in this case, name of mel script should be addRampControl.mel, it should be AERampDeformerTemplate.mel
+
+
+3.     This AErampDeformerTemplate.mel file should be in the scripts path where Maya will be able to find when Maya launch, use MAYA_INSTALLATION_PATH\scripts\AETemplates, or your custom profile path: USER_PROFILE_PATH\Documents\maya\2013-x64\scripts

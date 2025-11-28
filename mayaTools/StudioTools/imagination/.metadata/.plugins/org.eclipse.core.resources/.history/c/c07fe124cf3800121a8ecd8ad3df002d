@@ -1,0 +1,86 @@
+import sys, os
+path = sys.path
+try:
+    import sys 
+    import subprocess, stat, shutil
+    import math
+    import datetime
+    from time import gmtime, strftime, ctime, strptime
+except:
+    print "Library not loaded"
+
+new_path = "C:/Program Files/Autodesk/Maya2012/Python/lib/site-packages"
+if not (new_path in path):
+    sys.path.append(new_path)
+try:
+    import maya.cmds as cmds
+    import maya.mel as mel
+    #import maya.OpenMaya as OpenMaya
+    #import pymel.core as pm 
+except:
+    print "Library not loaded"
+
+
+
+
+
+new_path = "Z:/Art_Tools/python/Libs/2.6/PyQt64bit/Lib/site-packages"
+if not (new_path in path):
+    sys.path.append(new_path)
+try:
+    #from PyQt4.QtGui import *
+    #from PyQt4.QtCore import *
+    #from PyQt4 import uic
+    from PyQt4 import QtGui, QtCore, uic
+except:
+    print sys.exc_info()
+    print "\nPyQt Library not loaded"
+
+#from qt import *
+#from form1 import *
+
+ui_filename = os.path.dirname(__file__).replace("\\", "/") + "/renderTool.ui"
+form_class, base_class = uic.loadUiType(ui_filename)
+
+     
+class CP_inventory(base_class, form_class):
+    def __init__(self):
+        super(base_class, self).__init__()
+        self.setObjectName('cp_inventory')
+        try:
+            self.setDockNestingEnabled(True)
+        except:
+            pass
+        self.connect_interface()
+
+    def connect_interface(self):
+        print("Club Penguin Inventory")
+        #QtCore.QObject.connect(self.reloadUI_btn, QtCore.SIGNAL("clicked()"), main) 
+
+def main():
+   try:
+       due = QtGui.QTime.currentTime()
+       message = "Alert!"
+       if len(sys.argv) < 2:
+           raiseValueError
+       hours, mins = sys.argv[1].split(":")
+       due = QtGui.QTime(int(hours), int(mins))
+       if notdue.isValid():
+           raiseValueError
+       if len(sys.argv) > 2:
+           message = " ".join(sys.argv[2:])
+   except ValueError:
+    message = "Usage: alert.pywHH:MM [optionalmessage]"#24hrclock 
+    
+    label = QtGui.QLabel("<fontcolor=redsize=72><b>" + message + "</b></font>")
+    label.setWindowFlags(Qt.SplashScreen)
+    label.show()
+    QtGui.QTimer.singleShot(60000, app.quit)#1minute
+    app.exec_()
+    
+    
+    
+    
+#app = QApplication(sys.argv)
+raw_input("Press Enter to continue...")
+ 

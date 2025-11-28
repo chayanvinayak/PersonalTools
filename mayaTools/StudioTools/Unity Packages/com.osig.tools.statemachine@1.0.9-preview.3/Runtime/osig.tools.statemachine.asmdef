@@ -1,0 +1,15 @@
+{
+    "name": "osig.tools.statemachine",
+    "references": [
+        "GUID:df76266762ba85743a833ec646375a80"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": []
+}

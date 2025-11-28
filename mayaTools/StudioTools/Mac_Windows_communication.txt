@@ -1,0 +1,78 @@
+Utilizing network drive for windows to mac, bidirectional connection.
+
+
+1. Map network drive on mac : smb://pa-fs01/starpg
+2. Map network drive on windows : \\pa-fs01.corp.playdom.com\starpg
+3. create Git repo inside : Volumes/starpg/Art/userId/STARPG
+4. create symlink on mac : ls -s /Volumes/starpg/Art/userId/STARPG/sdr/MDisney ~/mdisney
+5. create synlink on windows : mklink /D C:\mdisney W:\Art\Chayan\STARPG\sdr\MDisney
+
+
+
+6. Create environment file for Maya
+// env.mel is work in progress
+$SDR_ROOT = C:\mdisney\Living_Mobile\iphone\sdr
+SDR_ROOT= C:\mdisney\Living_Mobile\iphone\sdr
+SDR_PROJECT_ROOT= %SDR_ROOT%\tests\sdrTestApp
+
+MDISNEY_TOOLS = $SDR_ROOT\tools;
+
+MAYA_SCRIPT_PATH = %MDISNEY_TOOLS%\bin\MayaScripts;
+MAYA_PLUG_IN_PATH= $SDR_ROOT\bin\MayaPlugins-Win32\tools\MayaSdr;$SDR_ROOT\bin\MayaPlugins-Win32\tools\bin\MayaPlugins-Win32;
+MAYA_SHELF_PATH = %MDISNEY_TOOLS%\MayaShelves
+
+//loadPlugin "MayaSdrPlugin.py";
+loadPlugin "C:/mdisney/Living_Mobile/iphone/sdr/tools/bin/MayaPlugins-Win32/SdrModelExport.mll";
+loadNewShelf "C:/mdisney/Living_Mobile/iphone/sdr/tools/MayaShelves/shelf_SDR.mel";
+
+
+
+
+
+
+Function for changing material directory in Maya Scene
+
+import maya.OpenMaya as OpenMaya
+def changeTexturePath(destDir):
+	mItDependNode = OpenMaya.MItDependencyNodes(OpenMaya.MFn.kTexture2d)
+	mFnDependNode = OpenMaya.MFnDependencyNode()
+	while(not mItDependNode.isDone()):
+		mObj = mItDependNode.item()
+		mFnDependNode.setObject(mObj)
+		mPlug = mFnDependNode.findPlug("fileTextureName")
+		path =  mPlug.asString()
+		
+		fileName = path.split("/")[-1]
+		newPath = destDir+"/"+fileName
+		mPlug.setString(newPath)
+		print mPlug.asString()
+		print mFnDependNode.name()
+		mItDependNode.next()
+changeTexturePath(destDir="/volumes/starpg/art/chayan/starpg/ressrc/materials")
+
+
+
+Setting SDR Properties
+
+def setSDRProperties():
+	mSel = OpenMaya.MSelectionList()
+	OpenMaya.MGlobal.getActiveSelectionList(mSel)
+	if mSel.length()==1:
+		mObj = OpenMaya.MObject()
+		mSel.getDependNode(0,mObj)
+		mFnDependNode = OpenMaya.MFnDependencyNode(mObj)
+		try:
+			mPlug = mFnDependNode.findPlug("sdr_model_name")
+			mPlug.setString(mFnDependNode.name()+ "model")
+		except:
+			pass
+		try:
+			mPlug = mFnDependNode.findPlug("sdr_anim_name")
+			mPlug.setString(mFnDependNode.name()+ "anim")
+			try:
+				mPlug = mFnDependNode.findPlug("sdr_model_default_anim")
+				mPlug.setString(mFnDependNode.name()+ "anim.anim")
+			except:
+				pass
+		except:
+			pass

@@ -1,0 +1,129 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 02ca5ff094545ef44a87b2836d08f976, type: 3}
+  m_Name: PeaceLeftHand
+  m_EditorClassIdentifier: 
+  Chirality: 0
+  ApplyWristPose: 1
+  WristPose:
+    position: {x: -0.15, y: 1.0981815, z: 0.3693424}
+    rotation: {x: 0.4825713, y: -0.40924275, z: -0.6809985, w: 0.3686281}
+  WristScale: 0.98773754
+  Bindings:
+  - HandFrame: 1
+    Pose:
+      position: {x: -0.0200697, y: 0.011553322, z: -0.010496264}
+      rotation: {x: 0.4677385, y: -0.37115368, z: -0.07865471, w: 0.798298}
+  - HandFrame: 2
+    Pose:
+      position: {x: -0.037767094, y: 0.0233035, z: -0.02339515}
+      rotation: {x: 0.69931537, y: -0.34792158, z: -0.10278808, w: 0.61590934}
+  - HandFrame: 3
+    Pose:
+      position: {x: -0.06172278, y: 0.04324096, z: -0.032655243}
+      rotation: {x: 0.73484856, y: 0.046968933, z: -0.39180452, w: 0.5516172}
+  - HandFrame: 4
+    Pose:
+      position: {x: -0.084991015, y: 0.055515632, z: -0.011444873}
+      rotation: {x: 0.74616987, y: 0.06477992, z: -0.48757145, w: 0.44867456}
+  - HandFrame: 5
+    Pose:
+      position: {x: -0.09868063, y: 0.064010955, z: 0.0071730367}
+      rotation: {x: 0.7461699, y: 0.06477971, z: -0.48757166, w: 0.4486745}
+  - HandFrame: 6
+    Pose:
+      position: {x: -0.095996685, y: 0.0073156836, z: -0.02355087}
+      rotation: {x: 0.0214901, y: -0.14488333, z: -0.008615613, w: 0.9891782}
+  - HandFrame: 7
+    Pose:
+      position: {x: -0.1323268, y: 0.008197665, z: -0.0344078}
+      rotation: {x: -0.00049968297, y: -0.13754322, z: -0.037116412, w: 0.98980033}
+  - HandFrame: 8
+    Pose:
+      position: {x: -0.15564336, y: 0.009980291, z: -0.041026555}
+      rotation: {x: -0.025290566, y: -0.109613605, z: 0.032075763, w: 0.993135}
+  - HandFrame: 9
+    Pose:
+      position: {x: -0.1774284, y: 0.0074221166, z: -0.045511965}
+      rotation: {x: -0.025290461, y: -0.10961351, z: 0.032075696, w: 0.9931349}
+  - HandFrame: 10
+    Pose:
+      position: {x: -0.095646694, y: 0.002542266, z: -0.0017260258}
+      rotation: {x: -0.015924806, y: 0.060691677, z: -0.17150117, w: 0.9831842}
+  - HandFrame: 11
+    Pose:
+      position: {x: -0.13573335, y: 0.017101295, z: 0.0031625784}
+      rotation: {x: -0.026098425, y: 0.06694783, z: -0.16901201, w: 0.9829917}
+  - HandFrame: 12
+    Pose:
+      position: {x: -0.16146225, y: 0.02635159, z: 0.0065455204}
+      rotation: {x: -0.054638475, y: 0.07887175, z: -0.08543636, w: 0.99171335}
+  - HandFrame: 13
+    Pose:
+      position: {x: -0.18588294, y: 0.02971298, z: 0.010659658}
+      rotation: {x: -0.054638475, y: 0.07887175, z: -0.08543636, w: 0.99171335}
+  - HandFrame: 14
+    Pose:
+      position: {x: -0.08869394, y: 0.0065286844, z: 0.017465543}
+      rotation: {x: -0.11222637, y: 0.102774486, z: -0.51626986, w: 0.8427982}
+  - HandFrame: 15
+    Pose:
+      position: {x: -0.10607878, y: 0.041363157, z: 0.019702442}
+      rotation: {x: -0.19789322, y: -0.010893668, z: -0.9620829, w: 0.18739486}
+  - HandFrame: 16
+    Pose:
+      position: {x: -0.08345428, y: 0.050830256, z: 0.009475217}
+      rotation: {x: -0.20138259, y: -0.08256654, z: -0.93151987, w: -0.29137537}
+  - HandFrame: 17
+    Pose:
+      position: {x: -0.064301856, y: 0.03813881, z: 0.0013164971}
+      rotation: {x: -0.20138289, y: -0.08256684, z: -0.93152, w: -0.29137483}
+  - HandFrame: 18
+    Pose:
+      position: {x: -0.034074467, y: 0.0094188275, z: 0.022999156}
+      rotation: {x: -0.20703629, y: 0.14034271, z: -0.018311888, w: 0.9680422}
+  - HandFrame: 19
+    Pose:
+      position: {x: -0.077896036, y: 0.013690052, z: 0.035054136}
+      rotation: {x: -0.24653697, y: 0.10518188, z: -0.60730606, w: 0.7478881}
+  - HandFrame: 20
+    Pose:
+      position: {x: -0.08527621, y: 0.043189988, z: 0.03068812}
+      rotation: {x: -0.31473044, y: 0.009113912, z: -0.91306937, w: 0.25916559}
+  - HandFrame: 21
+    Pose:
+      position: {x: -0.0717171, y: 0.05291952, z: 0.019110318}
+      rotation: {x: -0.3317231, y: -0.13182579, z: -0.9250948, w: -0.12954603}
+  - HandFrame: 22
+    Pose:
+      position: {x: -0.055329993, y: 0.046841435, z: 0.0058200574}
+      rotation: {x: -0.33172294, y: -0.13182595, z: -0.92509484, w: -0.12954606}
+  - HandFrame: 23
+    Pose:
+      position: {x: -0.07925648, y: 0.019909605, z: -0.0041116276}
+      rotation: {x: 0.00000013010643, y: -0.000000076532615, z: 0.00000016733227, w: 1.0000004}
+  - HandFrame: 24
+    Pose:
+      position: {x: -0.121951565, y: 0.068478525, z: -0.018095944}
+      rotation: {x: -0.0064469273, y: -0.41549113, z: 0.69380665, w: 0.5881825}
+  HandConfidence: 1
+  FingerConfidences:
+  - Digit: 0
+    Confidence: 1
+  - Digit: 1
+    Confidence: 1
+  - Digit: 2
+    Confidence: 1
+  - Digit: 3
+    Confidence: 1
+  - Digit: 4
+    Confidence: 1
